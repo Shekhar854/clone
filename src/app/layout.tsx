@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
-import { Oswald, Roboto, Open_Sans } from "next/font/google";
+import { Oswald, Roboto } from "next/font/google";
 import "./globals.css";
 
 const oswald = Oswald({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   variable: "--font-oswald",
   display: "swap",
 });
@@ -13,13 +12,6 @@ const roboto = Roboto({
   subsets: ["latin"],
   weight: ["300", "400", "500", "700"],
   variable: "--font-roboto",
-  display: "swap",
-});
-
-const openSans = Open_Sans({
-  subsets: ["latin"],
-  weight: ["300", "400", "600", "700"],
-  variable: "--font-open-sans",
   display: "swap",
 });
 
@@ -37,7 +29,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${oswald.variable} ${roboto.variable} ${openSans.variable} scroll-smooth antialiased`}
+      className={`${oswald.variable} ${roboto.variable} scroll-smooth antialiased`}
     >
       <body className="bg-[#121417] text-white font-roboto selection:bg-[#F5B82E] selection:text-black">
         {children}

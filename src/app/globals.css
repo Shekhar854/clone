@@ -4,7 +4,7 @@
   :root {
     --font-oswald: var(--font-oswald);
     --font-roboto: var(--font-roboto);
-    --font-open-sans: var(--font-open-sans);
+    --font-open-sans: var(--font-roboto);
   }
 }
 
@@ -17,7 +17,7 @@
 }
 
 .font-open-sans {
-  font-family: var(--font-open-sans), sans-serif;
+  font-family: var(--font-roboto), sans-serif;
 }
 
 /* Accent color utilities */
