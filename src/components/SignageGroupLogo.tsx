@@ -1,42 +1,199 @@
 import React from "react";
+import Image from "next/image";
 
-interface LogoProps {
-  variant?: "dark" | "light";
+export type LogoVariant = "light" | "dark" | "brand" | "yellow";
+export type LogoLayout = "horizontal" | "stacked" | "inline";
+export type LogoSize = "sm" | "md" | "lg" | "xl";
+
+export interface LogoProps {
+  /**
+   * Color theme variant:
+   * - "light" (default): For dark backgrounds (white S, golden G, white text)
+   * - "dark": For light / white backgrounds (dark S, golden G, dark text)
+   * - "brand" / "yellow": Replicates the official asset on yellow background (black S, white G, black text)
+   */
+  variant?: LogoVariant;
+  /**
+   * Layout format matching the brand assets:
+   * - "horizontal" (default): Emblem on left, 2-line stacked text on right (Image 1)
+   * - "stacked": Emblem on top centered, 2-line text centered below (Image 2)
+   * - "inline": Emblem on left, single-line text (Image 3)
+   */
+  layout?: LogoLayout;
+  /**
+   * Preset sizing: "sm" | "md" | "lg" | "xl" (default: "md")
+   */
+  size?: LogoSize;
+  /**
+   * Set to true if you prefer rendering the transparent PNG images from /public
+   * instead of the crisp scalable SVG vector.
+   */
+  useImage?: boolean;
+  /**
+   * Additional Tailwind classes for the outer container
+   */
   className?: string;
 }
 
-export default function SignageGroupLogo({ variant = "light", className = "" }: LogoProps) {
+// Precise SVG vector paths extracted from the official Signage Group emblem
+const S_PATH =
+  "M 180.0 0.8 C 176.5 1.3 173.2 1.4 169.7 1.4 C 169.0 1.4 168.3 1.4 167.6 1.4 C 165.4 1.4 163.1 1.4 160.9 1.4 C 159.2 1.4 157.6 1.4 156.0 1.4 C 152.5 1.4 149.0 1.4 145.5 1.3 C 139.9 1.3 134.4 1.3 128.9 1.3 C 113.1 1.3 97.4 1.2 81.7 1.2 C 73.0 1.2 64.3 1.2 55.6 1.2 C 50.1 1.2 44.6 1.1 39.1 1.1 C 35.7 1.1 32.2 1.1 28.8 1.1 C 27.2 1.1 25.7 1.1 24.1 1.1 C 21.9 1.1 19.7 1.1 17.6 1.1 C 16.3 1.1 15.1 1.1 13.9 1.1 C 10.0 1.4 7.2 2.3 3.9 4.4 C 0.0 10.3 1.6 20.7 1.6 27.4 C 1.6 28.7 1.6 30.0 1.6 31.4 C 1.7 34.9 1.7 38.5 1.7 42.0 C 1.7 44.2 1.7 46.4 1.7 48.7 C 1.8 56.4 1.8 64.1 1.9 71.9 C 1.9 79.1 2.0 86.3 2.0 93.5 C 2.0 99.7 2.1 105.9 2.1 112.1 C 2.1 115.8 2.2 119.5 2.2 123.2 C 2.2 127.3 2.2 131.4 2.2 135.6 C 2.2 136.8 2.2 138.0 2.2 139.3 C 2.3 139.8 2.3 139.8 2.3 142.7 C 2.3 143.6 2.3 144.6 2.3 145.6 C 2.8 148.8 3.8 150.7 5.7 153.3 C 8.9 154.9 8.9 154.9 12.7 156.3 C 19.2 158.9 19.2 158.9 22.0 161.3 C 24.7 163.3 26.4 163.9 29.6 164.7 C 34.4 166.0 36.9 168.1 40.7 171.3 C 45.7 173.7 50.5 175.6 56.0 175.3 C 60.6 175.3 62.0 176.7 65.7 179.3 C 67.2 179.8 68.7 180.3 70.2 180.7 C 73.5 181.8 74.9 182.5 77.6 184.8 C 81.2 187.7 84.0 188.4 88.3 189.5 C 91.7 190.7 94.0 193.0 96.7 195.3 C 98.4 195.8 100.0 196.2 101.7 196.6 C 106.6 197.9 108.7 199.8 111.5 204.0 C 117.9 215.9 117.9 215.9 117.5 222.2 C 115.5 227.6 111.3 231.2 106.7 234.3 C 102.9 235.8 99.4 236.7 95.4 237.5 C 91.7 238.3 91.7 238.3 88.0 239.8 C 83.5 241.6 79.4 241.8 74.6 241.7 C 73.7 241.7 72.9 241.7 72.0 241.8 C 70.2 241.8 68.4 241.8 66.6 241.8 C 63.9 241.7 61.2 241.8 58.5 241.8 C 50.1 241.8 42.7 241.8 34.9 238.3 C 31.9 236.9 28.9 236.4 25.7 235.8 C 23.7 235.3 23.7 235.3 21.7 234.2 C 19.0 233.0 16.6 233.3 13.7 233.4 C 10.8 233.2 9.0 231.8 6.7 230.3 C 4.5 230.6 3.3 230.7 1.7 232.3 C 1.6 233.8 1.6 235.2 1.5 236.7 C 1.5 237.1 1.5 237.1 1.5 239.5 C 1.5 240.5 1.5 241.5 1.5 242.5 C 1.5 243.6 1.5 244.6 1.5 245.7 C 1.5 247.9 1.5 250.1 1.5 252.2 C 1.5 255.6 1.5 258.9 1.5 262.3 C 1.5 264.4 1.5 266.5 1.5 268.7 C 1.5 269.7 1.5 270.7 1.4 271.7 C 1.4 272.6 1.4 273.6 1.5 274.6 C 1.5 275.4 1.4 276.2 1.4 277.0 C 1.7 279.6 2.4 281.2 3.7 283.3 C 6.5 284.7 8.8 284.4 12.0 284.4 C 12.6 284.4 13.3 284.4 13.9 284.4 C 16.1 284.5 18.3 284.5 20.5 284.5 C 22.1 284.5 23.6 284.5 25.2 284.5 C 29.5 284.5 33.8 284.5 38.0 284.5 C 40.7 284.5 43.3 284.5 46.0 284.5 C 54.3 284.5 62.7 284.5 71.0 284.5 C 80.6 284.5 90.2 284.6 99.9 284.6 C 107.3 284.6 114.7 284.6 122.2 284.6 C 126.6 284.6 131.0 284.6 135.5 284.7 C 139.7 284.7 143.8 284.7 148.0 284.7 C 149.6 284.7 151.1 284.7 152.6 284.7 C 154.7 284.7 156.8 284.7 158.9 284.7 C 160.1 284.7 161.3 284.7 162.5 284.7 C 168.2 284.0 172.0 281.4 176.0 277.4 C 176.8 276.6 177.5 275.9 178.3 275.1 C 179.1 274.3 179.9 273.5 180.7 272.7 C 181.5 271.9 182.3 271.1 183.1 270.3 C 188.0 265.4 192.0 260.3 195.7 254.3 C 196.3 253.4 196.8 252.6 197.4 251.7 C 200.3 246.2 201.8 241.7 202.1 235.5 C 202.4 231.3 203.0 228.2 204.8 224.3 C 208.1 216.1 208.5 203.7 205.7 195.3 C 205.6 193.3 205.5 191.4 205.4 189.4 C 205.0 184.3 204.2 182.2 200.7 178.3 C 200.0 176.5 199.3 174.7 198.7 172.8 C 197.2 168.5 195.6 165.8 192.7 162.3 C 192.2 160.9 191.8 159.4 191.4 158.0 C 189.7 152.3 186.0 149.2 181.7 145.3 C 178.9 142.6 176.3 139.8 173.9 136.8 C 171.2 133.6 168.5 131.9 164.9 129.8 C 162.2 127.9 160.2 125.7 157.9 123.2 C 153.4 118.5 149.6 116.8 143.4 115.2 C 140.8 114.3 139.5 113.6 137.6 111.7 C 134.7 109.3 133.3 108.7 129.7 107.8 C 125.0 106.5 122.5 104.5 118.7 101.3 C 113.8 98.9 108.9 97.0 103.4 97.3 C 98.8 97.3 97.4 95.9 93.7 93.3 C 92.2 92.8 90.7 92.3 89.2 91.9 C 85.9 90.8 84.5 90.1 81.8 87.8 C 78.8 85.4 77.3 84.8 73.7 83.8 C 68.8 82.5 66.4 80.7 62.7 77.3 C 61.7 76.7 60.6 76.2 59.6 75.6 C 56.0 72.7 55.0 70.0 53.6 65.6 C 52.7 63.3 52.7 63.3 50.7 60.3 C 50.7 54.0 53.2 48.8 57.7 44.3 C 60.0 43.4 61.9 43.1 64.3 42.9 C 66.7 42.3 66.7 42.3 69.8 39.8 C 74.5 36.2 79.3 36.7 85.0 36.9 C 85.9 36.9 86.9 37.0 88.0 37.0 C 95.1 37.1 95.1 37.1 98.7 38.3 C 102.2 38.2 105.8 38.1 109.3 37.9 C 115.2 37.7 117.2 39.4 121.7 43.3 C 125.3 43.8 125.3 43.8 129.0 43.7 C 135.8 43.9 138.8 45.1 143.7 49.6 C 148.3 53.5 153.4 54.5 159.3 54.1 C 162.0 54.0 163.3 54.0 165.5 55.5 C 166.6 56.6 167.8 57.8 168.9 58.9 C 171.1 60.6 172.5 60.8 175.3 61.1 C 178.4 61.6 179.4 62.0 181.6 64.4 C 183.1 66.7 184.4 68.9 185.7 71.3 C 189.6 69.5 189.6 69.5 190.7 67.3 C 190.8 65.4 190.8 63.5 190.9 61.5 C 190.9 60.3 190.9 59.1 190.9 57.9 C 190.9 56.6 190.9 55.3 190.9 53.9 C 190.9 52.6 190.9 51.2 190.9 49.9 C 190.9 47.0 190.9 44.2 190.9 41.4 C 190.9 37.7 191.0 34.1 191.0 30.5 C 191.0 27.7 191.0 24.9 191.0 22.1 C 191.0 20.1 191.0 18.1 191.1 16.1 C 191.1 15.5 191.1 15.5 191.1 12.4 C 191.1 11.4 191.1 10.3 191.1 9.2 C 190.6 5.9 189.7 4.0 187.7 1.3 C 184.8 0.2 183.0 0.2 180.0 0.8 Z";
+
+const G_PATH =
+  "M 339.7 2.3 C 337.1 2.5 337.1 2.5 334.6 2.4 C 333.6 2.3 332.6 2.3 331.7 2.3 C 330.6 2.2 329.6 2.2 328.6 2.2 C 302.0 1.8 276.6 9.7 255.9 26.6 C 253.4 28.5 250.8 30.0 248.1 31.6 C 242.3 35.2 239.3 39.6 235.7 45.3 C 234.9 46.4 234.0 47.4 233.1 48.4 C 232.3 49.4 231.5 50.3 230.7 51.3 C 230.2 51.9 229.7 52.5 229.2 53.0 C 225.5 57.6 223.5 62.0 221.8 67.6 C 220.7 70.3 220.7 70.3 218.8 73.1 C 211.4 84.5 210.1 100.2 211.7 113.3 C 212.0 114.3 212.3 115.2 212.7 116.2 C 214.4 121.5 214.4 127.0 214.8 132.5 C 215.8 145.3 222.8 155.4 230.7 165.3 C 231.2 165.9 231.7 166.6 232.2 167.2 C 234.6 170.3 236.8 172.5 240.3 174.4 C 244.1 176.5 246.0 178.8 248.7 182.3 C 250.3 184.0 252.0 185.7 253.7 187.3 C 254.2 187.8 254.7 188.3 255.1 188.8 C 260.3 193.9 265.8 194.9 272.7 196.3 C 280.3 198.1 280.3 198.1 282.7 199.3 C 282.9 202.9 282.8 205.4 280.7 208.3 C 278.3 209.4 275.9 210.2 273.4 211.1 C 262.3 215.2 251.2 222.0 243.7 231.3 C 242.9 234.1 242.7 236.3 242.7 239.1 C 242.7 242.1 241.2 243.8 239.7 246.3 C 238.6 255.8 242.4 263.8 247.9 271.2 C 250.0 273.7 252.0 275.5 254.7 277.3 C 255.3 277.8 256.0 278.3 256.7 278.8 C 257.0 279.1 257.0 279.1 258.9 280.4 C 259.6 280.9 260.2 281.4 260.9 281.9 C 270.6 286.7 282.2 285.6 292.6 285.7 C 294.6 285.7 296.5 285.7 298.4 285.7 C 303.6 285.7 308.7 285.8 313.9 285.8 C 318.2 285.8 322.5 285.8 326.9 285.8 C 337.1 285.9 347.2 285.9 357.4 286.0 C 367.9 286.0 378.5 286.1 389.0 286.2 C 398.0 286.2 407.1 286.3 416.1 286.3 C 421.5 286.3 426.9 286.4 432.3 286.4 C 437.3 286.4 442.4 286.4 447.5 286.5 C 449.3 286.5 451.2 286.5 453.0 286.5 C 455.6 286.5 458.1 286.5 460.6 286.5 C 461.4 286.5 462.1 286.5 462.9 286.5 C 467.2 286.5 470.7 285.9 474.7 284.3 C 475.0 282.7 475.4 281.0 475.7 279.3 C 472.8 276.9 470.4 275.8 466.8 274.9 C 462.6 273.7 459.9 272.2 456.7 269.3 C 452.5 267.9 448.3 268.0 443.8 267.8 C 440.4 267.3 439.3 266.4 436.7 264.3 C 434.1 263.9 434.1 263.9 431.3 263.7 C 426.1 263.5 426.1 263.5 423.5 262.3 C 419.9 261.0 416.3 260.9 412.5 260.8 C 410.8 260.7 409.2 260.6 407.6 260.6 C 405.1 260.5 402.5 260.4 400.0 260.3 C 383.4 259.7 383.4 259.7 375.9 257.0 C 371.8 255.7 367.7 255.8 363.4 255.7 C 357.8 255.6 353.1 255.3 347.7 253.3 C 345.8 253.1 344.0 252.9 342.1 252.9 C 337.9 252.5 335.0 252.2 331.7 249.3 C 328.8 245.8 328.4 242.8 328.3 238.4 C 328.8 235.6 330.2 233.7 331.7 231.3 C 332.1 230.4 332.4 229.6 332.8 228.7 C 334.5 225.4 335.8 223.6 338.7 221.3 C 344.5 219.7 350.6 219.6 356.5 219.4 C 358.7 219.3 360.6 218.9 362.7 218.3 C 364.8 218.2 366.8 218.1 368.9 218.0 C 373.1 217.7 376.3 217.3 380.0 215.3 C 384.8 212.9 389.5 212.8 394.8 212.6 C 399.5 212.4 403.9 211.8 408.5 210.7 C 410.8 210.3 412.7 210.3 415.0 210.4 C 419.1 210.3 420.4 209.6 423.7 207.3 C 427.8 205.3 431.2 204.2 435.7 203.5 C 440.2 202.7 442.4 201.3 445.6 198.1 C 449.0 195.2 452.8 193.0 456.6 190.7 C 460.9 188.1 463.6 185.3 466.7 181.3 C 467.4 180.7 468.1 180.1 468.8 179.5 C 470.7 177.3 471.3 175.9 472.3 173.2 C 474.0 169.0 476.2 166.7 479.6 163.7 C 485.9 157.7 490.2 149.6 490.9 140.7 C 490.9 139.3 490.8 137.9 490.6 136.5 C 490.7 133.8 491.5 132.2 492.7 129.8 C 495.1 124.0 495.2 118.9 495.0 112.7 C 495.0 111.8 495.0 110.8 495.0 109.8 C 494.9 103.9 494.4 98.1 493.7 92.3 C 493.6 91.2 493.5 90.2 493.4 89.0 C 492.5 85.7 490.9 84.0 488.7 81.3 C 485.8 75.7 485.3 70.5 485.7 64.3 C 489.2 63.5 492.4 63.2 496.0 63.3 C 496.5 63.3 496.5 63.3 499.0 63.4 C 501.0 63.4 503.1 63.5 505.2 63.5 C 511.1 63.6 515.6 63.5 520.7 60.3 C 523.5 55.6 523.0 50.3 523.0 45.0 C 523.0 44.0 523.0 43.0 523.0 42.0 C 523.0 39.9 523.0 37.8 523.0 35.7 C 523.0 32.4 523.0 29.2 523.1 26.0 C 523.1 24.0 523.1 21.9 523.1 19.9 C 523.1 19.4 523.1 19.4 523.1 17.0 C 523.1 10.5 522.5 5.1 517.7 0.3 C 514.8 0.1 514.8 0.1 511.0 0.1 C 510.3 0.0 509.6 0.0 508.8 0.0 C 506.5 0.0 504.1 0.0 501.8 0.0 C 500.1 0.0 498.4 0.0 496.7 0.0 C 492.1 0.0 487.6 0.0 483.0 0.0 C 478.2 0.0 473.4 0.0 468.6 0.0 C 460.5 0.0 452.4 0.0 444.4 0.0 C 435.1 0.1 425.8 0.1 416.4 0.0 C 408.4 0.0 400.4 0.0 392.5 0.0 C 387.7 0.0 382.9 0.0 378.1 0.0 C 373.6 0.0 369.1 0.0 364.6 0.0 C 363.0 0.0 361.3 0.0 359.7 0.0 C 357.4 0.0 355.2 0.0 352.9 0.1 C 351.7 0.1 350.4 0.1 349.1 0.1 C 345.7 0.3 342.9 1.1 339.7 2.3 Z";
+
+export default function SignageGroupLogo({
+  variant = "light",
+  layout = "horizontal",
+  size = "md",
+  useImage = false,
+  className = "",
+}: LogoProps) {
   const isLight = variant === "light";
-  const textColor = isLight ? "text-white" : "text-[#121417]";
-  const emblemSColor = isLight ? "#FFFFFF" : "#121417";
-  const emblemGColor = "#F5B82E";
+  const isBrand = variant === "brand" || variant === "yellow";
 
+  // Dynamic colors based on background
+  const sColor = isBrand ? "#231F20" : isLight ? "#FFFFFF" : "#121417";
+  const gColor = isBrand ? "#FFFFFF" : "#F5B82E";
+  const textColor = isBrand ? "text-[#231F20]" : isLight ? "text-white" : "text-[#121417]";
+  const groupTextColor = isBrand
+    ? "text-[#231F20]"
+    : isLight
+    ? "text-[#F5B82E]"
+    : "text-[#121417]";
+
+  // Size configurations
+  const sizeConfig = {
+    sm: {
+      emblem: "w-7 h-4 sm:w-8 sm:h-5",
+      emblemStacked: "w-14 h-8 sm:w-16 sm:h-9",
+      signage: "text-xs sm:text-sm tracking-wider",
+      group: "text-[8px] sm:text-[9px] tracking-[0.22em]",
+      gap: "gap-1.5 sm:gap-2",
+    },
+    md: {
+      emblem: "w-9 h-5 sm:w-11 sm:h-6",
+      emblemStacked: "w-20 h-11 sm:w-24 sm:h-13",
+      signage: "text-sm sm:text-lg tracking-wider",
+      group: "text-[9px] sm:text-[11px] tracking-[0.24em]",
+      gap: "gap-2 sm:gap-2.5",
+    },
+    lg: {
+      emblem: "w-12 h-7 sm:w-14 sm:h-8",
+      emblemStacked: "w-28 h-15 sm:w-32 sm:h-18",
+      signage: "text-lg sm:text-2xl tracking-wider",
+      group: "text-xs sm:text-sm tracking-[0.25em]",
+      gap: "gap-3 sm:gap-3.5",
+    },
+    xl: {
+      emblem: "w-16 h-9 sm:w-20 sm:h-11",
+      emblemStacked: "w-36 h-20 sm:w-44 sm:h-24",
+      signage: "text-2xl sm:text-3xl tracking-wider",
+      group: "text-sm sm:text-base tracking-[0.26em]",
+      gap: "gap-3.5 sm:gap-4",
+    },
+  }[size];
+
+  // --------------------------------------------------------------------------
+  // Optional Raster Mode: Render transparent PNGs from /public
+  // --------------------------------------------------------------------------
+  if (useImage) {
+    const imageSrc =
+      layout === "stacked"
+        ? "/logo-stacked-transparent.png"
+        : layout === "inline"
+        ? "/logo-inline-transparent.png"
+        : "/logo-horizontal-transparent.png";
+
+    const imgWidth = layout === "stacked" ? 130 : layout === "inline" ? 140 : 131;
+    const imgHeight = layout === "stacked" ? 75 : layout === "inline" ? 14 : 24;
+
+    return (
+      <div className={`inline-flex items-center ${className}`}>
+        <Image
+          src={imageSrc}
+          alt="Signage Group Logo"
+          width={imgWidth}
+          height={imgHeight}
+          className="h-auto max-h-8 sm:max-h-10 w-auto object-contain"
+          priority
+        />
+      </div>
+    );
+  }
+
+  // --------------------------------------------------------------------------
+  // Vector Emblem Component (Precision SVG)
+  // --------------------------------------------------------------------------
+  const renderEmblem = (emblemClass: string) => (
+    <svg
+      className={`${emblemClass} flex-shrink-0`}
+      viewBox="0 0 524 287"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-label="Signage Group Emblem"
+    >
+      {/* S Glyph */}
+      <path d={S_PATH} fill={sColor} />
+      {/* G Glyph */}
+      <path d={G_PATH} fill={gColor} />
+    </svg>
+  );
+
+  // --------------------------------------------------------------------------
+  // Layout 1: STACKED (Image 2: Emblem on top centered, text below)
+  // --------------------------------------------------------------------------
+  if (layout === "stacked") {
+    return (
+      <div
+        className={`inline-flex flex-col items-center text-center font-sans ${sizeConfig.gap} ${className}`}
+      >
+        {renderEmblem(sizeConfig.emblemStacked)}
+
+        <div className={`flex flex-col items-center leading-none ${textColor}`}>
+          <span className={`font-black ${sizeConfig.signage}`}>SIGNAGE</span>
+          <span className={`font-semibold mt-0.5 ${sizeConfig.group} ${groupTextColor}`}>
+            GROUP
+          </span>
+        </div>
+      </div>
+    );
+  }
+
+  // --------------------------------------------------------------------------
+  // Layout 2: INLINE (Image 3: Emblem on left, single-line text)
+  // --------------------------------------------------------------------------
+  if (layout === "inline") {
+    return (
+      <div
+        className={`inline-flex items-center font-sans ${sizeConfig.gap} ${className}`}
+      >
+        {renderEmblem(sizeConfig.emblem)}
+
+        <div className={`flex items-baseline gap-1.5 leading-none ${textColor}`}>
+          <span className={`font-black ${sizeConfig.signage}`}>SIGNAGE</span>
+          <span className={`font-semibold ${sizeConfig.signage} ${groupTextColor}`}>
+            GROUP
+          </span>
+        </div>
+      </div>
+    );
+  }
+
+  // --------------------------------------------------------------------------
+  // Layout 3: HORIZONTAL (Default / Image 1: Emblem on left, 2 stacked lines)
+  // --------------------------------------------------------------------------
   return (
-    <div className={`inline-flex items-center gap-2 sm:gap-3 font-oswald font-bold uppercase tracking-wider ${className}`}>
-      {/* SG Emblem Icon */}
-      <svg className="w-8 h-7 sm:w-10 sm:h-8 flex-shrink-0" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path
-          d="M35 15 H10 C5 15 5 35 25 40 C45 45 45 65 35 65 H10"
-          stroke={emblemSColor}
-          strokeWidth="14"
-          strokeLinecap="square"
-          strokeLinejoin="miter"
-          fill="none"
-        />
-        <path
-          d="M100 25 C100 15 80 15 65 15 C45 15 45 65 65 65 C85 65 100 65 100 40 H75"
-          stroke={emblemGColor}
-          strokeWidth="14"
-          strokeLinecap="square"
-          strokeLinejoin="miter"
-          fill="none"
-        />
-      </svg>
+    <div
+      className={`inline-flex items-center font-sans ${sizeConfig.gap} ${className}`}
+    >
+      {renderEmblem(sizeConfig.emblem)}
 
-      {/* Typography */}
-      <div className={`flex flex-col leading-none font-oswald ${textColor}`}>
-        <span className="text-base sm:text-xl font-extrabold tracking-wider">SIGNAGE</span>
-        <span className="text-[10px] sm:text-xs font-semibold tracking-[0.25em] text-[#F5B82E]">GROUP</span>
+      <div className={`flex flex-col justify-center leading-none ${textColor}`}>
+        <span className={`font-black ${sizeConfig.signage}`}>SIGNAGE</span>
+        <span className={`font-semibold mt-0.5 ${sizeConfig.group} ${groupTextColor}`}>
+          GROUP
+        </span>
       </div>
     </div>
   );
