@@ -407,7 +407,7 @@ export default async function WhatWeDoCategoryPage({
           </div>
         </section>
 
-        {/* 9-Stage Process Lifecycle Loop */}
+        {/* 8-Stage Process Lifecycle Loop */}
         <section className="py-20 bg-[#16181C] border-t border-b border-white/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-3xl mx-auto mb-12">

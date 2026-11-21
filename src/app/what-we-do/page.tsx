@@ -48,7 +48,7 @@ export default function WhatWeDoOverviewPage() {
           </div>
         </section>
 
-        {/* Interactive 9-Stage Process Loop Section */}
+        {/* Interactive 8-Stage Process Loop Section */}
         <section id="process-loop" className="py-20 bg-[#121417]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-3xl mx-auto mb-12">
@@ -56,10 +56,10 @@ export default function WhatWeDoOverviewPage() {
                 Closed-Loop Engineering
               </span>
               <h2 className="font-oswald text-3xl sm:text-5xl uppercase font-bold text-white tracking-wide mt-2">
-                Our 9-Stage Turnkey Process Loop
+                Our 8-Stage Turnkey Process Loop
               </h2>
               <p className="text-sm text-gray-400 font-roboto mt-4 leading-relaxed">
-                From initial site audit to post-installation feedback, our continuous lifecycle guarantees flawless brand execution and structural longevity.
+                From initial site audit to 24/7 illumination audits & asset care, our continuous closed lifecycle guarantees flawless brand execution and structural longevity.
               </p>
             </div>
 

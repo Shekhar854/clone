@@ -11,9 +11,9 @@ import {
   Hammer,
   ShieldCheck,
   Activity,
-  RotateCcw,
   Sparkles,
   ArrowRight,
+  CheckCircle2,
 } from "lucide-react";
 
 export interface ProcessStep {
@@ -22,9 +22,14 @@ export interface ProcessStep {
   shortName: string;
   tagline: string;
   description: string;
+  deliverables: string[];
   icon: typeof Search;
   x: number; // percentage in SVG (0 to 100)
   y: number; // percentage in SVG (0 to 100)
+  svgX: number; // exact coordinate on 1000x620 grid
+  svgY: number;
+  controlX: number; // control point for curved clockwise arrow
+  controlY: number;
 }
 
 export const processSteps: ProcessStep[] = [
@@ -32,100 +37,161 @@ export const processSteps: ProcessStep[] = [
     id: 1,
     name: "Define",
     shortName: "Define",
-    tagline: "Scope & Site Audit",
+    tagline: "Scope, Site Feasibility & Brand Audit",
     description:
-      "Consultative discovery, architectural review, brand personality evaluation, and physical site measurements.",
+      "Consultative discovery, architectural review, physical site measurements, structural facade audits, and municipal compliance.",
+    deliverables: [
+      "Site Feasibility Dossier",
+      "Wind Load Constraints",
+      "Brand Guidelines Alignment",
+    ],
     icon: Search,
-    x: 22,
-    y: 18,
+    x: 23.1,
+    y: 25.8,
+    svgX: 231,
+    svgY: 160,
+    controlX: 360,
+    controlY: 105,
   },
   {
     id: 2,
     name: "Design",
     shortName: "Design",
-    tagline: "Concept & 3D Visualization",
+    tagline: "Concept Development, Wayfinding & 3D Lighting Renders",
     description:
-      "Photorealistic daytime/nighttime lighting renders, CAD schematics, and wayfinding information architecture.",
+      "Photorealistic daytime and nighttime 3D lighting renders, wayfinding circulation hierarchy, CAD schematics, and color palettes.",
+    deliverables: [
+      "Photorealistic 3D Renders",
+      "Nighttime Lux Simulations",
+      "Architectural CAD Plans",
+    ],
     icon: PenTool,
-    x: 50,
-    y: 18,
+    x: 50.0,
+    y: 16.1,
+    svgX: 500,
+    svgY: 100,
+    controlX: 640,
+    controlY: 105,
   },
   {
     id: 3,
     name: "Translate",
     shortName: "Translate",
-    tagline: "Engineering Translation",
+    tagline: "Engineering Translation & Material Integrity",
     description:
-      "Translating creative designs into structurally sound specifications: metal gauges, wind shear ratings, and LED lumens.",
+      "Translating design concepts into fabrication-ready engineering: metal gauge specs, structural wind shear ratings, and thermal dissipation.",
+    deliverables: [
+      "Structural Stress Calculations",
+      "Metal Gauge Blueprints",
+      "Thermal Dissipation Specs",
+    ],
     icon: Cpu,
-    x: 78,
-    y: 18,
+    x: 76.9,
+    y: 25.8,
+    svgX: 769,
+    svgY: 160,
+    controlX: 860,
+    controlY: 215,
   },
   {
     id: 4,
     name: "Estimate",
     shortName: "Estimate",
-    tagline: "Costing & Value Engineering",
+    tagline: "Transparent BOQ Costing & Value Engineering",
     description:
-      "Comprehensive transparent bill-of-quantities (BOQ), material optimization, and budget scheduling for national rollouts.",
+      "Comprehensive itemized Bill of Quantities (BOQ), value engineering alternatives, substrate optimization, and rollout cost forecasting.",
+    deliverables: [
+      "Itemized BOQ Costing",
+      "Substrate Cost Comparisons",
+      "Multi-City Rollout Budget",
+    ],
     icon: Calculator,
-    x: 88,
-    y: 45,
+    x: 88.0,
+    y: 50.0,
+    svgX: 880,
+    svgY: 310,
+    controlX: 860,
+    controlY: 405,
   },
   {
     id: 5,
     name: "Prototype",
     shortName: "Prototype",
-    tagline: "1:1 Physical Mockup",
+    tagline: "1:1 Physical Scale Mockups & Photometric Lux Testing",
     description:
-      "In-house 1:1 scale physical prototypes, color/substrate verification, and photometric lux trials prior to mass build.",
+      "In-house 1:1 scale physical prototypes, Pantone color calibration, substrate reflectivity tests, and photometric lux meter trials.",
+    deliverables: [
+      "1:1 Physical Scale Mockup",
+      "Lux Meter Photometric Report",
+      "Client Sign-Off Sample",
+    ],
     icon: Layers,
-    x: 78,
-    y: 82,
+    x: 76.9,
+    y: 74.2,
+    svgX: 769,
+    svgY: 460,
+    controlX: 640,
+    controlY: 515,
   },
   {
     id: 6,
     name: "Produce",
     shortName: "Produce",
-    tagline: "In-House Manufacturing",
+    tagline: "In-House 5m UV Printing, CNC Routing & Metal Fabrication",
     description:
-      "Super-wide 5m UV printing, CNC routing, precision laser cutting, thermoforming, and structural steel fabrication.",
+      "Super-wide 5m UV printing, multi-axis CNC routing, automated channel letter bending, laser cutting, and certified structural welding.",
+    deliverables: [
+      "5m UV Industrial Output",
+      "CNC Precision Components",
+      "ISO 9001 Factory Quality",
+    ],
     icon: Hammer,
-    x: 50,
-    y: 82,
+    x: 50.0,
+    y: 83.9,
+    svgX: 500,
+    svgY: 520,
+    controlX: 360,
+    controlY: 515,
   },
   {
     id: 7,
     name: "Install",
     shortName: "Install",
-    tagline: "Certified Nationwide Rigging",
+    tagline: "Certified Nationwide Rigging & High-Altitude Rigging",
     description:
-      "Nationwide deployment crews equipped with high-altitude boom lifts, scaffolding, and traffic diversion protocols.",
+      "Certified nationwide installation crews, high-altitude boom lifts, heavy cranes, traffic control plans, and civil anchorage.",
+    deliverables: [
+      "Certified High-Altitude Rigging",
+      "Structural Anchor Testing",
+      "Nationwide Handover Certificate",
+    ],
     icon: ShieldCheck,
-    x: 22,
-    y: 82,
+    x: 23.1,
+    y: 74.2,
+    svgX: 231,
+    svgY: 460,
+    controlX: 140,
+    controlY: 405,
   },
   {
     id: 8,
     name: "Maintain & Monitor",
     shortName: "Maintain & Monitor",
-    tagline: "24/7 Operational Care",
+    tagline: "24/7 Illumination Audits & Asset Care",
     description:
-      "Preventative maintenance schedules, illumination monitoring, electrical safety audits, and rapid repair callouts.",
+      "Preventative maintenance contracts, 24/7 photometric illumination health checks, scheduled cleaning, and rapid emergency response.",
+    deliverables: [
+      "24/7 Illumination Audits",
+      "Scheduled Cleaning & LED Care",
+      "Lifecycle Asset Warranty",
+    ],
     icon: Activity,
-    x: 12,
-    y: 52,
-  },
-  {
-    id: 9,
-    name: "Feedback",
-    shortName: "Feedback",
-    tagline: "Lifecycle Review & Optimization",
-    description:
-      "Client satisfaction sign-off, structural performance audits, and lifecycle learnings fed directly into future rollouts.",
-    icon: RotateCcw,
-    x: 12,
-    y: 28,
+    x: 12.0,
+    y: 50.0,
+    svgX: 120,
+    svgY: 310,
+    controlX: 140,
+    controlY: 215,
   },
 ];
 
@@ -141,7 +207,7 @@ export default function ProcessLoop({
   const [activeStepId, setActiveStepId] = useState<number>(1);
   const [isHovered, setIsHovered] = useState<boolean>(false);
 
-  // Auto-advance loop when not hovered to show continuous lifecycle
+  // Auto-advance loop when not hovered to show continuous 8-circle lifecycle
   useEffect(() => {
     if (isHovered) return;
     const interval = setInterval(() => {
@@ -160,34 +226,53 @@ export default function ProcessLoop({
     }
   };
 
+  // Precomputed curved paths between adjacent nodes (Circle i -> Circle i+1)
+  // Arrow from Circle 8 (Maintain & Monitor) curves up to Circle 1 (Define), completing the closed loop.
+  const arrowPaths = [
+    { from: 1, to: 2, path: "M 271.5 142.7 Q 360 105 448.0 101.9" },
+    { from: 2, to: 3, path: "M 544.0 101.6 Q 640 105 721.2 139.6" },
+    { from: 3, to: 4, path: "M 806.7 182.8 Q 860 215 869.3 259.1" },
+    { from: 4, to: 5, path: "M 870.9 353.1 Q 860 405 813.5 433.1" },
+    { from: 5, to: 6, path: "M 728.5 477.3 Q 640 515 552.0 518.1" },
+    { from: 6, to: 7, path: "M 456.0 518.4 Q 360 515 278.8 480.4" },
+    { from: 7, to: 8, path: "M 193.3 437.2 Q 140 405 130.7 360.9" },
+    { from: 8, to: 1, path: "M 129.1 266.9 Q 140 215 186.5 186.9" }, // completes closed loop back to 1
+  ];
+
   return (
     <div
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className={`relative w-full rounded-2xl bg-[#14161A] border border-white/10 overflow-hidden select-none transition-all duration-300 ${
-        compact ? "p-4 min-h-[360px]" : "p-6 sm:p-8 min-h-[500px]"
+      className={`relative w-full rounded-3xl bg-[#14161A] border border-white/10 overflow-hidden select-none transition-all duration-300 shadow-2xl ${
+        compact ? "p-4 sm:p-5 min-h-[380px]" : "p-6 sm:p-8 min-h-[520px]"
       }`}
     >
-      {/* Background Subtle Grid */}
+      {/* Background Subtle Tech Matrix Grid */}
       <div className="absolute inset-0 bg-[radial-gradient(#F5B82E_1px,transparent_1px)] [background-size:24px_24px] opacity-10 pointer-events-none" />
 
       {/* Top Header Label */}
-      <div className="relative z-10 flex items-center justify-between mb-2">
+      <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 mb-3 pb-3 border-b border-white/10">
         <div className="flex items-center gap-2">
-          <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-ping" />
-          <span className="text-[10px] sm:text-xs font-oswald uppercase tracking-widest text-[#F5B82E] font-bold">
-            CONTINUOUS 9-STAGE PROCESS LOOP
+          <span className="w-2.5 h-2.5 rounded-full bg-[#F5B82E] animate-ping" />
+          <span className="text-[11px] sm:text-xs font-oswald uppercase tracking-widest text-[#F5B82E] font-bold">
+            CONTINUOUS 8-STAGE EXECUTION LOOP
+          </span>
+          <span className="text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-gray-300 font-roboto font-medium hidden sm:inline-block">
+            Closed Lifecycle
           </span>
         </div>
-        <span className="text-[10px] font-roboto text-gray-400">
-          Hover any circle to inspect phase
-        </span>
+        <div className="flex items-center gap-2 text-[10px] sm:text-xs font-roboto text-gray-400">
+          <span className="hidden md:inline">Hover any circle to inspect:</span>
+          <span className="text-[#F5B82E] font-semibold">
+            {activeStep.id}. {activeStep.name}
+          </span>
+        </div>
       </div>
 
-      {/* SVG Container for the Circle Loop & Connecting Directed Arrows */}
+      {/* SVG Container for the 8 Circles & Curved Connecting Arrows */}
       <div
         className={`relative w-full mx-auto ${
-          compact ? "h-[310px]" : "h-[420px] sm:h-[460px]"
+          compact ? "h-[320px] sm:h-[350px]" : "h-[420px] sm:h-[480px]"
         }`}
       >
         <svg
@@ -196,7 +281,7 @@ export default function ProcessLoop({
           preserveAspectRatio="xMidYMid meet"
         >
           <defs>
-            {/* Arrowhead marker - Default gray */}
+            {/* Arrowhead marker - Default subtle dark gray */}
             <marker
               id="arrow-default"
               viewBox="0 0 10 10"
@@ -206,10 +291,10 @@ export default function ProcessLoop({
               markerHeight="6"
               orient="auto-start-reverse"
             >
-              <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#6B7280" />
+              <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#4B5563" />
             </marker>
 
-            {/* Arrowhead marker - Active Gold */}
+            {/* Arrowhead marker - Active Golden Yellow */}
             <marker
               id="arrow-active"
               viewBox="0 0 10 10"
@@ -222,74 +307,79 @@ export default function ProcessLoop({
               <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F5B82E" />
             </marker>
 
-            {/* Animated Golden Gradient for Connector Lines */}
-            <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#F5B82E" stopOpacity="0.9" />
+            {/* Golden Gradient for Active Glowing Flow */}
+            <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#F5B82E" stopOpacity="0.8" />
               <stop offset="100%" stopColor="#FFD56B" stopOpacity="1" />
             </linearGradient>
+
+            {/* Subtle Guide Ellipse Dash Pattern */}
+            <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#F5B82E" stopOpacity="0.08" />
+              <stop offset="100%" stopColor="transparent" stopOpacity="0" />
+            </radialGradient>
           </defs>
 
-          {/* Directed Connecting Arrows Between Nodes in Exact Clockwise Order */}
-          {processSteps.map((step, idx) => {
-            const nextStep =
-              processSteps[(idx + 1) % processSteps.length];
-            const isStepActive =
-              activeStepId === step.id || activeStepId === nextStep.id;
+          {/* Ambient Center Glow */}
+          <ellipse
+            cx="500"
+            cy="310"
+            rx="320"
+            ry="180"
+            fill="url(#centerGlow)"
+          />
 
-            // Coordinates in SVG 1000x620 grid
-            const x1 = (step.x / 100) * 1000;
-            const y1 = (step.y / 100) * 620;
-            const x2 = (nextStep.x / 100) * 1000;
-            const y2 = (nextStep.y / 100) * 620;
+          {/* Faint Outer Orbit Reference Ring */}
+          <ellipse
+            cx="500"
+            cy="310"
+            rx="380"
+            ry="210"
+            fill="none"
+            stroke="#1F242D"
+            strokeWidth="1.5"
+            strokeDasharray="4 8"
+          />
 
-            // Calculate directional offset so arrows start and end just outside the circle radius (r=42)
-            const angle = Math.atan2(y2 - y1, x2 - x1);
-            const radius = 46;
-            const startX = x1 + Math.cos(angle) * radius;
-            const startY = y1 + Math.sin(angle) * radius;
-            const endX = x2 - Math.cos(angle) * radius;
-            const endY = y2 - Math.sin(angle) * radius;
+          {/* 8 Directed Curved Arrows Connecting Circles in Clockwise Order */}
+          {arrowPaths.map((item) => {
+            const isStepActive = activeStepId === item.from;
+            const isTargetActive = activeStepId === item.to;
+            const isHighlighted = isStepActive || isTargetActive;
 
             return (
-              <g key={`arrow-${step.id}`}>
-                {/* Background Shadow line */}
-                <line
-                  x1={startX}
-                  y1={startY}
-                  x2={endX}
-                  y2={endY}
-                  stroke="#1E232B"
+              <g key={`curved-arrow-${item.from}-${item.to}`}>
+                {/* Darker background shadow curve */}
+                <path
+                  d={item.path}
+                  fill="none"
+                  stroke="#181B22"
                   strokeWidth="8"
                   strokeLinecap="round"
                 />
 
-                {/* Main Connector Line */}
-                <line
-                  x1={startX}
-                  y1={startY}
-                  x2={endX}
-                  y2={endY}
-                  stroke={isStepActive ? "#F5B82E" : "#374151"}
-                  strokeWidth={isStepActive ? "3.5" : "2"}
-                  strokeDasharray={
-                    step.id === 9 ? "6 4" : isStepActive ? "none" : "none"
-                  }
+                {/* Main Curved Arrow Arc */}
+                <path
+                  d={item.path}
+                  fill="none"
+                  stroke={isHighlighted ? "#F5B82E" : "#374151"}
+                  strokeWidth={isHighlighted ? "3.5" : "2"}
                   markerEnd={
-                    isStepActive ? "url(#arrow-active)" : "url(#arrow-default)"
+                    isHighlighted ? "url(#arrow-active)" : "url(#arrow-default)"
                   }
                   className="transition-all duration-300"
                 />
 
-                {/* Animated traveling pulse dot when active */}
-                {activeStepId === step.id && (
+                {/* Animated Clockwise Traveling Light Pulse when Active */}
+                {isStepActive && (
                   <circle
-                    r="4"
+                    r="4.5"
                     fill="#F5B82E"
                     className="filter drop-shadow-[0_0_8px_#F5B82E]"
                   >
                     <animateMotion
-                      path={`M ${startX} ${startY} L ${endX} ${endY}`}
-                      dur="1.2s"
+                      path={item.path}
+                      dur="1.4s"
                       repeatCount="indefinite"
                     />
                   </circle>
@@ -299,7 +389,7 @@ export default function ProcessLoop({
           })}
         </svg>
 
-        {/* Circular HTML Nodes Positioned Over the SVG */}
+        {/* 8 Circular Interactive HTML Nodes Positioned Over SVG */}
         {processSteps.map((step) => {
           const isActive = activeStepId === step.id;
           const Icon = step.icon;
@@ -323,21 +413,21 @@ export default function ProcessLoop({
                     : "w-16 h-16 sm:w-20 sm:h-20"
                 } ${
                   isActive
-                    ? "bg-[#F5B82E] text-black scale-110 ring-4 ring-[#F5B82E]/30 shadow-[0_0_30px_rgba(245,184,46,0.5)] font-bold"
+                    ? "bg-[#F5B82E] text-black scale-110 ring-4 ring-[#F5B82E]/35 shadow-[0_0_35px_rgba(245,184,46,0.6)] font-bold"
                     : "bg-[#1C2026] text-white border-2 border-white/20 hover:border-[#F5B82E] hover:text-[#F5B82E] hover:scale-105"
                 }`}
               >
                 {/* Step Icon */}
                 <Icon
-                  size={compact ? 15 : 18}
+                  size={compact ? 16 : 19}
                   className={`mb-0.5 transition-colors ${
                     isActive ? "text-black" : "text-gray-300 group-hover:text-[#F5B82E]"
                   }`}
                 />
 
-                {/* Step Title inside circle */}
+                {/* Step Name inside circle */}
                 <span
-                  className={`font-oswald uppercase tracking-tight text-center leading-none ${
+                  className={`font-oswald uppercase tracking-tight text-center leading-none px-1 ${
                     compact ? "text-[8px] sm:text-[9px]" : "text-[9px] sm:text-[11px]"
                   } ${isActive ? "text-black font-extrabold" : "text-gray-200"}`}
                 >
@@ -346,13 +436,13 @@ export default function ProcessLoop({
 
                 {/* Step Number Badge */}
                 <span
-                  className={`absolute -top-1 -right-1 text-[8px] font-oswald font-extrabold w-4 h-4 rounded-full flex items-center justify-center shadow-sm ${
+                  className={`absolute -top-1.5 -right-1.5 text-[8px] sm:text-[9px] font-oswald font-extrabold w-4 h-4 sm:w-5 sm:h-5 rounded-full flex items-center justify-center shadow-md ${
                     isActive
-                      ? "bg-black text-[#F5B82E]"
+                      ? "bg-black text-[#F5B82E] border border-black"
                       : "bg-[#252A33] text-gray-400 border border-white/10"
                   }`}
                 >
-                  {step.id}
+                  0{step.id}
                 </span>
               </div>
             </div>
@@ -360,7 +450,7 @@ export default function ProcessLoop({
         })}
 
         {/* Center Interactive Hub / Information Display */}
-        <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-48 sm:w-72 md:w-80 text-center pointer-events-none z-10 p-3 sm:p-5 rounded-2xl bg-[#16181D]/90 backdrop-blur-md border border-white/10 shadow-2xl">
+        <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-56 sm:w-80 md:w-96 text-center pointer-events-none z-10 p-3.5 sm:p-5 rounded-2xl bg-[#16181D]/95 backdrop-blur-md border border-white/10 shadow-2xl">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeStep.id}
@@ -370,38 +460,56 @@ export default function ProcessLoop({
               transition={{ duration: 0.2 }}
               className="space-y-1.5"
             >
+              {/* Badge */}
               <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#F5B82E]/15 border border-[#F5B82E]/30 text-[10px] font-oswald uppercase tracking-wider text-[#F5B82E] font-bold">
                 <Sparkles size={10} />
-                <span>Phase 0{activeStep.id} of 09</span>
+                <span>Circle 0{activeStep.id} of 08</span>
               </div>
 
-              <h4 className="font-oswald text-lg sm:text-2xl font-bold uppercase tracking-wide text-white leading-tight">
+              {/* Step Title */}
+              <h4 className="font-oswald text-xl sm:text-2xl font-bold uppercase tracking-wide text-white leading-tight">
                 {activeStep.name}
               </h4>
 
-              <div className="text-[11px] font-oswald uppercase tracking-wider text-[#F5B82E] font-semibold">
-                {activeStep.tagline}
+              {/* Tagline / Subtitle */}
+              <div className="text-[10px] sm:text-xs font-oswald uppercase tracking-wider text-[#F5B82E] font-semibold leading-snug">
+                ({activeStep.tagline})
               </div>
 
-              <p className="text-[10px] sm:text-xs text-gray-300 font-roboto leading-relaxed line-clamp-3">
+              {/* Description */}
+              <p className="text-[10px] sm:text-xs text-gray-300 font-roboto leading-relaxed line-clamp-2 sm:line-clamp-3">
                 {activeStep.description}
               </p>
+
+              {/* Key Deliverables */}
+              <div className="pt-1.5 hidden sm:flex items-center justify-center gap-2 text-[9px] text-gray-400 font-roboto flex-wrap">
+                {activeStep.deliverables.map((del, dIdx) => (
+                  <span
+                    key={dIdx}
+                    className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white/5 border border-white/10 text-gray-300"
+                  >
+                    <CheckCircle2 size={9} className="text-[#F5B82E]" />
+                    <span>{del}</span>
+                  </span>
+                ))}
+              </div>
             </motion.div>
           </AnimatePresence>
         </div>
       </div>
 
       {/* Bottom Closed Loop Clarification Indicator */}
-      <div className="relative z-10 pt-2 border-t border-white/10 flex items-center justify-between text-[11px] font-roboto text-gray-400">
-        <div className="flex items-center gap-1.5">
+      <div className="relative z-10 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] font-roboto text-gray-400">
+        <div className="flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-[#F5B82E]" />
           <span>
-            <strong>Loop Closes:</strong> Feedback automatically informs next project Define phase
+            <strong>Loop Closes:</strong> Circle 8 (Maintain & Monitor) feeds directly back into Circle 1 (Define) for the next rollout cycle.
           </span>
         </div>
-        <span className="text-[#F5B82E] font-oswald uppercase tracking-wider font-bold">
-          Zero-Failure Guarantee
-        </span>
+        <div className="flex items-center gap-1.5 text-[#F5B82E] font-oswald uppercase tracking-wider font-bold">
+          <span>8-Stage Closed Loop Guarantee</span>
+          <ArrowRight size={12} />
+        </div>
       </div>
     </div>
   );

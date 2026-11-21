@@ -10,6 +10,7 @@ import {
 } from "motion/react";
 import Image from "next/image";
 import SectionTitle from "./SectionTitle";
+import ProcessLoop from "./ProcessLoop";
 import { Search, Hammer, ShieldCheck } from "lucide-react";
 
 const serviceColumns = [
@@ -66,19 +67,24 @@ export default function ServicesSection() {
       </motion.div>
 
       {/* Main Content */}
-      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
-          title="PROCESS & EXECUTION"
+          title="HOW WE DO IT — 8-STAGE EXECUTION LOOP"
           theme="dark"
           subtitleReact={
             <span>
-              How we do it @ <strong className="font-semibold text-white">Signage Group</strong> — From initial concept definition to flawless installation.
+              How we do it @ <strong className="font-semibold text-white">Signage Group</strong> — From initial site audit to 24/7 illumination audits & asset care.
             </span>
           }
         />
 
-        {/* 3 Columns */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-14">
+        {/* Interactive 8-Circle Closed Process Loop */}
+        <div className="mt-12 mb-16">
+          <ProcessLoop />
+        </div>
+
+        {/* 3 Executive Pillars */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-14 pt-12 border-t border-white/10">
           {serviceColumns.map((col, index) => (
             <motion.div
               key={col.title}
