@@ -6,6 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import SignageGroupLogo from "./SignageGroupLogo";
 import { whatWeDoCategories } from "@/data/whatWeDoData";
+import ProcessLoop from "./ProcessLoop";
 import {
   ChevronDown,
   Menu,
@@ -204,6 +205,7 @@ export default function Header() {
   const [hoveredWhatWeDoSlug, setHoveredWhatWeDoSlug] = useState<string>(
     whatWeDoCategories[1]?.slug || "architectural-signs-wayfinding"
   );
+  const [whatWeDoView, setWhatWeDoView] = useState<"split" | "loop">("split");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
 
@@ -389,7 +391,7 @@ export default function Header() {
               onMouseLeave={handleMouseLeave}
             >
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                {/* SPECIAL INTERACTIVE WHAT WE DO MEGA DROPDOWN (FROM EXCEL DATASET) */}
+                {/* SPECIAL INTERACTIVE WHAT WE DO MEGA DROPDOWN (FROM EXCEL DATASET + PROCESS LOOP) */}
                 {activeCategory.id === "what-we-do" ? (
                   <motion.div
                     key="what-we-do-mega-menu"
@@ -397,178 +399,178 @@ export default function Header() {
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, y: -6, scale: 0.99 }}
                     transition={{ duration: 0.2, ease: "easeOut" }}
-                    className="bg-white text-gray-900 rounded-3xl shadow-[0_25px_70px_-15px_rgba(0,0,0,0.35)] border border-gray-100 p-6 xl:p-7 flex items-stretch gap-6 xl:gap-7"
+                    className="bg-white text-gray-900 rounded-3xl shadow-[0_25px_70px_-15px_rgba(0,0,0,0.35)] border border-gray-100 p-6 xl:p-7"
                   >
-                    {/* Left Box: Dynamic Featured Photo Card that changes with category hover */}
-                    <Link
-                      href={`/what-we-do/${activeWhatWeDoCategory.slug}`}
-                      onClick={() => setActiveDropdown(null)}
-                      className="relative w-72 xl:w-80 h-[380px] rounded-2xl overflow-hidden group cursor-pointer flex-shrink-0 shadow-md bg-gray-900 block"
-                    >
-                      <Image
-                        src={activeWhatWeDoCategory.image}
-                        alt={activeWhatWeDoCategory.title}
-                        fill
-                        sizes="(max-width: 1280px) 288px, 320px"
-                        className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
-                      />
+                    {/* Top Switcher Bar */}
+                    <div className="flex items-center justify-between pb-3.5 mb-4 border-b border-gray-100">
+                      <div className="flex items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => setWhatWeDoView("split")}
+                          className={`px-3.5 py-1.5 rounded-full text-xs font-oswald uppercase tracking-wider font-bold transition-all cursor-pointer ${
+                            whatWeDoView === "split"
+                              ? "bg-[#121417] text-[#F5B82E] shadow"
+                              : "bg-gray-100 text-gray-600 hover:text-black hover:bg-gray-200"
+                          }`}
+                        >
+                          7 Core Capabilities
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setWhatWeDoView("loop")}
+                          className={`px-3.5 py-1.5 rounded-full text-xs font-oswald uppercase tracking-wider font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
+                            whatWeDoView === "loop"
+                              ? "bg-[#121417] text-[#F5B82E] shadow"
+                              : "bg-gray-100 text-gray-600 hover:text-black hover:bg-gray-200"
+                          }`}
+                        >
+                          <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-ping" />
+                          <span>9-Stage Execution Loop</span>
+                        </button>
+                      </div>
 
-                      {/* Gradient Overlay */}
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-black/10" />
-
-                      {/* Top Badge */}
-                      <div className="absolute top-4 left-4">
-                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-oswald uppercase tracking-widest text-white border border-white/25">
-                          <Sparkles size={11} className="text-[#F5B82E]" />
-                          {activeWhatWeDoCategory.badge}
+                      <div className="flex items-center gap-4">
+                        <span className="text-[10px] text-gray-400 font-roboto hidden lg:inline">
+                          Define → Design → Translate → Estimate → Prototype → Produce → Install → Maintain & Monitor → Feedback
                         </span>
-                      </div>
-
-                      {/* Bottom Card Title + Circular Arrow Button */}
-                      <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
-                        <div>
-                          <span className="text-[10px] font-oswald uppercase tracking-wider text-[#F5B82E] font-bold block mb-0.5">
-                            Category 0{activeWhatWeDoCategory.sNo}
-                          </span>
-                          <h4 className="font-oswald text-xl xl:text-2xl font-bold uppercase tracking-wide text-white leading-tight">
-                            {activeWhatWeDoCategory.shortTitle}
-                          </h4>
-                          <p className="text-xs text-gray-300 font-roboto mt-1 line-clamp-2">
-                            {activeWhatWeDoCategory.shortDescription}
-                          </p>
-                        </div>
-
-                        {/* Circular Arrow Button */}
-                        <div className="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 group-hover:bg-[#F5B82E] transition-all duration-300">
-                          <ArrowRight size={16} />
-                        </div>
-                      </div>
-                    </Link>
-
-                    {/* Center Box: The 7 Categories from Excel with Interactive Hover */}
-                    <div className="w-80 xl:w-96 flex flex-col justify-between py-1 border-r border-gray-100 pr-4">
-                      <div>
-                        <div className="flex items-center justify-between text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-3 pb-1 border-b border-gray-100">
-                          <span>CORE CAPABILITIES (EXCEL DATASET)</span>
-                          <span className="text-[#F5B82E] text-[10px]">
-                            Hover to preview
-                          </span>
-                        </div>
-
-                        <div className="space-y-1">
-                          {whatWeDoCategories.map((cat) => {
-                            const isSelected =
-                              cat.slug === activeWhatWeDoCategory.slug;
-
-                            return (
-                              <Link
-                                key={cat.slug}
-                                href={`/what-we-do/${cat.slug}`}
-                                onMouseEnter={() =>
-                                  setHoveredWhatWeDoSlug(cat.slug)
-                                }
-                                onClick={() => setActiveDropdown(null)}
-                                className={`group flex items-center justify-between px-3 py-2 rounded-xl text-xs font-roboto transition-all duration-200 ${
-                                  isSelected
-                                    ? "bg-gray-100 text-black font-semibold shadow-sm border-l-4 border-[#F5B82E]"
-                                    : "text-gray-700 hover:bg-gray-50 hover:text-black"
-                                }`}
-                              >
-                                <div className="flex items-center gap-2.5 truncate">
-                                  <span
-                                    className={`text-[10px] font-oswald font-bold px-1.5 py-0.5 rounded ${
-                                      isSelected
-                                        ? "bg-[#121417] text-[#F5B82E]"
-                                        : "bg-gray-200 text-gray-600 group-hover:bg-[#121417] group-hover:text-white"
-                                    }`}
-                                  >
-                                    0{cat.sNo}
-                                  </span>
-                                  <span className="truncate">{cat.title}</span>
-                                </div>
-                                <ChevronRight
-                                  size={13}
-                                  className={`flex-shrink-0 transition-transform ${
-                                    isSelected
-                                      ? "text-[#F5B82E] translate-x-1"
-                                      : "opacity-40 group-hover:opacity-100"
-                                  }`}
-                                />
-                              </Link>
-                            );
-                          })}
-                        </div>
-                      </div>
-
-                      <div className="pt-3 border-t border-gray-100 mt-2">
                         <Link
                           href="/what-we-do"
                           onClick={() => setActiveDropdown(null)}
-                          className="flex items-center justify-between text-xs font-oswald uppercase tracking-wider text-[#D99A16] hover:text-black font-bold transition-colors"
+                          className="text-xs font-oswald uppercase tracking-wider text-[#D99A16] hover:text-black flex items-center gap-1 font-bold"
                         >
-                          <span>View All 7 Capabilities Hub</span>
-                          <ArrowRight size={13} />
+                          <span>Overview Hub</span>
+                          <ArrowRight size={12} />
                         </Link>
                       </div>
                     </div>
 
-                    {/* Right Box: Dynamic Subcategories & Excerpt Box for the Hovered Category */}
-                    <div className="flex-1 flex flex-col justify-between py-1 bg-[#FAF9F5] border border-stone-200/60 rounded-2xl p-5">
-                      <div>
-                        {/* Header */}
-                        <div className="flex items-center justify-between mb-2">
-                          <span className="text-[10px] font-oswald uppercase tracking-widest text-[#D99A16] font-bold">
-                            SUBCATEGORIES & APPLICATIONS
-                          </span>
-                          <span className="text-[10px] font-roboto text-gray-400">
-                            {activeWhatWeDoCategory.subcategories.length} items
-                          </span>
-                        </div>
-
-                        <h5 className="font-oswald text-base xl:text-lg font-bold text-gray-900 uppercase tracking-wide mb-2">
-                          {activeWhatWeDoCategory.title}
-                        </h5>
-
-                        {/* Text Excerpt from Excel */}
-                        <p className="text-xs text-gray-600 font-roboto leading-relaxed line-clamp-3 mb-4">
-                          {activeWhatWeDoCategory.fullText}
-                        </p>
-
-                        {/* Subcategories Pills Grid */}
-                        <div className="space-y-1.5">
-                          <span className="text-[10px] font-oswald uppercase tracking-wider text-gray-400 font-bold block mb-1">
-                            Included Subcategories:
-                          </span>
-                          <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
-                            {activeWhatWeDoCategory.subcategories.map(
-                              (sub, sIdx) => (
-                                <span
-                                  key={sIdx}
-                                  className="text-[11px] font-roboto px-2.5 py-1 rounded-md bg-white border border-gray-200/80 text-gray-700 shadow-xs flex items-center gap-1"
-                                >
-                                  <span className="w-1.5 h-1.5 rounded-full bg-[#F5B82E]" />
-                                  <span>{sub.title}</span>
-                                </span>
-                              )
-                            )}
-                          </div>
-                        </div>
+                    {/* View 1: Expanded 9-Stage Process Loop Diagram */}
+                    {whatWeDoView === "loop" ? (
+                      <div className="w-full">
+                        <ProcessLoop />
                       </div>
-
-                      {/* Bottom Button linking to the Dedicated Category Page */}
-                      <div className="pt-4 border-t border-stone-200/60 mt-4 flex items-center justify-between">
+                    ) : (
+                      /* View 2: Split View (Photo Card + Categories + Interactive Process Loop) */
+                      <div className="flex items-stretch gap-6 xl:gap-7">
+                        {/* Left Box: Dynamic Featured Photo Card that changes with category hover */}
                         <Link
                           href={`/what-we-do/${activeWhatWeDoCategory.slug}`}
                           onClick={() => setActiveDropdown(null)}
-                          className="w-full py-2.5 px-4 rounded-full bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black font-oswald text-xs uppercase tracking-wider font-bold flex items-center justify-center gap-2 transition-colors duration-300 shadow-sm"
+                          className="relative w-64 xl:w-72 h-[390px] rounded-2xl overflow-hidden group cursor-pointer flex-shrink-0 shadow-md bg-gray-900 block"
                         >
-                          <span>
-                            Explore {activeWhatWeDoCategory.shortTitle} Page
-                          </span>
-                          <ArrowRight size={13} />
+                          <Image
+                            src={activeWhatWeDoCategory.image}
+                            alt={activeWhatWeDoCategory.title}
+                            fill
+                            sizes="(max-width: 1280px) 256px, 288px"
+                            className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+                          />
+
+                          {/* Gradient Overlay */}
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-black/10" />
+
+                          {/* Top Badge */}
+                          <div className="absolute top-4 left-4">
+                            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-oswald uppercase tracking-widest text-white border border-white/25">
+                              <Sparkles size={11} className="text-[#F5B82E]" />
+                              {activeWhatWeDoCategory.badge}
+                            </span>
+                          </div>
+
+                          {/* Bottom Card Title + Circular Arrow Button */}
+                          <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
+                            <div>
+                              <span className="text-[10px] font-oswald uppercase tracking-wider text-[#F5B82E] font-bold block mb-0.5">
+                                Category 0{activeWhatWeDoCategory.sNo}
+                              </span>
+                              <h4 className="font-oswald text-lg xl:text-xl font-bold uppercase tracking-wide text-white leading-tight">
+                                {activeWhatWeDoCategory.shortTitle}
+                              </h4>
+                              <p className="text-xs text-gray-300 font-roboto mt-1 line-clamp-2">
+                                {activeWhatWeDoCategory.shortDescription}
+                              </p>
+                            </div>
+
+                            {/* Circular Arrow Button */}
+                            <div className="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 group-hover:bg-[#F5B82E] transition-all duration-300">
+                              <ArrowRight size={15} />
+                            </div>
+                          </div>
                         </Link>
+
+                        {/* Center Box: The 7 Categories from Excel with Interactive Hover */}
+                        <div className="w-72 xl:w-80 flex flex-col justify-between py-1 border-r border-gray-100 pr-4">
+                          <div>
+                            <div className="flex items-center justify-between text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-2.5 pb-1 border-b border-gray-100">
+                              <span>EXCEL CATEGORIES</span>
+                              <span className="text-[#F5B82E] text-[10px]">
+                                Hover to preview
+                              </span>
+                            </div>
+
+                            <div className="space-y-1">
+                              {whatWeDoCategories.map((cat) => {
+                                const isSelected =
+                                  cat.slug === activeWhatWeDoCategory.slug;
+
+                                return (
+                                  <Link
+                                    key={cat.slug}
+                                    href={`/what-we-do/${cat.slug}`}
+                                    onMouseEnter={() =>
+                                      setHoveredWhatWeDoSlug(cat.slug)
+                                    }
+                                    onClick={() => setActiveDropdown(null)}
+                                    className={`group flex items-center justify-between px-2.5 py-1.5 rounded-xl text-xs font-roboto transition-all duration-200 ${
+                                      isSelected
+                                        ? "bg-gray-100 text-black font-semibold shadow-sm border-l-4 border-[#F5B82E]"
+                                        : "text-gray-700 hover:bg-gray-50 hover:text-black"
+                                    }`}
+                                  >
+                                    <div className="flex items-center gap-2 truncate">
+                                      <span
+                                        className={`text-[9px] font-oswald font-bold px-1.5 py-0.5 rounded ${
+                                          isSelected
+                                            ? "bg-[#121417] text-[#F5B82E]"
+                                            : "bg-gray-200 text-gray-600 group-hover:bg-[#121417] group-hover:text-white"
+                                        }`}
+                                      >
+                                        0{cat.sNo}
+                                      </span>
+                                      <span className="truncate">{cat.title}</span>
+                                    </div>
+                                    <ChevronRight
+                                      size={12}
+                                      className={`flex-shrink-0 transition-transform ${
+                                        isSelected
+                                          ? "text-[#F5B82E] translate-x-1"
+                                          : "opacity-40 group-hover:opacity-100"
+                                      }`}
+                                    />
+                                  </Link>
+                                );
+                              })}
+                            </div>
+                          </div>
+
+                          <div className="pt-2.5 border-t border-gray-100 mt-2">
+                            <button
+                              type="button"
+                              onClick={() => setWhatWeDoView("loop")}
+                              className="w-full flex items-center justify-between text-xs font-oswald uppercase tracking-wider text-[#D99A16] hover:text-black font-bold transition-colors cursor-pointer"
+                            >
+                              <span>View Fullscreen 9-Stage Loop</span>
+                              <ArrowRight size={13} />
+                            </button>
+                          </div>
+                        </div>
+
+                        {/* Right Box: The Interactive Animated Process Loop Component */}
+                        <div className="flex-1 flex flex-col justify-between">
+                          <ProcessLoop compact />
+                        </div>
                       </div>
-                    </div>
+                    )}
                   </motion.div>
                 ) : (
                   /* Standard Mega Menu for About, How We Do, Group Companies */

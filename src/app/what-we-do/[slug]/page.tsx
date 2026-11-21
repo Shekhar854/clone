@@ -4,6 +4,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ProcessLoop from "@/components/ProcessLoop";
 import { whatWeDoCategories } from "@/data/whatWeDoData";
 import {
   ArrowRight,
@@ -403,6 +404,25 @@ export default async function WhatWeDoCategoryPage({
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* 9-Stage Process Lifecycle Loop */}
+        <section className="py-20 bg-[#16181C] border-t border-b border-white/10">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="text-xs font-oswald uppercase tracking-widest text-[#F5B82E] font-bold">
+                End-to-End Methodology
+              </span>
+              <h2 className="font-oswald text-3xl sm:text-4xl uppercase font-bold text-white tracking-wide mt-2">
+                How We Deliver {category.shortTitle}
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-400 font-roboto mt-3 leading-relaxed">
+                Executed through our continuous closed-loop cycle from Define to Feedback.
+              </p>
+            </div>
+
+            <ProcessLoop />
           </div>
         </section>
 
