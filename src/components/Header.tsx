@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
 import Image from "next/image";
 import SignageGroupLogo from "./SignageGroupLogo";
+import { whatWeDoCategories } from "@/data/whatWeDoData";
 import {
   ChevronDown,
   Menu,
@@ -13,6 +14,8 @@ import {
   Phone,
   Sparkles,
   CheckCircle2,
+  ChevronRight,
+  Layers,
 } from "lucide-react";
 
 interface SubItem {
@@ -49,169 +52,158 @@ const dropdownCategories: DropdownCategory[] = [
   {
     id: "about",
     label: "About",
-    href: "#section-about",
+    href: "/#section-about",
     featured: {
       title: "About Signage Group",
       subtitle: "Pioneering visual communication & large-format manufacturing since 1998",
       image:
         "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
       badge: "Since 1998",
-      link: "#section-about",
+      link: "/#section-about",
     },
     col1Title: "COMPANY OVERVIEW",
     col1: [
-      { name: "Company Profile & 25-Year Story", href: "#section-about" },
-      { name: "Leadership & Project Directors", href: "#section-team" },
-      { name: "Our Manufacturing Philosophy", href: "#section-about" },
-      { name: "Milestones & National Footprint", href: "#section-about" },
-      { name: "Core Values & Engineering Culture", href: "#section-about" },
-      { name: "Discover our full journey →", href: "#section-about", isAction: true },
+      { name: "Company Profile & 25-Year Story", href: "/#section-about" },
+      { name: "Leadership & Project Directors", href: "/#section-team" },
+      { name: "Our Manufacturing Philosophy", href: "/#section-about" },
+      { name: "Milestones & National Footprint", href: "/#section-about" },
+      { name: "Core Values & Engineering Culture", href: "/#section-about" },
+      { name: "Discover our full journey →", href: "/#section-about", isAction: true },
     ],
     col2Title: "QUALITY & STANDARDS",
     col2: [
-      { name: "ISO 9001:2015 Certified Quality", href: "#section-about" },
-      { name: "Structural Safety & Wind Load Compliance", href: "#section-about" },
-      { name: "Eco-Friendly Inks & Recyclable Substrates", href: "#section-about" },
-      { name: "Nationwide Logistics & Fleet Network", href: "#section-about" },
-      { name: "Corporate Governance & Accreditations", href: "#section-about" },
-      { name: "Careers & Media Opportunities", href: "#contact-section" },
+      { name: "ISO 9001:2015 Certified Quality", href: "/#section-about" },
+      { name: "Structural Safety & Wind Load Compliance", href: "/#section-about" },
+      { name: "Eco-Friendly Inks & Recyclable Substrates", href: "/#section-about" },
+      { name: "Nationwide Logistics & Fleet Network", href: "/#section-about" },
+      { name: "Corporate Governance & Accreditations", href: "/#section-about" },
+      { name: "Careers & Media Opportunities", href: "/#contact-section" },
     ],
     callout: {
       title: "25+ Years of Excellence",
       description:
         "From bespoke architectural signs to international sporting tournaments, we manufacture ideas that endure.",
       ctaText: "Learn About Us",
-      ctaHref: "#section-about",
+      ctaHref: "/#section-about",
       highlight: "Industry Pioneers",
     },
   },
   {
     id: "what-we-do",
     label: "What We Do",
-    href: "#section-services",
+    href: "/what-we-do",
     featured: {
       title: "Turnkey Brand Solutions",
       subtitle: "Full-spectrum design, fabrication & execution across India",
       image:
         "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80",
       badge: "What We Do",
-      link: "#section-services",
+      link: "/what-we-do",
     },
-    col1Title: "EVENT & ARENA BRANDING",
-    col1: [
-      { name: "Sports Stadium Look & Feel", href: "#section-services" },
-      { name: "Perimeter Boards & Tier Wraps", href: "#section-services" },
-      { name: "Wayfinding & Crowd Flow Signs", href: "#section-services" },
-      { name: "Ceremony & Marquee Structures", href: "#section-services" },
-      { name: "Player Dugouts & Media Backdrops", href: "#section-services" },
-      { name: "Explore all event capabilities →", href: "#section-services", isAction: true },
-    ],
-    col2Title: "RETAIL & OUTDOOR MEDIA",
-    col2: [
-      { name: "Retail POS & Showroom Fixtures", href: "#section-services" },
-      { name: "High-Impact OOH Unipoles & Billboards", href: "#section-services" },
-      { name: "Fleet Wrap & Commercial Vehicles", href: "#section-services" },
-      { name: "Architectural & 3D Metal Signage", href: "#section-services" },
-      { name: "Dynamic LED Lightboxes & Displays", href: "#section-services" },
-      { name: "Operations & Ongoing Maintenance", href: "#section-services" },
-    ],
+    col1Title: "CAPABILITIES",
+    col1: [],
+    col2Title: "SUBCATEGORIES",
+    col2: [],
     callout: {
-      title: "Have a project in mind?",
+      title: "Custom Fabrication",
       description:
         "Tell us what you're planning — our engineering & nationwide production teams deliver turnkey visual solutions in 72 hours.",
       ctaText: "Get a quote",
-      ctaHref: "#contact-section",
+      ctaHref: "/#contact-section",
       highlight: "Turnkey Delivery",
     },
   },
   {
     id: "how-we-do",
     label: "How We Do",
-    href: "#section-services",
+    href: "/#section-services",
     featured: {
       title: "Our 3-Stage Process",
       subtitle: "Define, Translate, and Install with zero margin for error",
       image:
         "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
       badge: "Execution Model",
-      link: "#section-services",
+      link: "/#section-services",
     },
     col1Title: "METHODOLOGY & WORKFLOW",
     col1: [
-      { name: "1. Define & Design (Consultation & 3D)", href: "#section-services" },
-      { name: "2. Translate & Produce (In-House Build)", href: "#section-services" },
-      { name: "3. Install & Monitor (Nationwide Deployment)", href: "#section-services" },
-      { name: "Structural Wind & Load Calculations", href: "#section-services" },
-      { name: "Color Management & Pantone Calibration", href: "#section-services" },
-      { name: "See our complete methodology →", href: "#section-services", isAction: true },
+      { name: "1. Define & Design (Consultation & 3D)", href: "/#section-services" },
+      { name: "2. Translate & Produce (In-House Build)", href: "/#section-services" },
+      { name: "3. Install & Monitor (Nationwide Deployment)", href: "/#section-services" },
+      { name: "Structural Wind & Load Calculations", href: "/#section-services" },
+      { name: "Color Management & Pantone Calibration", href: "/#section-services" },
+      { name: "See our complete methodology →", href: "/#section-services", isAction: true },
     ],
     col2Title: "INFRASTRUCTURE & TECH",
     col2: [
-      { name: "High-Speed Industrial UV Flatbed Printers", href: "#section-services" },
-      { name: "Eco-Solvent & Latex Large Format Tech", href: "#section-services" },
-      { name: "CNC Routers & Precision Laser Cutters", href: "#section-services" },
-      { name: "Automated Channel Letter Benders", href: "#section-services" },
-      { name: "In-House Metal & Acrylic Fabrication", href: "#section-services" },
-      { name: "24/7 Quality Testing & Durability Lab", href: "#section-services" },
+      { name: "High-Speed Industrial UV Flatbed Printers", href: "/#section-services" },
+      { name: "Eco-Solvent & Latex Large Format Tech", href: "/#section-services" },
+      { name: "CNC Routers & Precision Laser Cutters", href: "/#section-services" },
+      { name: "Automated Channel Letter Benders", href: "/#section-services" },
+      { name: "In-House Metal & Acrylic Fabrication", href: "/#section-services" },
+      { name: "24/7 Quality Testing & Durability Lab", href: "/#section-services" },
     ],
     callout: {
       title: "Flawless Precision",
       description:
         "Every millimeter engineered for durability, color fidelity, and structural compliance in extreme weather conditions.",
       ctaText: "View Infrastructure",
-      ctaHref: "#section-services",
+      ctaHref: "/#section-services",
       highlight: "Engineering First",
     },
   },
   {
     id: "group-companies",
     label: "Group Companies",
-    href: "#section-about",
+    href: "/#section-about",
     featured: {
       title: "The Signage Ecosystem",
       subtitle: "Specialized operating units delivering end-to-end synergy",
       image:
         "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
       badge: "Group Network",
-      link: "#section-about",
+      link: "/#section-about",
     },
     col1Title: "CORE OPERATING DIVISIONS",
     col1: [
-      { name: "Signage Event Solutions (Stadiums & Sports)", href: "#section-work" },
-      { name: "Signage Retail & POS (National Showrooms)", href: "#section-services" },
-      { name: "Signage OOH Media (Billboards & Transit)", href: "#section-services" },
-      { name: "Signage Architectural & Wayfinding", href: "#section-about" },
-      { name: "Signage Fleet Graphics (Commercial Wraps)", href: "#section-services" },
-      { name: "Explore our corporate ecosystem →", href: "#section-about", isAction: true },
+      { name: "Signage Event Solutions (Stadiums & Sports)", href: "/#section-work" },
+      { name: "Signage Retail & POS (National Showrooms)", href: "/#section-services" },
+      { name: "Signage OOH Media (Billboards & Transit)", href: "/#section-services" },
+      { name: "Signage Architectural & Wayfinding", href: "/#section-about" },
+      { name: "Signage Fleet Graphics (Commercial Wraps)", href: "/#section-services" },
+      { name: "Explore our corporate ecosystem →", href: "/#section-about", isAction: true },
     ],
     col2Title: "SPECIALIZED ENTITIES",
     col2: [
-      { name: "Signage Print & Tech (Advanced UV & Large Format)", href: "#section-about" },
-      { name: "Signage Turnkey Ops & Maintenance (24/7 Care)", href: "#section-services" },
-      { name: "Signage Nationwide Logistics & Transport", href: "#section-about" },
-      { name: "Signage Sustainable Substrates & Green Media", href: "#section-about" },
-      { name: "Signage Global Tenders & Joint Ventures", href: "#contact-section" },
-      { name: "Signage Engineering & R&D Hub", href: "#section-about" },
+      { name: "Signage Print & Tech (Advanced UV & Large Format)", href: "/#section-about" },
+      { name: "Signage Turnkey Ops & Maintenance (24/7 Care)", href: "/#section-services" },
+      { name: "Signage Nationwide Logistics & Transport", href: "/#section-about" },
+      { name: "Signage Sustainable Substrates & Green Media", href: "/#section-about" },
+      { name: "Signage Global Tenders & Joint Ventures", href: "/#contact-section" },
+      { name: "Signage Engineering & R&D Hub", href: "/#section-about" },
     ],
     callout: {
       title: "Synergistic Scale",
       description:
         "Unified under The Signage Group umbrella to provide seamless turnkey execution without third-party dependencies.",
       ctaText: "Partner With Us",
-      ctaHref: "#contact-section",
+      ctaHref: "/#contact-section",
       highlight: "End-to-End Synergy",
     },
   },
 ];
 
 const directNavLinks = [
-  { name: "Client", href: "#section-clients" },
-  { name: "Contact Us", href: "#contact-section" },
+  { name: "Client", href: "/#section-clients" },
+  { name: "Contact Us", href: "/#contact-section" },
 ];
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+  const [hoveredWhatWeDoSlug, setHoveredWhatWeDoSlug] = useState<string>(
+    whatWeDoCategories[1]?.slug || "architectural-signs-wayfinding"
+  );
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
 
@@ -247,29 +239,38 @@ export default function Header() {
     e: React.MouseEvent<HTMLAnchorElement>,
     href: string
   ) => {
-    if (href.startsWith("#")) {
-      e.preventDefault();
-      const targetId = href.substring(1);
-      const targetElement = document.getElementById(targetId);
-      if (targetElement) {
-        const headerOffset = 80;
-        const elementPosition = targetElement.getBoundingClientRect().top;
-        const offsetPosition =
-          elementPosition + window.pageYOffset - headerOffset;
+    if (href.startsWith("#") || href.startsWith("/#")) {
+      const hashIndex = href.indexOf("#");
+      const targetId = href.substring(hashIndex + 1);
 
-        window.scrollTo({
-          top: offsetPosition,
-          behavior: "smooth",
-        });
+      // If already on homepage, smoothly scroll to element
+      if (typeof window !== "undefined" && window.location.pathname === "/") {
+        e.preventDefault();
+        const targetElement = document.getElementById(targetId);
+        if (targetElement) {
+          const headerOffset = 80;
+          const elementPosition = targetElement.getBoundingClientRect().top;
+          const offsetPosition =
+            elementPosition + window.pageYOffset - headerOffset;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: "smooth",
+          });
+        }
       }
-      setActiveDropdown(null);
-      setMobileMenuOpen(false);
     }
+    setActiveDropdown(null);
+    setMobileMenuOpen(false);
   };
 
   const activeCategory = dropdownCategories.find(
     (c) => c.id === activeDropdown
   );
+
+  const activeWhatWeDoCategory =
+    whatWeDoCategories.find((c) => c.slug === hoveredWhatWeDoSlug) ||
+    whatWeDoCategories[0];
 
   return (
     <>
@@ -283,8 +284,8 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Brand Logo */}
           <Link
-            href="#hero"
-            onClick={(e) => handleNavClick(e, "#hero")}
+            href="/"
+            onClick={(e) => handleNavClick(e, "/#hero")}
             className="flex items-center group flex-shrink-0"
           >
             <SignageGroupLogo variant={scrolled ? "dark" : "light"} />
@@ -358,8 +359,8 @@ export default function Header() {
 
             {/* "Get a quote" CTA Pill Button */}
             <Link
-              href="#contact-section"
-              onClick={(e) => handleNavClick(e, "#contact-section")}
+              href="/#contact-section"
+              onClick={(e) => handleNavClick(e, "/#contact-section")}
               className={`hidden sm:inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full text-xs font-roboto font-bold uppercase tracking-wider transition-all duration-300 shadow-sm group ${
                 scrolled
                   ? "bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black"
@@ -388,156 +389,340 @@ export default function Header() {
               onMouseLeave={handleMouseLeave}
             >
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <motion.div
-                  key={activeCategory.id}
-                  initial={{ opacity: 0, y: -8, scale: 0.99 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: -6, scale: 0.99 }}
-                  transition={{ duration: 0.2, ease: "easeOut" }}
-                  className="bg-white text-gray-900 rounded-3xl shadow-[0_25px_70px_-15px_rgba(0,0,0,0.35)] border border-gray-100 p-6 xl:p-8 flex items-stretch gap-6 xl:gap-8"
-                >
-                  {/* Left Box: MindMarket Photo Card */}
-                  <Link
-                    href={activeCategory.featured.link}
-                    onClick={(e) =>
-                      handleNavClick(e, activeCategory.featured.link)
-                    }
-                    className="relative w-72 xl:w-80 h-[340px] rounded-2xl overflow-hidden group cursor-pointer flex-shrink-0 shadow-md bg-gray-900 block"
+                {/* SPECIAL INTERACTIVE WHAT WE DO MEGA DROPDOWN (FROM EXCEL DATASET) */}
+                {activeCategory.id === "what-we-do" ? (
+                  <motion.div
+                    key="what-we-do-mega-menu"
+                    initial={{ opacity: 0, y: -8, scale: 0.99 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: -6, scale: 0.99 }}
+                    transition={{ duration: 0.2, ease: "easeOut" }}
+                    className="bg-white text-gray-900 rounded-3xl shadow-[0_25px_70px_-15px_rgba(0,0,0,0.35)] border border-gray-100 p-6 xl:p-7 flex items-stretch gap-6 xl:gap-7"
                   >
-                    <Image
-                      src={activeCategory.featured.image}
-                      alt={activeCategory.featured.title}
-                      fill
-                      sizes="(max-width: 1280px) 288px, 320px"
-                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
-                    />
+                    {/* Left Box: Dynamic Featured Photo Card that changes with category hover */}
+                    <Link
+                      href={`/what-we-do/${activeWhatWeDoCategory.slug}`}
+                      onClick={() => setActiveDropdown(null)}
+                      className="relative w-72 xl:w-80 h-[380px] rounded-2xl overflow-hidden group cursor-pointer flex-shrink-0 shadow-md bg-gray-900 block"
+                    >
+                      <Image
+                        src={activeWhatWeDoCategory.image}
+                        alt={activeWhatWeDoCategory.title}
+                        fill
+                        sizes="(max-width: 1280px) 288px, 320px"
+                        className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+                      />
 
-                    {/* Gradient Overlay */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10" />
+                      {/* Gradient Overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-black/10" />
 
-                    {/* Top Badge */}
-                    <div className="absolute top-4 left-4">
-                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-oswald uppercase tracking-widest text-white border border-white/25">
-                        <Sparkles size={11} className="text-[#F5B82E]" />
-                        {activeCategory.featured.badge}
-                      </span>
+                      {/* Top Badge */}
+                      <div className="absolute top-4 left-4">
+                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-oswald uppercase tracking-widest text-white border border-white/25">
+                          <Sparkles size={11} className="text-[#F5B82E]" />
+                          {activeWhatWeDoCategory.badge}
+                        </span>
+                      </div>
+
+                      {/* Bottom Card Title + Circular Arrow Button */}
+                      <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
+                        <div>
+                          <span className="text-[10px] font-oswald uppercase tracking-wider text-[#F5B82E] font-bold block mb-0.5">
+                            Category 0{activeWhatWeDoCategory.sNo}
+                          </span>
+                          <h4 className="font-oswald text-xl xl:text-2xl font-bold uppercase tracking-wide text-white leading-tight">
+                            {activeWhatWeDoCategory.shortTitle}
+                          </h4>
+                          <p className="text-xs text-gray-300 font-roboto mt-1 line-clamp-2">
+                            {activeWhatWeDoCategory.shortDescription}
+                          </p>
+                        </div>
+
+                        {/* Circular Arrow Button */}
+                        <div className="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 group-hover:bg-[#F5B82E] transition-all duration-300">
+                          <ArrowRight size={16} />
+                        </div>
+                      </div>
+                    </Link>
+
+                    {/* Center Box: The 7 Categories from Excel with Interactive Hover */}
+                    <div className="w-80 xl:w-96 flex flex-col justify-between py-1 border-r border-gray-100 pr-4">
+                      <div>
+                        <div className="flex items-center justify-between text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-3 pb-1 border-b border-gray-100">
+                          <span>CORE CAPABILITIES (EXCEL DATASET)</span>
+                          <span className="text-[#F5B82E] text-[10px]">
+                            Hover to preview
+                          </span>
+                        </div>
+
+                        <div className="space-y-1">
+                          {whatWeDoCategories.map((cat) => {
+                            const isSelected =
+                              cat.slug === activeWhatWeDoCategory.slug;
+
+                            return (
+                              <Link
+                                key={cat.slug}
+                                href={`/what-we-do/${cat.slug}`}
+                                onMouseEnter={() =>
+                                  setHoveredWhatWeDoSlug(cat.slug)
+                                }
+                                onClick={() => setActiveDropdown(null)}
+                                className={`group flex items-center justify-between px-3 py-2 rounded-xl text-xs font-roboto transition-all duration-200 ${
+                                  isSelected
+                                    ? "bg-gray-100 text-black font-semibold shadow-sm border-l-4 border-[#F5B82E]"
+                                    : "text-gray-700 hover:bg-gray-50 hover:text-black"
+                                }`}
+                              >
+                                <div className="flex items-center gap-2.5 truncate">
+                                  <span
+                                    className={`text-[10px] font-oswald font-bold px-1.5 py-0.5 rounded ${
+                                      isSelected
+                                        ? "bg-[#121417] text-[#F5B82E]"
+                                        : "bg-gray-200 text-gray-600 group-hover:bg-[#121417] group-hover:text-white"
+                                    }`}
+                                  >
+                                    0{cat.sNo}
+                                  </span>
+                                  <span className="truncate">{cat.title}</span>
+                                </div>
+                                <ChevronRight
+                                  size={13}
+                                  className={`flex-shrink-0 transition-transform ${
+                                    isSelected
+                                      ? "text-[#F5B82E] translate-x-1"
+                                      : "opacity-40 group-hover:opacity-100"
+                                  }`}
+                                />
+                              </Link>
+                            );
+                          })}
+                        </div>
+                      </div>
+
+                      <div className="pt-3 border-t border-gray-100 mt-2">
+                        <Link
+                          href="/what-we-do"
+                          onClick={() => setActiveDropdown(null)}
+                          className="flex items-center justify-between text-xs font-oswald uppercase tracking-wider text-[#D99A16] hover:text-black font-bold transition-colors"
+                        >
+                          <span>View All 7 Capabilities Hub</span>
+                          <ArrowRight size={13} />
+                        </Link>
+                      </div>
                     </div>
 
-                    {/* Bottom Card Title + Circular Arrow Button */}
-                    <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
+                    {/* Right Box: Dynamic Subcategories & Excerpt Box for the Hovered Category */}
+                    <div className="flex-1 flex flex-col justify-between py-1 bg-[#FAF9F5] border border-stone-200/60 rounded-2xl p-5">
                       <div>
-                        <h4 className="font-oswald text-xl xl:text-2xl font-bold uppercase tracking-wide text-white leading-tight">
-                          {activeCategory.featured.title}
-                        </h4>
-                        <p className="text-xs text-gray-300 font-roboto mt-1 line-clamp-2">
-                          {activeCategory.featured.subtitle}
+                        {/* Header */}
+                        <div className="flex items-center justify-between mb-2">
+                          <span className="text-[10px] font-oswald uppercase tracking-widest text-[#D99A16] font-bold">
+                            SUBCATEGORIES & APPLICATIONS
+                          </span>
+                          <span className="text-[10px] font-roboto text-gray-400">
+                            {activeWhatWeDoCategory.subcategories.length} items
+                          </span>
+                        </div>
+
+                        <h5 className="font-oswald text-base xl:text-lg font-bold text-gray-900 uppercase tracking-wide mb-2">
+                          {activeWhatWeDoCategory.title}
+                        </h5>
+
+                        {/* Text Excerpt from Excel */}
+                        <p className="text-xs text-gray-600 font-roboto leading-relaxed line-clamp-3 mb-4">
+                          {activeWhatWeDoCategory.fullText}
+                        </p>
+
+                        {/* Subcategories Pills Grid */}
+                        <div className="space-y-1.5">
+                          <span className="text-[10px] font-oswald uppercase tracking-wider text-gray-400 font-bold block mb-1">
+                            Included Subcategories:
+                          </span>
+                          <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
+                            {activeWhatWeDoCategory.subcategories.map(
+                              (sub, sIdx) => (
+                                <span
+                                  key={sIdx}
+                                  className="text-[11px] font-roboto px-2.5 py-1 rounded-md bg-white border border-gray-200/80 text-gray-700 shadow-xs flex items-center gap-1"
+                                >
+                                  <span className="w-1.5 h-1.5 rounded-full bg-[#F5B82E]" />
+                                  <span>{sub.title}</span>
+                                </span>
+                              )
+                            )}
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Bottom Button linking to the Dedicated Category Page */}
+                      <div className="pt-4 border-t border-stone-200/60 mt-4 flex items-center justify-between">
+                        <Link
+                          href={`/what-we-do/${activeWhatWeDoCategory.slug}`}
+                          onClick={() => setActiveDropdown(null)}
+                          className="w-full py-2.5 px-4 rounded-full bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black font-oswald text-xs uppercase tracking-wider font-bold flex items-center justify-center gap-2 transition-colors duration-300 shadow-sm"
+                        >
+                          <span>
+                            Explore {activeWhatWeDoCategory.shortTitle} Page
+                          </span>
+                          <ArrowRight size={13} />
+                        </Link>
+                      </div>
+                    </div>
+                  </motion.div>
+                ) : (
+                  /* Standard Mega Menu for About, How We Do, Group Companies */
+                  <motion.div
+                    key={activeCategory.id}
+                    initial={{ opacity: 0, y: -8, scale: 0.99 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: -6, scale: 0.99 }}
+                    transition={{ duration: 0.2, ease: "easeOut" }}
+                    className="bg-white text-gray-900 rounded-3xl shadow-[0_25px_70px_-15px_rgba(0,0,0,0.35)] border border-gray-100 p-6 xl:p-8 flex items-stretch gap-6 xl:gap-8"
+                  >
+                    {/* Left Box: MindMarket Photo Card */}
+                    <Link
+                      href={activeCategory.featured.link}
+                      onClick={(e) =>
+                        handleNavClick(e, activeCategory.featured.link)
+                      }
+                      className="relative w-72 xl:w-80 h-[340px] rounded-2xl overflow-hidden group cursor-pointer flex-shrink-0 shadow-md bg-gray-900 block"
+                    >
+                      <Image
+                        src={activeCategory.featured.image}
+                        alt={activeCategory.featured.title}
+                        fill
+                        sizes="(max-width: 1280px) 288px, 320px"
+                        className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+                      />
+
+                      {/* Gradient Overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10" />
+
+                      {/* Top Badge */}
+                      <div className="absolute top-4 left-4">
+                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-oswald uppercase tracking-widest text-white border border-white/25">
+                          <Sparkles size={11} className="text-[#F5B82E]" />
+                          {activeCategory.featured.badge}
+                        </span>
+                      </div>
+
+                      {/* Bottom Card Title + Circular Arrow Button */}
+                      <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
+                        <div>
+                          <h4 className="font-oswald text-xl xl:text-2xl font-bold uppercase tracking-wide text-white leading-tight">
+                            {activeCategory.featured.title}
+                          </h4>
+                          <p className="text-xs text-gray-300 font-roboto mt-1 line-clamp-2">
+                            {activeCategory.featured.subtitle}
+                          </p>
+                        </div>
+
+                        {/* Circular Arrow Button */}
+                        <div className="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 group-hover:bg-[#F5B82E] transition-all duration-300">
+                          <ArrowRight size={16} />
+                        </div>
+                      </div>
+                    </Link>
+
+                    {/* Center Box: Two Columns of Links */}
+                    <div className="flex-1 grid grid-cols-2 gap-x-8 gap-y-1 py-1">
+                      {/* Column 1 */}
+                      <div className="space-y-1.5">
+                        <div className="text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-3 pb-1 border-b border-gray-100">
+                          {activeCategory.col1Title}
+                        </div>
+                        <div className="space-y-1">
+                          {activeCategory.col1.map((item, idx) => (
+                            <Link
+                              key={idx}
+                              href={item.href}
+                              onClick={(e) => handleNavClick(e, item.href)}
+                              className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${
+                                item.isAction
+                                  ? "text-[#D99A16] font-bold mt-2 hover:underline"
+                                  : "text-gray-700 hover:text-black hover:translate-x-1"
+                              }`}
+                            >
+                              <span
+                                className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${
+                                  item.isAction
+                                    ? "bg-[#F5B82E]"
+                                    : "bg-gray-300 group-hover:bg-[#F5B82E]"
+                                }`}
+                              />
+                              <span>{item.name}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+
+                      {/* Column 2 */}
+                      <div className="space-y-1.5">
+                        <div className="text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-3 pb-1 border-b border-gray-100">
+                          {activeCategory.col2Title}
+                        </div>
+                        <div className="space-y-1">
+                          {activeCategory.col2.map((item, idx) => (
+                            <Link
+                              key={idx}
+                              href={item.href}
+                              onClick={(e) => handleNavClick(e, item.href)}
+                              className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${
+                                item.isAction
+                                  ? "text-[#D99A16] font-bold mt-2 hover:underline"
+                                  : "text-gray-700 hover:text-black hover:translate-x-1"
+                              }`}
+                            >
+                              <span
+                                className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${
+                                  item.isAction
+                                    ? "bg-[#F5B82E]"
+                                    : "bg-gray-300 group-hover:bg-[#F5B82E]"
+                                }`}
+                              />
+                              <span>{item.name}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Right Box: Quick Project Callout Card */}
+                    <div className="w-64 xl:w-72 bg-[#F8F7F3] border border-stone-200/70 rounded-2xl p-5 flex flex-col justify-between flex-shrink-0">
+                      <div>
+                        <div className="inline-flex items-center gap-1 text-[10px] font-oswald uppercase tracking-widest text-amber-700 font-bold bg-amber-50 px-2 py-0.5 rounded mb-2">
+                          <CheckCircle2 size={11} />
+                          {activeCategory.callout.highlight}
+                        </div>
+                        <h5 className="font-oswald text-lg font-bold text-gray-900 uppercase tracking-wide leading-snug">
+                          {activeCategory.callout.title}
+                        </h5>
+                        <p className="text-xs text-gray-600 font-roboto leading-relaxed mt-2">
+                          {activeCategory.callout.description}
                         </p>
                       </div>
 
-                      {/* White circle with arrow button (MindMarket style) */}
-                      <div className="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 group-hover:bg-[#F5B82E] transition-all duration-300">
-                        <ArrowRight size={16} />
+                      <div className="space-y-3 pt-4 border-t border-stone-200/60 mt-4">
+                        <Link
+                          href={activeCategory.callout.ctaHref}
+                          onClick={(e) =>
+                            handleNavClick(e, activeCategory.callout.ctaHref)
+                          }
+                          className="w-full py-2.5 px-4 rounded-full bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black font-oswald text-xs uppercase tracking-wider font-bold flex items-center justify-center gap-2 transition-colors duration-300 shadow-sm"
+                        >
+                          <span>{activeCategory.callout.ctaText}</span>
+                          <ArrowRight size={13} />
+                        </Link>
+
+                        <div className="flex items-center justify-center gap-1.5 text-[11px] text-gray-500 font-roboto">
+                          <Phone size={11} className="text-[#F5B82E]" />
+                          <span>Direct: +91 (0) 11 2681 1234</span>
+                        </div>
                       </div>
                     </div>
-                  </Link>
-
-                  {/* Center Box: Two Columns of Links */}
-                  <div className="flex-1 grid grid-cols-2 gap-x-8 gap-y-1 py-1">
-                    {/* Column 1 */}
-                    <div className="space-y-1.5">
-                      <div className="text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-3 pb-1 border-b border-gray-100">
-                        {activeCategory.col1Title}
-                      </div>
-                      <div className="space-y-1">
-                        {activeCategory.col1.map((item, idx) => (
-                          <Link
-                            key={idx}
-                            href={item.href}
-                            onClick={(e) => handleNavClick(e, item.href)}
-                            className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${
-                              item.isAction
-                                ? "text-[#D99A16] font-bold mt-2 hover:underline"
-                                : "text-gray-700 hover:text-black hover:translate-x-1"
-                            }`}
-                          >
-                            <span
-                              className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${
-                                item.isAction
-                                  ? "bg-[#F5B82E]"
-                                  : "bg-gray-300 group-hover:bg-[#F5B82E]"
-                              }`}
-                            />
-                            <span>{item.name}</span>
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-
-                    {/* Column 2 */}
-                    <div className="space-y-1.5">
-                      <div className="text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-3 pb-1 border-b border-gray-100">
-                        {activeCategory.col2Title}
-                      </div>
-                      <div className="space-y-1">
-                        {activeCategory.col2.map((item, idx) => (
-                          <Link
-                            key={idx}
-                            href={item.href}
-                            onClick={(e) => handleNavClick(e, item.href)}
-                            className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${
-                              item.isAction
-                                ? "text-[#D99A16] font-bold mt-2 hover:underline"
-                                : "text-gray-700 hover:text-black hover:translate-x-1"
-                            }`}
-                          >
-                            <span
-                              className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${
-                                item.isAction
-                                  ? "bg-[#F5B82E]"
-                                  : "bg-gray-300 group-hover:bg-[#F5B82E]"
-                              }`}
-                            />
-                            <span>{item.name}</span>
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Right Box: Quick Project Callout Card */}
-                  <div className="w-64 xl:w-72 bg-[#F8F7F3] border border-stone-200/70 rounded-2xl p-5 flex flex-col justify-between flex-shrink-0">
-                    <div>
-                      <div className="inline-flex items-center gap-1 text-[10px] font-oswald uppercase tracking-widest text-amber-700 font-bold bg-amber-50 px-2 py-0.5 rounded mb-2">
-                        <CheckCircle2 size={11} />
-                        {activeCategory.callout.highlight}
-                      </div>
-                      <h5 className="font-oswald text-lg font-bold text-gray-900 uppercase tracking-wide leading-snug">
-                        {activeCategory.callout.title}
-                      </h5>
-                      <p className="text-xs text-gray-600 font-roboto leading-relaxed mt-2">
-                        {activeCategory.callout.description}
-                      </p>
-                    </div>
-
-                    <div className="space-y-3 pt-4 border-t border-stone-200/60 mt-4">
-                      <Link
-                        href={activeCategory.callout.ctaHref}
-                        onClick={(e) =>
-                          handleNavClick(e, activeCategory.callout.ctaHref)
-                        }
-                        className="w-full py-2.5 px-4 rounded-full bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black font-oswald text-xs uppercase tracking-wider font-bold flex items-center justify-center gap-2 transition-colors duration-300 shadow-sm"
-                      >
-                        <span>{activeCategory.callout.ctaText}</span>
-                        <ArrowRight size={13} />
-                      </Link>
-
-                      <div className="flex items-center justify-center gap-1.5 text-[11px] text-gray-500 font-roboto">
-                        <Phone size={11} className="text-[#F5B82E]" />
-                        <span>Direct: +91 (0) 11 2681 1234</span>
-                      </div>
-                    </div>
-                  </div>
-                </motion.div>
+                  </motion.div>
+                )}
               </div>
             </div>
           )}
@@ -592,46 +777,81 @@ export default function Header() {
 
                     {isExpanded && (
                       <div className="pt-2 pb-3 space-y-3 pl-2">
-                        {/* Mini featured card */}
-                        <Link
-                          href={cat.featured.link}
-                          onClick={(e) => handleNavClick(e, cat.featured.link)}
-                          className="relative h-28 rounded-xl overflow-hidden block shadow"
-                        >
-                          <Image
-                            src={cat.featured.image}
-                            alt={cat.featured.title}
-                            fill
-                            className="object-cover"
-                          />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
-                          <div className="absolute bottom-2 left-3 right-3 flex items-center justify-between">
-                            <span className="font-oswald text-xs uppercase font-bold text-white">
-                              {cat.featured.title}
-                            </span>
-                            <span className="w-6 h-6 rounded-full bg-white text-black flex items-center justify-center text-[10px]">
-                              →
-                            </span>
-                          </div>
-                        </Link>
-
-                        {/* Links list */}
-                        <div className="space-y-1.5 pl-2">
-                          {[...cat.col1, ...cat.col2].map((sub, sIdx) => (
+                        {cat.id === "what-we-do" ? (
+                          /* Mobile special 7 categories from Excel */
+                          <div className="space-y-2">
+                            {whatWeDoCategories.map((wwd) => (
+                              <Link
+                                key={wwd.slug}
+                                href={`/what-we-do/${wwd.slug}`}
+                                onClick={() => setMobileMenuOpen(false)}
+                                className="block p-3 rounded-xl bg-white/5 border border-white/5 hover:border-[#F5B82E] transition-colors"
+                              >
+                                <div className="text-[10px] font-oswald uppercase text-[#F5B82E] font-bold">
+                                  Category 0{wwd.sNo}
+                                </div>
+                                <div className="text-xs font-oswald uppercase text-white font-bold">
+                                  {wwd.title}
+                                </div>
+                                <div className="text-[10px] text-gray-400 font-roboto mt-0.5 line-clamp-1">
+                                  {wwd.shortDescription}
+                                </div>
+                              </Link>
+                            ))}
                             <Link
-                              key={sIdx}
-                              href={sub.href}
-                              onClick={(e) => handleNavClick(e, sub.href)}
-                              className={`block text-xs py-1 transition-colors ${
-                                sub.isAction
-                                  ? "text-[#F5B82E] font-bold"
-                                  : "text-gray-300 hover:text-white"
-                              }`}
+                              href="/what-we-do"
+                              onClick={() => setMobileMenuOpen(false)}
+                              className="block text-center text-xs font-oswald uppercase text-[#F5B82E] font-bold py-2"
                             >
-                              • {sub.name}
+                              View All 7 Capabilities →
                             </Link>
-                          ))}
-                        </div>
+                          </div>
+                        ) : (
+                          <>
+                            {/* Mini featured card */}
+                            <Link
+                              href={cat.featured.link}
+                              onClick={(e) =>
+                                handleNavClick(e, cat.featured.link)
+                              }
+                              className="relative h-28 rounded-xl overflow-hidden block shadow"
+                            >
+                              <Image
+                                src={cat.featured.image}
+                                alt={cat.featured.title}
+                                fill
+                                className="object-cover"
+                              />
+                              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+                              <div className="absolute bottom-2 left-3 right-3 flex items-center justify-between">
+                                <span className="font-oswald text-xs uppercase font-bold text-white">
+                                  {cat.featured.title}
+                                </span>
+                                <span className="w-6 h-6 rounded-full bg-white text-black flex items-center justify-center text-[10px]">
+                                  →
+                                </span>
+                              </div>
+                            </Link>
+
+                            {/* Links list */}
+                            <div className="space-y-1.5 pl-2">
+                              {[...cat.col1, ...cat.col2].map((sub, sIdx) => (
+                                <Link
+                                  key={sIdx}
+                                  href={sub.href}
+                                  onClick={(e) => handleNavClick(e, sub.href)}
+                                  className={`block text-xs py-1 transition-colors ${
+                                    sub.isAction
+                                      ? "text-[#F5B82E] font-bold"
+                                      : "text-gray-300 hover:text-white"
+                                  }`}
+                                >
+                                  • {sub.name}
+                                </Link>
+                              ))}
+                            </div>
+                          </>
+                        )}
                       </div>
                     )}
                   </div>
@@ -653,8 +873,8 @@ export default function Header() {
               {/* Mobile CTA Button */}
               <div className="pt-4">
                 <Link
-                  href="#contact-section"
-                  onClick={(e) => handleNavClick(e, "#contact-section")}
+                  href="/#contact-section"
+                  onClick={(e) => handleNavClick(e, "/#contact-section")}
                   className="w-full py-3.5 rounded-full bg-[#F5B82E] text-black font-oswald text-xs uppercase tracking-widest font-bold flex items-center justify-center gap-2 shadow-lg"
                 >
                   <span>Get a quote</span>
