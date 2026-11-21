@@ -47,34 +47,73 @@ interface DropdownCategory {
 
 const dropdownCategories: DropdownCategory[] = [
   {
-    id: "services",
-    label: "Services",
+    id: "about",
+    label: "About",
+    href: "#section-about",
+    featured: {
+      title: "About Signage Group",
+      subtitle: "Pioneering visual communication & large-format manufacturing since 1998",
+      image:
+        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+      badge: "Since 1998",
+      link: "#section-about",
+    },
+    col1Title: "COMPANY OVERVIEW",
+    col1: [
+      { name: "Company Profile & 25-Year Story", href: "#section-about" },
+      { name: "Leadership & Project Directors", href: "#section-team" },
+      { name: "Our Manufacturing Philosophy", href: "#section-about" },
+      { name: "Milestones & National Footprint", href: "#section-about" },
+      { name: "Core Values & Engineering Culture", href: "#section-about" },
+      { name: "Discover our full journey →", href: "#section-about", isAction: true },
+    ],
+    col2Title: "QUALITY & STANDARDS",
+    col2: [
+      { name: "ISO 9001:2015 Certified Quality", href: "#section-about" },
+      { name: "Structural Safety & Wind Load Compliance", href: "#section-about" },
+      { name: "Eco-Friendly Inks & Recyclable Substrates", href: "#section-about" },
+      { name: "Nationwide Logistics & Fleet Network", href: "#section-about" },
+      { name: "Corporate Governance & Accreditations", href: "#section-about" },
+      { name: "Careers & Media Opportunities", href: "#contact-section" },
+    ],
+    callout: {
+      title: "25+ Years of Excellence",
+      description:
+        "From bespoke architectural signs to international sporting tournaments, we manufacture ideas that endure.",
+      ctaText: "Learn About Us",
+      ctaHref: "#section-about",
+      highlight: "Industry Pioneers",
+    },
+  },
+  {
+    id: "what-we-do",
+    label: "What We Do",
     href: "#section-services",
     featured: {
-      title: "Event Look & Feel",
-      subtitle: "Turnkey stadium, tournament & arena branding",
+      title: "Turnkey Brand Solutions",
+      subtitle: "Full-spectrum design, fabrication & execution across India",
       image:
         "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80",
-      badge: "Core Service",
+      badge: "What We Do",
       link: "#section-services",
     },
-    col1Title: "EVENT & ACTIVATION",
+    col1Title: "EVENT & ARENA BRANDING",
     col1: [
-      { name: "Venue Look & Feel", href: "#section-services" },
-      { name: "Stadium Dressing & Perimeters", href: "#section-services" },
+      { name: "Sports Stadium Look & Feel", href: "#section-services" },
+      { name: "Perimeter Boards & Tier Wraps", href: "#section-services" },
       { name: "Wayfinding & Crowd Flow Signs", href: "#section-services" },
-      { name: "Marquee & Ceremony Structures", href: "#section-services" },
+      { name: "Ceremony & Marquee Structures", href: "#section-services" },
       { name: "Player Dugouts & Media Backdrops", href: "#section-services" },
-      { name: "See all event solutions →", href: "#section-services", isAction: true },
+      { name: "Explore all event capabilities →", href: "#section-services", isAction: true },
     ],
-    col2Title: "RETAIL & OUTDOOR",
+    col2Title: "RETAIL & OUTDOOR MEDIA",
     col2: [
       { name: "Retail POS & Showroom Fixtures", href: "#section-services" },
-      { name: "Fleet Wrap & Vehicle Branding", href: "#section-services" },
-      { name: "High-Impact OOH Billboards", href: "#section-services" },
+      { name: "High-Impact OOH Unipoles & Billboards", href: "#section-services" },
+      { name: "Fleet Wrap & Commercial Vehicles", href: "#section-services" },
       { name: "Architectural & 3D Metal Signage", href: "#section-services" },
-      { name: "Operations & Turnkey Maintenance", href: "#section-services" },
-      { name: "Custom Fabrication & Prototypes", href: "#section-services" },
+      { name: "Dynamic LED Lightboxes & Displays", href: "#section-services" },
+      { name: "Operations & Ongoing Maintenance", href: "#section-services" },
     ],
     callout: {
       title: "Have a project in mind?",
@@ -82,129 +121,92 @@ const dropdownCategories: DropdownCategory[] = [
         "Tell us what you're planning — our engineering & nationwide production teams deliver turnkey visual solutions in 72 hours.",
       ctaText: "Get a quote",
       ctaHref: "#contact-section",
-      highlight: "25+ Years Experience",
+      highlight: "Turnkey Delivery",
     },
   },
   {
-    id: "sectors",
-    label: "Sectors",
-    href: "#section-work",
+    id: "how-we-do",
+    label: "How We Do",
+    href: "#section-services",
     featured: {
-      title: "Sports & Arenas",
-      subtitle: "Trusted by ICC, BCCI, Commonwealth Games & F1",
+      title: "Our 3-Stage Process",
+      subtitle: "Define, Translate, and Install with zero margin for error",
       image:
-        "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
-      badge: "Industry Leaders",
-      link: "#section-work",
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
+      badge: "Execution Model",
+      link: "#section-services",
     },
-    col1Title: "SPORTS & CIVIC",
+    col1Title: "METHODOLOGY & WORKFLOW",
     col1: [
-      { name: "International Sports Arenas", href: "#section-work" },
-      { name: "Airports & Transit Hubs", href: "#section-work" },
-      { name: "Government & Civic Venues", href: "#section-work" },
-      { name: "Entertainment & Global Concerts", href: "#section-work" },
-      { name: "Convention & Expo Centers", href: "#section-work" },
-      { name: "Explore all industry sectors →", href: "#section-work", isAction: true },
+      { name: "1. Define & Design (Consultation & 3D)", href: "#section-services" },
+      { name: "2. Translate & Produce (In-House Build)", href: "#section-services" },
+      { name: "3. Install & Monitor (Nationwide Deployment)", href: "#section-services" },
+      { name: "Structural Wind & Load Calculations", href: "#section-services" },
+      { name: "Color Management & Pantone Calibration", href: "#section-services" },
+      { name: "See our complete methodology →", href: "#section-services", isAction: true },
     ],
-    col2Title: "COMMERCIAL & RETAIL",
+    col2Title: "INFRASTRUCTURE & TECH",
     col2: [
-      { name: "Automotive & Dealership Networks", href: "#section-work" },
-      { name: "Retail Chains, Malls & Superstores", href: "#section-work" },
-      { name: "Banking & Financial HQs", href: "#section-work" },
-      { name: "Hospitality & Luxury Resorts", href: "#section-work" },
-      { name: "Real Estate Developments", href: "#section-work" },
-      { name: "Healthcare & Campus Signage", href: "#section-work" },
+      { name: "High-Speed Industrial UV Flatbed Printers", href: "#section-services" },
+      { name: "Eco-Solvent & Latex Large Format Tech", href: "#section-services" },
+      { name: "CNC Routers & Precision Laser Cutters", href: "#section-services" },
+      { name: "Automated Channel Letter Benders", href: "#section-services" },
+      { name: "In-House Metal & Acrylic Fabrication", href: "#section-services" },
+      { name: "24/7 Quality Testing & Durability Lab", href: "#section-services" },
     ],
     callout: {
-      title: "Nationwide Execution",
+      title: "Flawless Precision",
       description:
-        "Consistent brand fidelity across 10,000+ retail touchpoints and international sporting venues simultaneously.",
-      ctaText: "View Client Roster",
-      ctaHref: "#section-clients",
-      highlight: "Over 250+ Projects",
+        "Every millimeter engineered for durability, color fidelity, and structural compliance in extreme weather conditions.",
+      ctaText: "View Infrastructure",
+      ctaHref: "#section-services",
+      highlight: "Engineering First",
     },
   },
   {
-    id: "work",
-    label: "Case Studies",
-    href: "#section-work",
-    featured: {
-      title: "IPL Twenty20 Stadiums",
-      subtitle: "Complete look & feel across all match venues",
-      image:
-        "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=800&q=80",
-      badge: "Featured Study",
-      link: "#section-work",
-    },
-    col1Title: "FLAGSHIP SPORTS",
-    col1: [
-      { name: "IPL Twenty20 Stadium Branding", href: "#section-work" },
-      { name: "Delhi 2010 Commonwealth Games", href: "#section-work" },
-      { name: "ICC Champions Trophy Branding", href: "#section-work" },
-      { name: "Formula 1 Indian Grand Prix Paddock", href: "#section-work" },
-      { name: "Hero Hockey India League", href: "#section-work" },
-      { name: "See all 250+ case studies →", href: "#section-work", isAction: true },
-    ],
-    col2Title: "ENTERPRISE & BRAND",
-    col2: [
-      { name: "Maruti Suzuki National POS Rollout", href: "#section-work" },
-      { name: "Hero MotoCorp Dealership Refresh", href: "#section-work" },
-      { name: "Airtel 4G High-Impact Outdoor Media", href: "#section-work" },
-      { name: "Dynamic LED & Static Lightboxes", href: "#section-work" },
-      { name: "Commercial Fleet Wrap Rollouts", href: "#section-work" },
-      { name: "Smart Wayfinding Installations", href: "#section-work" },
-    ],
-    callout: {
-      title: "Ready to make an impact?",
-      description:
-        "Inspect our full portfolio of high-impact visual transformations and see the craftsmanship behind our work.",
-      ctaText: "Explore Portfolio",
-      ctaHref: "#section-work",
-      highlight: "Guaranteed Turnaround",
-    },
-  },
-  {
-    id: "company",
-    label: "Company",
+    id: "group-companies",
+    label: "Group Companies",
     href: "#section-about",
     featured: {
-      title: "Our Infrastructure",
-      subtitle: "In-house UV, solvent, laser & metal fabrication",
+      title: "The Signage Ecosystem",
+      subtitle: "Specialized operating units delivering end-to-end synergy",
       image:
-        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
-      badge: "Since 1998",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      badge: "Group Network",
       link: "#section-about",
     },
-    col1Title: "ABOUT US",
+    col1Title: "CORE OPERATING DIVISIONS",
     col1: [
-      { name: "Company Profile & 25-Year Story", href: "#section-about" },
-      { name: "Leadership & Engineering Team", href: "#section-team" },
-      { name: "State-of-the-Art Plant & Capacity", href: "#section-about" },
-      { name: "High-Speed UV & Solvent Fleet", href: "#section-about" },
-      { name: "Our Milestones & Heritage →", href: "#section-about", isAction: true },
+      { name: "Signage Event Solutions (Stadiums & Sports)", href: "#section-work" },
+      { name: "Signage Retail & POS (National Showrooms)", href: "#section-services" },
+      { name: "Signage OOH Media (Billboards & Transit)", href: "#section-services" },
+      { name: "Signage Architectural & Wayfinding", href: "#section-about" },
+      { name: "Signage Fleet Graphics (Commercial Wraps)", href: "#section-services" },
+      { name: "Explore our corporate ecosystem →", href: "#section-about", isAction: true },
     ],
-    col2Title: "STANDARDS & REACH",
+    col2Title: "SPECIALIZED ENTITIES",
     col2: [
-      { name: "ISO 9001:2015 Quality Standards", href: "#section-about" },
-      { name: "Nationwide Rapid Logistics Fleet", href: "#section-about" },
-      { name: "Structural Integrity & Safety", href: "#section-about" },
-      { name: "Eco-Friendly Inks & Materials", href: "#section-about" },
-      { name: "Careers & Media Opportunities", href: "#contact-section" },
+      { name: "Signage Print & Tech (Advanced UV & Large Format)", href: "#section-about" },
+      { name: "Signage Turnkey Ops & Maintenance (24/7 Care)", href: "#section-services" },
+      { name: "Signage Nationwide Logistics & Transport", href: "#section-about" },
+      { name: "Signage Sustainable Substrates & Green Media", href: "#section-about" },
+      { name: "Signage Global Tenders & Joint Ventures", href: "#contact-section" },
+      { name: "Signage Engineering & R&D Hub", href: "#section-about" },
     ],
     callout: {
-      title: "Speak with Our Team",
+      title: "Synergistic Scale",
       description:
-        "Direct contact with senior project engineers for tenders, technical specifications, or bespoke queries.",
-      ctaText: "Contact Us",
+        "Unified under The Signage Group umbrella to provide seamless turnkey execution without third-party dependencies.",
+      ctaText: "Partner With Us",
       ctaHref: "#contact-section",
-      highlight: "Direct Hotline",
+      highlight: "End-to-End Synergy",
     },
   },
 ];
 
 const directNavLinks = [
-  { name: "Clients", href: "#section-clients" },
-  { name: "Contact", href: "#contact-section" },
+  { name: "Client", href: "#section-clients" },
+  { name: "Contact Us", href: "#contact-section" },
 ];
 
 export default function Header() {
@@ -288,7 +290,7 @@ export default function Header() {
             <SignageGroupLogo variant={scrolled ? "dark" : "light"} />
           </Link>
 
-          {/* Desktop Navigation */}
+          {/* Desktop Navigation: About | What We Do | How We Do | Group Companies | Client | Contact Us */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
             {dropdownCategories.map((cat) => {
               const isOpen = activeDropdown === cat.id;
@@ -300,10 +302,9 @@ export default function Header() {
                   onMouseEnter={() => handleMouseEnter(cat.id)}
                   onMouseLeave={handleMouseLeave}
                 >
-                  <button
-                    onClick={() =>
-                      setActiveDropdown(isOpen ? null : cat.id)
-                    }
+                  <Link
+                    href={cat.href}
+                    onClick={(e) => handleNavClick(e, cat.href)}
                     className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-roboto font-semibold tracking-wide uppercase transition-all duration-200 cursor-pointer ${
                       isOpen
                         ? scrolled
@@ -322,12 +323,12 @@ export default function Header() {
                         isOpen ? "rotate-180 text-[#F5B82E]" : "opacity-60"
                       }`}
                     />
-                  </button>
+                  </Link>
                 </div>
               );
             })}
 
-            {/* Direct Links */}
+            {/* Direct Links: Client | Contact Us */}
             {directNavLinks.map((link) => (
               <Link
                 key={link.name}
@@ -433,7 +434,7 @@ export default function Header() {
                         </p>
                       </div>
 
-                      {/* White circle with arrow button (exactly like MindMarket screenshot) */}
+                      {/* White circle with arrow button (MindMarket style) */}
                       <div className="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 group-hover:bg-[#F5B82E] transition-all duration-300">
                         <ArrowRight size={16} />
                       </div>
@@ -503,7 +504,7 @@ export default function Header() {
                     </div>
                   </div>
 
-                  {/* Right Box: Quick Project Callout Card (MindMarket inspired) */}
+                  {/* Right Box: Quick Project Callout Card */}
                   <div className="w-64 xl:w-72 bg-[#F8F7F3] border border-stone-200/70 rounded-2xl p-5 flex flex-col justify-between flex-shrink-0">
                     <div>
                       <div className="inline-flex items-center gap-1 text-[10px] font-oswald uppercase tracking-widest text-amber-700 font-bold bg-amber-50 px-2 py-0.5 rounded mb-2">
@@ -568,7 +569,7 @@ export default function Header() {
             className="lg:hidden fixed top-[60px] left-0 right-0 bottom-0 bg-[#121417] text-white z-50 overflow-y-auto border-t border-white/10"
           >
             <div className="px-6 py-6 space-y-4">
-              {/* Dropdown items for mobile */}
+              {/* Dropdown items for mobile: About | What We Do | How We Do | Group Companies */}
               {dropdownCategories.map((cat) => {
                 const isExpanded = mobileSubmenu === cat.id;
 
@@ -637,7 +638,7 @@ export default function Header() {
                 );
               })}
 
-              {/* Direct Links */}
+              {/* Direct Links: Client | Contact Us */}
               {directNavLinks.map((link) => (
                 <Link
                   key={link.name}
