@@ -85,12 +85,6 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
           "Strict Pantone color management, font fidelity, and municipal outdoor signage regulation compliance across states.",
         tag: "Compliance",
       },
-      {
-        title: "Pan-India Partner Network Strategy",
-        description:
-          "Single-point project manager overseeing localized manufacturing hubs and rapid transit logistics across Tier-1 to Tier-3 cities.",
-        tag: "Logistics",
-      },
     ],
     clientsAndEvents: [
       "BCCI / IPL Stadiums",

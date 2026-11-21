@@ -276,11 +276,10 @@ export default function Header() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
             ? "bg-white/95 backdrop-blur-md text-[#121417] shadow-[0_4px_20px_rgba(0,0,0,0.08)] py-3"
             : "bg-[#121417]/85 backdrop-blur-md text-white py-4 border-b border-white/10"
-        }`}
+          }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Brand Logo */}
@@ -307,23 +306,21 @@ export default function Header() {
                   <Link
                     href={cat.href}
                     onClick={(e) => handleNavClick(e, cat.href)}
-                    className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-roboto font-semibold tracking-wide uppercase transition-all duration-200 cursor-pointer ${
-                      isOpen
+                    className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-roboto font-semibold tracking-wide uppercase transition-all duration-200 cursor-pointer ${isOpen
                         ? scrolled
                           ? "bg-gray-100 text-black shadow-inner"
                           : "bg-white/15 text-[#F5B82E]"
                         : scrolled
-                        ? "text-gray-700 hover:text-black hover:bg-gray-50"
-                        : "text-gray-200 hover:text-white hover:bg-white/10"
-                    }`}
+                          ? "text-gray-700 hover:text-black hover:bg-gray-50"
+                          : "text-gray-200 hover:text-white hover:bg-white/10"
+                      }`}
                     aria-expanded={isOpen}
                   >
                     <span>{cat.label}</span>
                     <ChevronDown
                       size={13}
-                      className={`transition-transform duration-300 ${
-                        isOpen ? "rotate-180 text-[#F5B82E]" : "opacity-60"
-                      }`}
+                      className={`transition-transform duration-300 ${isOpen ? "rotate-180 text-[#F5B82E]" : "opacity-60"
+                        }`}
                     />
                   </Link>
                 </div>
@@ -336,11 +333,10 @@ export default function Header() {
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleNavClick(e, link.href)}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-roboto font-semibold tracking-wide uppercase transition-colors duration-200 ${
-                  scrolled
+                className={`px-3.5 py-1.5 rounded-full text-xs font-roboto font-semibold tracking-wide uppercase transition-colors duration-200 ${scrolled
                     ? "text-gray-700 hover:text-black hover:bg-gray-50"
                     : "text-gray-200 hover:text-white hover:bg-white/10"
-                }`}
+                  }`}
               >
                 {link.name}
               </Link>
@@ -362,16 +358,12 @@ export default function Header() {
             <Link
               href="/#contact-section"
               onClick={(e) => handleNavClick(e, "/#contact-section")}
-              className={`hidden sm:inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full text-xs font-roboto font-bold uppercase tracking-wider transition-all duration-300 shadow-sm group ${
-                scrolled
+              className={`hidden sm:inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full text-xs font-roboto font-bold uppercase tracking-wider transition-all duration-300 shadow-sm group ${scrolled
                   ? "bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black"
                   : "bg-white text-black hover:bg-[#F5B82E] hover:text-black"
-              }`}
+                }`}
             >
-              <span>Get a quote</span>
-              <span className="w-7 h-7 rounded-full bg-[#F5B82E] text-black flex items-center justify-center group-hover:scale-110 group-hover:bg-[#121417] group-hover:text-[#F5B82E] transition-all duration-300">
-                <ArrowRight size={13} />
-              </span>
+              
             </Link>
           </div>
         </div>
@@ -405,7 +397,7 @@ export default function Header() {
                       <div className="flex items-center gap-2">
                         <span className="w-2 h-2 rounded-full bg-[#F5B82E]" />
                         <span className="text-xs font-oswald uppercase tracking-wider text-gray-900 font-bold">
-                          7 Core Turnkey Capabilities
+                          7 Segments
                         </span>
                         <span className="text-[10px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 font-roboto">
                           From Master Excel Dataset
@@ -493,19 +485,17 @@ export default function Header() {
                                     setHoveredWhatWeDoSlug(cat.slug)
                                   }
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`group flex items-center justify-between px-3 py-2 rounded-xl text-xs font-roboto transition-all duration-200 ${
-                                    isSelected
+                                  className={`group flex items-center justify-between px-3 py-2 rounded-xl text-xs font-roboto transition-all duration-200 ${isSelected
                                       ? "bg-gray-100 text-black font-semibold shadow-sm border-l-4 border-[#F5B82E]"
                                       : "text-gray-700 hover:bg-gray-50 hover:text-black"
-                                  }`}
+                                    }`}
                                 >
                                   <div className="flex items-center gap-2.5 truncate">
                                     <span
-                                      className={`text-[9px] font-oswald font-bold px-1.5 py-0.5 rounded ${
-                                        isSelected
+                                      className={`text-[9px] font-oswald font-bold px-1.5 py-0.5 rounded ${isSelected
                                           ? "bg-[#121417] text-[#F5B82E]"
                                           : "bg-gray-200 text-gray-600 group-hover:bg-[#121417] group-hover:text-white"
-                                      }`}
+                                        }`}
                                     >
                                       0{cat.sNo}
                                     </span>
@@ -513,11 +503,10 @@ export default function Header() {
                                   </div>
                                   <ChevronRight
                                     size={13}
-                                    className={`flex-shrink-0 transition-transform ${
-                                      isSelected
+                                    className={`flex-shrink-0 transition-transform ${isSelected
                                         ? "text-[#F5B82E] translate-x-1"
                                         : "opacity-40 group-hover:opacity-100"
-                                    }`}
+                                      }`}
                                   />
                                 </Link>
                               );
@@ -694,18 +683,16 @@ export default function Header() {
                               key={idx}
                               href={item.href}
                               onClick={(e) => handleNavClick(e, item.href)}
-                              className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${
-                                item.isAction
+                              className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${item.isAction
                                   ? "text-[#D99A16] font-bold mt-2 hover:underline"
                                   : "text-gray-700 hover:text-black hover:translate-x-1"
-                              }`}
+                                }`}
                             >
                               <span
-                                className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${
-                                  item.isAction
+                                className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${item.isAction
                                     ? "bg-[#F5B82E]"
                                     : "bg-gray-300 group-hover:bg-[#F5B82E]"
-                                }`}
+                                  }`}
                               />
                               <span>{item.name}</span>
                             </Link>
@@ -724,18 +711,16 @@ export default function Header() {
                               key={idx}
                               href={item.href}
                               onClick={(e) => handleNavClick(e, item.href)}
-                              className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${
-                                item.isAction
+                              className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${item.isAction
                                   ? "text-[#D99A16] font-bold mt-2 hover:underline"
                                   : "text-gray-700 hover:text-black hover:translate-x-1"
-                              }`}
+                                }`}
                             >
                               <span
-                                className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${
-                                  item.isAction
+                                className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${item.isAction
                                     ? "bg-[#F5B82E]"
                                     : "bg-gray-300 group-hover:bg-[#F5B82E]"
-                                }`}
+                                  }`}
                               />
                               <span>{item.name}</span>
                             </Link>
@@ -825,9 +810,8 @@ export default function Header() {
                       <span>{cat.label}</span>
                       <ChevronDown
                         size={16}
-                        className={`transition-transform duration-200 ${
-                          isExpanded ? "rotate-180 text-[#F5B82E]" : ""
-                        }`}
+                        className={`transition-transform duration-200 ${isExpanded ? "rotate-180 text-[#F5B82E]" : ""
+                          }`}
                       />
                     </button>
 
@@ -896,11 +880,10 @@ export default function Header() {
                                   key={sIdx}
                                   href={sub.href}
                                   onClick={(e) => handleNavClick(e, sub.href)}
-                                  className={`block text-xs py-1 transition-colors ${
-                                    sub.isAction
+                                  className={`block text-xs py-1 transition-colors ${sub.isAction
                                       ? "text-[#F5B82E] font-bold"
                                       : "text-gray-300 hover:text-white"
-                                  }`}
+                                    }`}
                                 >
                                   • {sub.name}
                                 </Link>
