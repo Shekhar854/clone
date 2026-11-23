@@ -6,6 +6,12 @@ export type LogoSize = "sm" | "md" | "lg" | "xl";
 
 export interface LogoProps {
   /**
+   * If true, render only the emblem (S and G glyphs) without the SIGNAGE and GROUP text.
+   * Useful for favicons where only the logo symbol is desired.
+   */
+  favicon?: boolean;
+
+  /**
    * Color theme variant:
    * - "light" (default): For dark backgrounds (white S, golden G, white SIGNAGE, golden GROUP)
    * - "dark": For light / white backgrounds (dark S, golden G, dark SIGNAGE, golden GROUP)
@@ -50,7 +56,9 @@ export default function SignageGroupLogo({
   size = "md",
   useImage = false,
   className = "",
+  favicon = false,
 }: LogoProps) {
+
   const isLight = variant === "light";
   const isBrand = variant === "brand" || variant === "yellow";
 
@@ -69,7 +77,43 @@ export default function SignageGroupLogo({
     xl: "h-11 sm:h-12 w-auto",
   }[size];
 
+  // Favicon Mode: Render only the emblem (S + G glyphs) in a balanced square viewBox
+  if (favicon) {
+    const faviconSizeClasses = {
+      sm: "h-6 w-6",
+      md: "h-8 w-8",
+      lg: "h-10 w-10",
+      xl: "h-12 w-12",
+    }[size];
+
+    return (
+      <svg
+        viewBox="0 -270 1200 1200"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="xMidYMid meet"
+        aria-label="The Signage Group Emblem"
+        className={`flex-shrink-0 transition-opacity duration-200 ${faviconSizeClasses} ${className}`}
+      >
+        <g
+          transform="translate(0.000000,672.000000) scale(0.100000,-0.100000)"
+          stroke="none"
+        >
+          {/* Emblem - S Glyph */}
+          <path d={EMBLEM_S_PATH} fill={sColor} />
+
+          {/* Emblem - G Glyph */}
+          <path d={EMBLEM_G_PATH} fill={gColor} />
+
+          {/* Emblem - Accent Cutout Shadow */}
+          <path d={EMBLEM_SHADOW_PATH} fill={shadowColor} />
+        </g>
+      </svg>
+    );
+  }
+
   // Optional Raster Mode: Render transparent PNG from /public if explicitly requested
+
   if (useImage) {
     return (
       <div className={`inline-flex items-center ${className}`}>

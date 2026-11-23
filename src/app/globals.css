@@ -82,3 +82,26 @@ html, body {
   overflow-x: hidden;
   max-width: 100vw;
 }
+
+/* Header Infinite Logo Loop Marquee */
+@keyframes header-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-header-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: header-marquee 28s linear infinite;
+}
+
+.animate-header-marquee:hover,
+.group:hover .animate-header-marquee {
+  animation-play-state: paused;
+}
+

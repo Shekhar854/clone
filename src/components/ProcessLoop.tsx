@@ -243,17 +243,17 @@ export default function ProcessLoop({
     <div
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className={`relative w-full rounded-3xl bg-[#14161A] border border-white/10 overflow-hidden select-none transition-all duration-300 shadow-2xl ${
-        compact ? "p-4 sm:p-5 min-h-[380px]" : "p-6 sm:p-8 min-h-[520px]"
+      className={`relative w-full rounded-2xl bg-[#14161A] border border-white/10 overflow-hidden select-none transition-all duration-300 shadow-xl ${
+        compact ? "p-3 sm:p-4 h-[380px] flex flex-col justify-between" : "p-6 sm:p-8 min-h-[520px]"
       }`}
     >
       {/* Background Subtle Tech Matrix Grid */}
       <div className="absolute inset-0 bg-[radial-gradient(#F5B82E_1px,transparent_1px)] [background-size:24px_24px] opacity-10 pointer-events-none" />
 
       {/* Top Header Label */}
-      <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 mb-3 pb-3 border-b border-white/10">
+      <div className={`relative z-10 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 ${compact ? "mb-1 pb-2" : "mb-3 pb-3"}`}>
         <div className="flex items-center gap-2">
-          <span className="w-2.5 h-2.5 rounded-full bg-[#F5B82E] animate-ping" />
+          <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-ping" />
           <span className="text-[11px] sm:text-xs font-oswald uppercase tracking-widest text-[#F5B82E] font-bold">
             CONTINUOUS 8-STAGE EXECUTION LOOP
           </span>
@@ -262,7 +262,7 @@ export default function ProcessLoop({
           </span>
         </div>
         <div className="flex items-center gap-2 text-[10px] sm:text-xs font-roboto text-gray-400">
-          <span className="hidden md:inline">Hover any circle to inspect:</span>
+          <span className="hidden md:inline">Hover any circle:</span>
           <span className="text-[#F5B82E] font-semibold">
             {activeStep.id}. {activeStep.name}
           </span>
@@ -272,7 +272,7 @@ export default function ProcessLoop({
       {/* SVG Container for the 8 Circles & Curved Connecting Arrows */}
       <div
         className={`relative w-full mx-auto ${
-          compact ? "h-[320px] sm:h-[350px]" : "h-[420px] sm:h-[480px]"
+          compact ? "flex-1 min-h-0 py-0.5" : "h-[420px] sm:h-[480px]"
         }`}
       >
         <svg
@@ -409,7 +409,7 @@ export default function ProcessLoop({
               <div
                 className={`relative rounded-full flex flex-col items-center justify-center transition-all duration-300 shadow-xl ${
                   compact
-                    ? "w-14 h-14 sm:w-16 sm:h-16"
+                    ? "w-12 h-12 sm:w-14 sm:h-14"
                     : "w-16 h-16 sm:w-20 sm:h-20"
                 } ${
                   isActive
@@ -419,7 +419,7 @@ export default function ProcessLoop({
               >
                 {/* Step Icon */}
                 <Icon
-                  size={compact ? 16 : 19}
+                  size={compact ? 13 : 19}
                   className={`mb-0.5 transition-colors ${
                     isActive ? "text-black" : "text-gray-300 group-hover:text-[#F5B82E]"
                   }`}
@@ -428,7 +428,7 @@ export default function ProcessLoop({
                 {/* Step Name inside circle */}
                 <span
                   className={`font-oswald uppercase tracking-tight text-center leading-none px-1 ${
-                    compact ? "text-[8px] sm:text-[9px]" : "text-[9px] sm:text-[11px]"
+                    compact ? "text-[7.5px] sm:text-[8.5px]" : "text-[9px] sm:text-[11px]"
                   } ${isActive ? "text-black font-extrabold" : "text-gray-200"}`}
                 >
                   {step.shortName}
@@ -436,7 +436,7 @@ export default function ProcessLoop({
 
                 {/* Step Number Badge */}
                 <span
-                  className={`absolute -top-1.5 -right-1.5 text-[8px] sm:text-[9px] font-oswald font-extrabold w-4 h-4 sm:w-5 sm:h-5 rounded-full flex items-center justify-center shadow-md ${
+                  className={`absolute -top-1 -right-1 text-[7.5px] sm:text-[8.5px] font-oswald font-extrabold w-4 h-4 rounded-full flex items-center justify-center shadow-md ${
                     isActive
                       ? "bg-black text-[#F5B82E] border border-black"
                       : "bg-[#252A33] text-gray-400 border border-white/10"
@@ -450,7 +450,9 @@ export default function ProcessLoop({
         })}
 
         {/* Center Interactive Hub / Information Display */}
-        <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-56 sm:w-80 md:w-96 text-center pointer-events-none z-10 p-3.5 sm:p-5 rounded-2xl bg-[#16181D]/95 backdrop-blur-md border border-white/10 shadow-2xl">
+        <div className={`absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center pointer-events-none z-10 rounded-2xl bg-[#16181D]/95 backdrop-blur-md border border-white/10 shadow-2xl ${
+          compact ? "w-52 sm:w-64 p-2 sm:p-2.5" : "w-56 sm:w-80 md:w-96 p-3.5 sm:p-5"
+        }`}>
           <AnimatePresence mode="wait">
             <motion.div
               key={activeStep.id}
@@ -458,7 +460,7 @@ export default function ProcessLoop({
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.2 }}
-              className="space-y-1.5"
+              className={compact ? "space-y-1" : "space-y-1.5"}
             >
               {/* Badge */}
               <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#F5B82E]/15 border border-[#F5B82E]/30 text-[10px] font-oswald uppercase tracking-wider text-[#F5B82E] font-bold">
@@ -467,28 +469,36 @@ export default function ProcessLoop({
               </div>
 
               {/* Step Title */}
-              <h4 className="font-oswald text-xl sm:text-2xl font-bold uppercase tracking-wide text-white leading-tight">
+              <h4 className={`font-oswald font-bold uppercase tracking-wide text-white leading-tight ${
+                compact ? "text-base sm:text-lg" : "text-xl sm:text-2xl"
+              }`}>
                 {activeStep.name}
               </h4>
 
               {/* Tagline / Subtitle */}
-              <div className="text-[10px] sm:text-xs font-oswald uppercase tracking-wider text-[#F5B82E] font-semibold leading-snug">
+              <div className={`font-oswald uppercase tracking-wider text-[#F5B82E] font-semibold leading-snug ${
+                compact ? "text-[9.5px] sm:text-[10.5px]" : "text-[10px] sm:text-xs"
+              }`}>
                 ({activeStep.tagline})
               </div>
 
               {/* Description */}
-              <p className="text-[10px] sm:text-xs text-gray-300 font-roboto leading-relaxed line-clamp-2 sm:line-clamp-3">
+              <p className={`text-gray-300 font-roboto leading-relaxed ${
+                compact ? "text-[9.5px] sm:text-[10.5px] line-clamp-2" : "text-[10px] sm:text-xs line-clamp-2 sm:line-clamp-3"
+              }`}>
                 {activeStep.description}
               </p>
 
               {/* Key Deliverables */}
-              <div className="pt-1.5 hidden sm:flex items-center justify-center gap-2 text-[9px] text-gray-400 font-roboto flex-wrap">
+              <div className={`pt-1 justify-center gap-1.5 text-[8.5px] text-gray-400 font-roboto flex-wrap ${
+                compact ? "hidden md:flex" : "hidden sm:flex"
+              }`}>
                 {activeStep.deliverables.map((del, dIdx) => (
                   <span
                     key={dIdx}
-                    className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white/5 border border-white/10 text-gray-300"
+                    className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-white/5 border border-white/10 text-gray-300"
                   >
-                    <CheckCircle2 size={9} className="text-[#F5B82E]" />
+                    <CheckCircle2 size={8} className="text-[#F5B82E]" />
                     <span>{del}</span>
                   </span>
                 ))}
@@ -499,16 +509,18 @@ export default function ProcessLoop({
       </div>
 
       {/* Bottom Closed Loop Clarification Indicator */}
-      <div className="relative z-10 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] font-roboto text-gray-400">
+      <div className={`relative z-10 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 font-roboto text-gray-400 ${
+        compact ? "pt-1.5 text-[10px]" : "pt-3 text-[11px]"
+      }`}>
         <div className="flex items-center gap-2">
-          <span className="w-2 h-2 rounded-full bg-[#F5B82E]" />
+          <span className="w-1.5 h-1.5 rounded-full bg-[#F5B82E]" />
           <span>
-            <strong>Loop Closes:</strong> Circle 8 (Maintain & Monitor) feeds directly back into Circle 1 (Define) for the next rollout cycle.
+            <strong>Loop Closes:</strong> Circle 8 (Maintain & Monitor) feeds directly back into Circle 1 (Define).
           </span>
         </div>
         <div className="flex items-center gap-1.5 text-[#F5B82E] font-oswald uppercase tracking-wider font-bold">
           <span>8-Stage Closed Loop Guarantee</span>
-          <ArrowRight size={12} />
+          <ArrowRight size={11} />
         </div>
       </div>
     </div>

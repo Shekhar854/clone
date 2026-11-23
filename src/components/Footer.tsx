@@ -6,25 +6,25 @@ import { ChevronRight, Heart } from "lucide-react";
 import { BehanceIcon, TwitterIcon, FacebookIcon } from "./SocialIcons";
 
 const signageServices = [
-  "Wayfinding & Hi-Level Signs",
-  "Sports & Event Branding",
-  "Retail & POS Solutions",
-  "OOH Outdoor Advertising",
-  "Fleet Wrap Graphics",
-  "Large Format UV Printing",
-  "Operation & Maintenance",
-  "3M Commercial Graphics",
+  { name: "Architectural Signs & Wayfinding", href: "/what-we-do/architectural-signage" },
+  { name: "Traffic & Highway Safety Systems", href: "/what-we-do/traffic-safety" },
+  { name: "Sports & Event Branding", href: "/what-we-do/sports-events" },
+  { name: "P.O.P. & Retail Store Build Outs", href: "/what-we-do/retail-store" },
+  { name: "Commercial & Large Format Print", href: "/what-we-do/commercial-graphics" },
+  { name: "Vehicle & Fleet Graphics", href: "/what-we-do/fleet-graphics" },
+  { name: "Turnkey Design & Consultancy", href: "/what-we-do/design-consultancy" },
+  { name: "View All Capabilities Hub", href: "/what-we-do" },
 ];
 
 const companyPages = [
-  "Company Overview",
-  "Define & Design Process",
-  "Translate & Produce",
-  "Install & Monitor",
-  "Accreditations & Quality",
-  "Major Event Clientele",
-  "Infrastructure & Units",
-  "Contact Head Office",
+  { name: "Company Overview", href: "/about" },
+  { name: "Group Companies (6 Entities)", href: "/group-companies" },
+  { name: "Mission & Purpose", href: "/about#mission" },
+  { name: "Vision & Sustainability", href: "/about#vision" },
+  { name: "Milestones & Timeline", href: "/about#timeline" },
+  { name: "Where We Are: Footprint", href: "/about#footprint" },
+  { name: "Executive Team & Advisors", href: "/about#team" },
+  { name: "Contact Head Office", href: "/#contact-section" },
 ];
 
 const tags = [
@@ -64,11 +64,11 @@ export default function Footer() {
               {signageServices.map((item, idx) => (
                 <li key={idx}>
                   <Link
-                    href="#"
+                    href={item.href}
                     className="hover:text-[#F5B82E] transition-colors flex items-center gap-1.5"
                   >
                     <ChevronRight size={12} className="text-gray-500" />
-                    {item}
+                    {item.name}
                   </Link>
                 </li>
               ))}
@@ -84,11 +84,11 @@ export default function Footer() {
               {companyPages.map((item, idx) => (
                 <li key={idx}>
                   <Link
-                    href="#"
+                    href={item.href}
                     className="hover:text-[#F5B82E] transition-colors flex items-center gap-1.5"
                   >
                     <ChevronRight size={12} className="text-gray-500" />
-                    {item}
+                    {item.name}
                   </Link>
                 </li>
               ))}
@@ -118,10 +118,10 @@ export default function Footer() {
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-light">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
             <span className="font-oswald font-bold text-sm tracking-wider uppercase text-white flex items-center gap-1">
-              WE <Heart size={14} className="fill-[#F5B82E] text-[#F5B82E]" /> SIGNAGE GROUP
+               SIGNAGE GROUP
             </span>
             <span className="text-gray-500 text-[11px] uppercase">
-              © SIGNAGE GROUP INDIA PVT. LTD. 2024
+              © SIGNAGE GROUP INDIA PVT. LTD. 2026
             </span>
           </div>
 

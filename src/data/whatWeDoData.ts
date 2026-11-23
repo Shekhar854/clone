@@ -785,4 +785,95 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       { label: "Film Warranty", value: "5 Years" },
     ],
   },
+  {
+    sNo: 8,
+    slug: "beautification-public-art-projects",
+    title: "Beautification & Public Art Projects",
+    shortTitle: "Beautification & Public Art",
+    shortDescription:
+      "Urban beautification, landmark graffiti street art, monumental public sculptures, architectural wall murals, and environmental horticulture landscaping.",
+    fullText:
+      "The Signage Group leads transformative urban beautification and public art initiatives across India, partnering with Smart City municipal corporations, transit authorities, state tourism boards, and progressive corporate campuses. We bridge the world of visionary street art, fine art murals, monumental public sculptures, and lush environmental horticulture with precision structural engineering and anti-vandalism durability.\n\nFrom vibrant metro viaduct murals and city entrance flyovers to iconic civic roundabouts and living green walls, our dedicated public art division delivers turnkey conceptualization, 3D visualization, civic permissions, heavy structural rigging, and certified lifecycle maintenance.",
+    additionalText:
+      "Every installation is engineered for public resilience: utilizing anti-UV aerosol coatings, sacrificial anti-graffiti sealants, structural wind-load anchorages for heavy metal sculptures, and automated sensor-driven drip fertigation systems for living horticulture installations.",
+    image:
+      "https://images.unsplash.com/photo-1561055657-b9e0bf0fa360?auto=format&fit=crop&w=1200&q=80",
+    badge: "Public Art & Urban Aesthetics",
+    galleryImages: [
+      {
+        url: "https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?auto=format&fit=crop&w=800&q=80",
+        caption: "Graffiti Street Art & Urban Expression Murals",
+      },
+      {
+        url: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80",
+        caption: "Architectural Wall Murals & Cultural Narratives",
+      },
+      {
+        url: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+        caption: "Monumental Public Sculptures & Metal Fabrications",
+      },
+      {
+        url: "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80",
+        caption: "Environmental Horticulture & Living Green Facades",
+      },
+    ],
+    subcategories: [
+      {
+        title: "Graffiti Street Art",
+        description:
+          "High-impact urban street art, aerosol street art masterpieces, branded youth culture walls, and large-scale public canvas curation.",
+        tag: "Street Art",
+      },
+      {
+        title: "Murals",
+        description:
+          "Large-scale hand-painted and digital hybrid wall murals for civic flyovers, metro corridors, commercial facades, and public squares.",
+        tag: "Murals",
+      },
+      {
+        title: "Sculptures",
+        description:
+          "Monumental metal, corten steel, stainless steel, kinetic, and fiberglass public sculptures with certified structural wind anchorage.",
+        tag: "Sculptures",
+      },
+      {
+        title: "Horticulture",
+        description:
+          "Living vertical green walls, native botanical installations, bio-retention urban landscaping, and automated drip-irrigated public planters.",
+        tag: "Horticulture",
+      },
+      {
+        title: "Civic Urban Beautification",
+        description:
+          "Complete city entryway, roundabout, and civic promenade makeover with integrated night lighting and artistic benches.",
+        tag: "Civic",
+      },
+      {
+        title: "Smart City Art Landmarks",
+        description:
+          "Interactive illumination art, solar-assisted kinetic sculptures, and tourist selfie landmarks for smart municipalities.",
+        tag: "Smart City",
+      },
+    ],
+    clientsAndEvents: [
+      "Smart Cities Mission & Municipal Corporations",
+      "Delhi Metro Rail Corporation (DMRC) Art Corridors",
+      "New Delhi Municipal Council (NDMC) Urban Beautification",
+      "National Highway Authority of India (NHAI) Flyovers",
+      "Corporate Tech Parks & Real Estate Developers",
+      "Tourism Departments & Cultural Heritage Trusts",
+    ],
+    specifications: [
+      { label: "Art Mediums", value: "Anti-UV aerosol acrylics, silicate mineral paints, corten steel, 316 stainless steel, living flora" },
+      { label: "Surface Protection", value: "Anti-graffiti hydrophobic sacrificial clear coats & high-gloss UV shielding" },
+      { label: "Structural Engineering", value: "Civil anchor foundations, wind shear load calculation, seismic vibration damping" },
+      { label: "Horticulture Systems", value: "Automated sensor-driven drip fertigation, geotextile root barriers, native flora selection" },
+    ],
+    keyStats: [
+      { label: "Public Murals", value: "250,000+ Sq.Ft" },
+      { label: "Civic Sculptures", value: "85+ Landmarks" },
+      { label: "Smart City Projects", value: "18 Cities" },
+      { label: "Weather Guarantee", value: "10-Year Coating" },
+    ],
+  },
 ];
