@@ -3,9 +3,8 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import ProcessLoop from "@/components/ProcessLoop";
 import { whatWeDoCategories } from "@/data/whatWeDoData";
-import { ArrowRight, ChevronRight, Sparkles, Layers } from "lucide-react";
+import { ArrowRight, ChevronRight, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "What We Do | The Signage Group",
@@ -45,25 +44,6 @@ export default function WhatWeDoOverviewPage() {
               communication across {whatWeDoCategories.length} specialized industry domains. Explore our
               product lines, engineering processes, and landmark case studies.
             </p>
-          </div>
-        </section>
-
-        {/* Interactive 8-Stage Process Loop Section */}
-        <section id="process-loop" className="py-20 bg-[#121417]">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center max-w-3xl mx-auto mb-12">
-              <span className="text-xs font-oswald uppercase tracking-widest text-[#F5B82E] font-bold">
-                Closed-Loop Engineering
-              </span>
-              <h2 className="font-oswald text-3xl sm:text-5xl uppercase font-bold text-white tracking-wide mt-2">
-                Our 8-Stage Turnkey Process Loop
-              </h2>
-              <p className="text-sm text-gray-400 font-roboto mt-4 leading-relaxed">
-                From initial site audit to 24/7 illumination audits & asset care, our continuous closed lifecycle guarantees flawless brand execution and structural longevity.
-              </p>
-            </div>
-
-            <ProcessLoop />
           </div>
         </section>
 
