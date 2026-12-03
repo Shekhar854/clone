@@ -13,7 +13,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import SectionTitle from "./SectionTitle";
-import { MapPin, Phone, Mail, Globe, CheckCircle, Factory, AlertCircle } from "lucide-react";
+import { MapPin, Phone, Globe, CheckCircle, Factory, AlertCircle } from "lucide-react";
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -71,7 +71,7 @@ export default function ContactSection() {
       } else {
         setErrorMessage(result.message || "Failed to submit form. Please try again.");
       }
-    } catch (error) {
+    } catch {
       setErrorMessage("An unexpected error occurred. Please try again later.");
     }
   };
@@ -91,6 +91,7 @@ export default function ContactSection() {
           src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=80"
           alt="Signage Group Contact Background"
           fill
+          sizes="100vw"
           className="object-cover object-center"
         />
         <div className="absolute inset-0 bg-black/85" />

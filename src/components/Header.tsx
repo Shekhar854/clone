@@ -16,7 +16,6 @@ import {
   Sparkles,
   CheckCircle2,
   ChevronRight,
-  Layers,
 } from "lucide-react";
 
 interface SubItem {
@@ -1254,6 +1253,7 @@ export default function Header() {
                                 src={cat.featured.image}
                                 alt={cat.featured.title}
                                 fill
+                                sizes="(max-width: 1024px) 100vw, 400px"
                                 className="object-cover"
                               />
                               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />

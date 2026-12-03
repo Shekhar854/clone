@@ -23,7 +23,6 @@ import {
   Leaf,
   Cpu,
   Mail,
-  ExternalLink,
 } from "lucide-react";
 import { LinkedinIcon, TwitterIcon } from "@/components/SocialIcons";
 
@@ -456,7 +455,7 @@ export default function AboutPageContent() {
           <div className="rounded-3xl bg-gradient-to-br from-[#1A1D23] to-[#14161A] border border-white/10 p-8 sm:p-14 shadow-2xl mb-12 relative overflow-hidden">
             <div className="max-w-4xl mx-auto text-center space-y-6">
               <div className="font-oswald text-xs sm:text-sm uppercase tracking-widest text-[#F5B82E] font-semibold">
-                — Shaping Tomorrow's Physical Skylines —
+                — Shaping Tomorrow&apos;s Physical Skylines —
               </div>
               <blockquote className="font-roboto text-xl sm:text-3xl text-white font-light italic leading-relaxed">
                 “To be the undisputed global benchmark in intelligent architectural signage, sustainable OOH media, and mega-event branding ecosystems—integrating smart illumination, recycled eco-substrates, and digital-physical convergence across India and international markets.”

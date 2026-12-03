@@ -6,35 +6,35 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "motion/react";
 import {
   ChevronRight,
-  Sparkles,
   ShieldCheck,
-  Building2,
-  Wrench,
-  Factory,
-  Cpu,
   ArrowRight,
   Layers,
   CheckCircle2,
-  PhoneCall,
-  Mail,
-  Award,
   ChevronLeft,
-  Compass,
-  Zap,
 } from "lucide-react";
 import { groupCompanies, GroupCompany } from "@/data/groupCompaniesData";
 
 export default function GroupCompaniesContent() {
-  const [activeCompanyId, setActiveCompanyId] = useState<string>("signage-india");
-
-  // Allow URL hash or search params to pre-select company if present
-  useEffect(() => {
+  const [activeCompanyId, setActiveCompanyId] = useState<string>(() => {
     if (typeof window !== "undefined") {
+      const hash = window.location.hash.replace("#", "");
+      if (hash && groupCompanies.some((c) => c.id === hash)) {
+        return hash;
+      }
+    }
+    return "signage-india";
+  });
+
+  // Sync company selection on hashchange
+  useEffect(() => {
+    const handleHashChange = () => {
       const hash = window.location.hash.replace("#", "");
       if (hash && groupCompanies.some((c) => c.id === hash)) {
         setActiveCompanyId(hash);
       }
-    }
+    };
+    window.addEventListener("hashchange", handleHashChange);
+    return () => window.removeEventListener("hashchange", handleHashChange);
   }, []);
 
   const activeCompany: GroupCompany =

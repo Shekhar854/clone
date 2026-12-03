@@ -16,9 +16,18 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://signage-group.vercel.app"),
   title: "The Signage Group — Giving Life to Ideas | Event Signage & Visual Communication",
   description:
     "For over 25 years, leading international & domestic brands trust The Signage Group for high-standard event signage, wayfinding, retail POS, OOH solutions, and custom printing.",
+  openGraph: {
+    title: "The Signage Group — Giving Life to Ideas",
+    description:
+      "Turnkey visual communication, architectural signage, event branding, retail POS, and urban beautification across India.",
+    url: "https://signage-group.vercel.app",
+    siteName: "The Signage Group",
+    type: "website",
+  },
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },

@@ -2,18 +2,19 @@
 
 import Link from "next/link";
 import SignageGroupLogo from "./SignageGroupLogo";
-import { ChevronRight, Heart } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { BehanceIcon, TwitterIcon, FacebookIcon } from "./SocialIcons";
 
 const signageServices = [
-  { name: "Architectural Signs & Wayfinding", href: "/what-we-do/architectural-signage" },
-  { name: "Traffic & Highway Safety Systems", href: "/what-we-do/traffic-safety" },
-  { name: "Sports & Event Branding", href: "/what-we-do/sports-events" },
-  { name: "P.O.P. & Retail Store Build Outs", href: "/what-we-do/retail-store" },
-  { name: "Commercial & Large Format Print", href: "/what-we-do/commercial-graphics" },
-  { name: "Vehicle & Fleet Graphics", href: "/what-we-do/fleet-graphics" },
-  { name: "Turnkey Design & Consultancy", href: "/what-we-do/design-consultancy" },
-  { name: "View All Capabilities Hub", href: "/what-we-do" },
+  { name: "Design & Consultancy Services", href: "/what-we-do/design-consultancy-services" },
+  { name: "Architectural Signs & Wayfinding", href: "/what-we-do/architectural-signs-wayfinding" },
+  { name: "Traffic & Safety Sign Systems", href: "/what-we-do/traffic-safety-sign-systems" },
+  { name: "Sports & Event Branding", href: "/what-we-do/sports-events-branding" },
+  { name: "P.O.P. & Retail Store Build Outs", href: "/what-we-do/pop-displays-retail-buildouts" },
+  { name: "Commercial & Large Format Print", href: "/what-we-do/commercial-graphics-large-format" },
+  { name: "Vehicle & Fleet Graphics", href: "/what-we-do/vehicle-fleet-graphics" },
+  { name: "Beautification & Public Art", href: "/what-we-do/beautification-public-art-projects" },
+  { name: "View All 8 Capabilities Hub", href: "/what-we-do" },
 ];
 
 const companyPages = [
@@ -28,12 +29,12 @@ const companyPages = [
 ];
 
 const tags = [
-  "EVENT BRANDING",
-  "WAYFINDING",
-  "RETAIL POS",
-  "OOH MEDIA",
-  "FLEET WRAP",
-  "LARGE FORMAT PRINT",
+  { label: "EVENT BRANDING", href: "/what-we-do/sports-events-branding" },
+  { label: "WAYFINDING", href: "/what-we-do/architectural-signs-wayfinding" },
+  { label: "RETAIL POS", href: "/what-we-do/pop-displays-retail-buildouts" },
+  { label: "PUBLIC ART", href: "/what-we-do/beautification-public-art-projects" },
+  { label: "FLEET WRAP", href: "/what-we-do/vehicle-fleet-graphics" },
+  { label: "LARGE FORMAT PRINT", href: "/what-we-do/commercial-graphics-large-format" },
 ];
 
 export default function Footer() {
@@ -44,13 +45,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-16 border-b border-white/10">
           {/* Col 1: Logo & Copyright */}
           <div>
-            <Link href="#hero" className="inline-block mb-4">
+            <Link href="/#hero" aria-label="The Signage Group Home" className="inline-block mb-4">
               <SignageGroupLogo variant="light" />
             </Link>
 
             <div className="text-xs text-gray-400 space-y-1.5 leading-relaxed mt-2 font-light">
               <p>Visual Communication & Signage Leader.</p>
-              <p>© 2024 Signage Group India Pvt. Ltd.</p>
+              <p>© 2026 Signage Group India Pvt. Ltd.</p>
               <p>All rights reserved.</p>
             </div>
           </div>
@@ -103,11 +104,11 @@ export default function Footer() {
             <div className="flex flex-wrap gap-2">
               {tags.map((tag) => (
                 <Link
-                  key={tag}
-                  href="#"
+                  key={tag.label}
+                  href={tag.href}
                   className="px-3 py-1.5 border border-white/20 text-[10px] font-oswald uppercase tracking-wider text-gray-300 hover:border-[#F5B82E] hover:text-[#F5B82E] transition-colors"
                 >
-                  {tag}
+                  {tag.label}
                 </Link>
               ))}
             </div>
@@ -120,34 +121,34 @@ export default function Footer() {
             <span className="font-oswald font-bold text-sm tracking-wider uppercase text-white flex items-center gap-1">
                SIGNAGE GROUP
             </span>
-            <span className="text-gray-500 text-[11px] uppercase">
+            <span className="text-gray-400 text-[11px] uppercase">
               © SIGNAGE GROUP INDIA PVT. LTD. 2026
             </span>
           </div>
 
           {/* Social icons */}
           <div className="flex items-center space-x-4">
-            <a
-              href="#"
+            <Link
+              href="/#section-get-connected"
               className="text-gray-400 hover:text-[#F5B82E] transition-colors"
-              aria-label="Behance"
+              aria-label="Behance Portfolio"
             >
               <BehanceIcon size={16} />
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              href="/#section-get-connected"
               className="text-gray-400 hover:text-[#F5B82E] transition-colors"
               aria-label="Twitter"
             >
               <TwitterIcon size={16} />
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              href="/#section-get-connected"
               className="text-gray-400 hover:text-[#F5B82E] transition-colors"
               aria-label="Facebook"
             >
               <FacebookIcon size={16} />
-            </a>
+            </Link>
           </div>
         </div>
       </div>

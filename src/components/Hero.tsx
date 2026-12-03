@@ -1,9 +1,10 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
-import { ChevronDown, Volume2, VolumeX } from "lucide-react";
+import Image from "next/image";
+import { ChevronDown } from "lucide-react";
 
 const rotatingHeadlines = [
   { text: "GIVING LIFE TO ", yellow: "IDEAS" },
@@ -13,8 +14,6 @@ const rotatingHeadlines = [
 
 export default function Hero() {
   const [index, setIndex] = useState(0);
-  const [isMuted, setIsMuted] = useState(true);
-  const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -22,13 +21,6 @@ export default function Hero() {
     }, 3500);
     return () => clearInterval(timer);
   }, []);
-
-  const toggleMute = () => {
-    if (videoRef.current) {
-      videoRef.current.muted = !isMuted;
-    }
-    setIsMuted(!isMuted);
-  };
 
   const handleScrollDown = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
@@ -50,18 +42,17 @@ export default function Hero() {
       id="hero"
       className="relative w-full h-screen min-h-[600px] flex items-center justify-center overflow-hidden bg-[#121417] text-white px-4"
     >
-      {/* Background Infinite Loop Video with Dark Overlay */}
+      {/* Background Architectural Hero Visual with Dark Overlay */}
       <div className="absolute inset-0 z-0">
-        <video
-          ref={videoRef}
-          src="/video.mp4"
-          autoPlay
-          loop
-          muted={isMuted}
-          playsInline
-          className="w-full h-full object-cover scale-105"
+        <Image
+          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=85"
+          alt="The Signage Group Architectural Signage & Visual Communication"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center scale-105"
         />
-        <div className="absolute inset-0 bg-black/35 bg-gradient-to-b from-black/50 via-black/30 to-[#121417]/90" />
+        <div className="absolute inset-0 bg-black/55 bg-gradient-to-b from-black/70 via-black/45 to-[#121417]/95" />
       </div>
 
       {/* Content Container */}
@@ -134,23 +125,17 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* Audio Toggle Button */}
-      <button
-        onClick={toggleMute}
-        className="absolute bottom-6 right-4 sm:bottom-8 sm:right-8 z-20 p-2.5 sm:p-3 bg-black/60 backdrop-blur-md border border-white/20 rounded-full text-white hover:text-[#F5B82E] hover:border-[#F5B82E] transition-colors"
-        aria-label={isMuted ? "Unmute audio" : "Mute audio"}
-        title={isMuted ? "Unmute audio" : "Mute audio"}
-      >
-        {isMuted ? <VolumeX size={18} className="sm:w-5 sm:h-5" /> : <Volume2 size={18} className="sm:w-5 sm:h-5" />}
-      </button>
-
       {/* Bouncing Scroll Down Chevron */}
       <motion.div
         animate={{ y: [0, 10, 0] }}
         transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute bottom-6 sm:bottom-8 z-10 text-white/70 hover:text-[#F5B82E] transition-colors cursor-pointer"
+        className="absolute bottom-6 sm:bottom-8 z-10 text-white/80 hover:text-[#F5B82E] transition-colors cursor-pointer"
       >
-        <Link href="#section-about" onClick={handleScrollDown}>
+        <Link
+          href="#section-about"
+          onClick={handleScrollDown}
+          aria-label="Scroll to About section"
+        >
           <ChevronDown size={26} className="sm:w-7 sm:h-7" />
         </Link>
       </motion.div>
