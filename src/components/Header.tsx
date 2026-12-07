@@ -6,7 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import SignageGroupLogo from "./SignageGroupLogo";
 import { whatWeDoCategories } from "@/data/whatWeDoData";
-import { processSteps } from "./ProcessLoop";
+import ExecutionLoopShowcase from "@/components/ExecutionLoopShowcase";
 import {
   ChevronDown,
   Menu,
@@ -116,7 +116,7 @@ const dropdownCategories: DropdownCategory[] = [
   {
     id: "how-we-do",
     label: "How We Do",
-    href: "/#section-services",
+    href: "/how-we-do",
     featured: {
       title: "Our 3-Stage Process",
       subtitle: "Define, Translate, and Install with zero margin for error",
@@ -211,59 +211,12 @@ const repeatedAttachedLogos = [
   ...attachedGroupLogos,
 ];
 
-const processStepImages: Record<
-  number,
-  { img: string; badge: string; subtitle: string }
-> = {
-  1: {
-    img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80",
-    badge: "01 • Discovery & Audit",
-    subtitle: "On-ground site engineering audits & brand feasibility studies",
-  },
-  2: {
-    img: "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80",
-    badge: "02 • Concept & Lighting",
-    subtitle: "Wayfinding hierarchy, CAD blueprints & lux nighttime simulations",
-  },
-  3: {
-    img: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
-    badge: "03 • Structural Engineering",
-    subtitle: "Metal gauge selection, wind shear ratings & thermal analysis",
-  },
-  4: {
-    img: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
-    badge: "04 • Transparent BOQ",
-    subtitle: "Comprehensive bill of quantities & substrate value engineering",
-  },
-  5: {
-    img: "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80",
-    badge: "05 • Physical Mockup",
-    subtitle: "1:1 scale prototypes, Pantone calibration & lux meter testing",
-  },
-  6: {
-    img: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
-    badge: "06 • Industrial Output",
-    subtitle: "5m UV flatbed printing, multi-axis CNC routing & fabrication",
-  },
-  7: {
-    img: "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=800&q=80",
-    badge: "07 • Rigging & Anchorage",
-    subtitle: "Certified heavy crane lifts, high-altitude rigging & safety",
-  },
-  8: {
-    img: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
-    badge: "08 • Lifecycle Care",
-    subtitle: "24/7 photometric monitoring, scheduled care & warranty",
-  },
-};
-
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [hoveredWhatWeDoSlug, setHoveredWhatWeDoSlug] = useState<string>(
     whatWeDoCategories[0]?.slug || "design-consultancy-services"
   );
-  const [hoveredHowWeDoStepId, setHoveredHowWeDoStepId] = useState<number>(1);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
 
@@ -331,12 +284,6 @@ export default function Header() {
   const activeWhatWeDoCategory =
     whatWeDoCategories.find((c) => c.slug === hoveredWhatWeDoSlug) ||
     whatWeDoCategories[0];
-
-  const activeHowWeDoStep =
-    processSteps.find((s) => s.id === hoveredHowWeDoStepId) || processSteps[0];
-
-  const activeHowWeDoImg =
-    processStepImages[activeHowWeDoStep.id] || processStepImages[1];
 
   return (
     <>
@@ -646,7 +593,7 @@ export default function Header() {
                     </div>
                   </motion.div>
                 ) : activeCategory.id === "how-we-do" ? (
-                  /* SPECIAL HOW WE DO MEGA DROPDOWN (CLEAN 3-BOX PROFESSIONAL WHITE BG LAYOUT) */
+                  /* SPECIAL HOW WE DO MEGA DROPDOWN (REDESIGNED WHITE BG ORBITAL LOOP) */
                   <motion.div
                     key="how-we-do-mega-menu"
                     initial={{ opacity: 0, y: -6 }}
@@ -660,192 +607,28 @@ export default function Header() {
                       <div className="flex items-center gap-2">
                         <span className="w-2 h-2 rounded-full bg-[#F5B82E]" />
                         <span className="text-xs font-oswald uppercase tracking-wider text-gray-900 font-bold">
-                          8-Stage Execution Methodology
+                          8-Stage Execution Loop
                         </span>
                         <span className="text-[10px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 font-roboto hidden sm:inline-block">
-                          Full-Service Turnkey Delivery Pipeline
+                          Closed-Loop Turnkey Delivery
                         </span>
                       </div>
 
                       <Link
-                        href="/#section-services"
-                        onClick={(e) => handleNavClick(e, "/#section-services")}
+                        href="/how-we-do"
+                        onClick={() => setActiveDropdown(null)}
                         className="text-xs font-oswald uppercase tracking-wider text-[#D99A16] hover:text-black flex items-center gap-1 font-bold transition-colors"
                       >
-                        <span>View Infrastructure & Facilities</span>
+                        <span>Explore Full Execution Page</span>
                         <ArrowRight size={13} />
                       </Link>
                     </div>
 
-                    {/* 3-Box Rectilinear Clean Layout matching What We Do */}
-                    <div className="flex items-stretch gap-6 xl:gap-8 h-[380px] flex-shrink-0">
-                      {/* Box 1 (Left): Dynamic Photo Card */}
-                      <Link
-                        href="/#section-services"
-                        onClick={(e) => handleNavClick(e, "/#section-services")}
-                        className="w-64 xl:w-72 h-[380px] flex-shrink-0 relative rounded-2xl overflow-hidden group shadow-md block"
-                      >
-                        <Image
-                          src={activeHowWeDoImg.img}
-                          alt={activeHowWeDoStep.name}
-                          fill
-                          className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                          sizes="(max-width: 1280px) 256px, 288px"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-transparent" />
-
-                        {/* Top Badge */}
-                        <div className="absolute top-3.5 left-3.5">
-                          <span className="px-2.5 py-1 rounded-full bg-[#121417]/80 backdrop-blur-md text-[10px] font-oswald uppercase tracking-wider text-[#F5B82E] font-bold border border-white/10 shadow-sm">
-                            {activeHowWeDoImg.badge}
-                          </span>
-                        </div>
-
-                        {/* Bottom Content */}
-                        <div className="absolute bottom-4 left-4 right-4 text-white">
-                          <span className="text-[10px] font-oswald uppercase tracking-widest text-[#F5B82E] font-semibold block">
-                            Stage 0{activeHowWeDoStep.id} of 08
-                          </span>
-                          <h3 className="text-xl font-oswald uppercase font-bold tracking-wide mt-1 leading-tight text-white drop-shadow-sm">
-                            {activeHowWeDoStep.name}
-                          </h3>
-                          <p className="text-xs text-gray-200 font-roboto line-clamp-2 mt-1 leading-relaxed">
-                            {activeHowWeDoImg.subtitle}
-                          </p>
-
-                          <div className="mt-3 flex items-center justify-between pt-2 border-t border-white/15">
-                            <span className="text-[11px] font-oswald uppercase tracking-wider text-gray-300 font-semibold group-hover:text-white transition-colors">
-                              Explore Stage 0{activeHowWeDoStep.id}
-                            </span>
-                            <div className="w-8 h-8 rounded-full bg-white text-black flex items-center justify-center transition-all duration-300 group-hover:bg-[#F5B82E] group-hover:scale-105 shadow-md flex-shrink-0">
-                              <ArrowRight size={13} />
-                            </div>
-                          </div>
-                        </div>
-                      </Link>
-
-                      {/* Box 2 (Center): 8-Stage Interactive Stepper */}
-                      <div className="w-72 xl:w-80 h-[380px] flex-shrink-0 flex flex-col justify-between py-1 border-r border-gray-100 pr-5 xl:pr-6">
-                        <div>
-                          <div className="flex items-center justify-between text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-2 pb-1 border-b border-gray-100">
-                            <span>EXECUTION STAGES</span>
-                            <span className="text-[#D99A16] text-[10px] font-oswald font-bold">
-                              HOVER TO PREVIEW
-                            </span>
-                          </div>
-
-                          <div className="flex flex-col gap-1 overflow-y-auto max-h-[300px] pr-1 scrollbar-thin">
-                            {processSteps.map((step) => {
-                              const isSelected = activeHowWeDoStep.id === step.id;
-
-                              return (
-                                <div
-                                  key={step.id}
-                                  onMouseEnter={() => setHoveredHowWeDoStepId(step.id)}
-                                  className={`group flex items-center justify-between px-3 py-1.5 rounded-xl text-xs font-roboto cursor-pointer transition-all duration-150 ${
-                                    isSelected
-                                      ? "bg-gray-100 text-black font-semibold shadow-sm border-l-4 border-[#F5B82E]"
-                                      : "text-gray-700 hover:bg-gray-50 hover:text-black"
-                                  }`}
-                                >
-                                  <div className="flex items-center gap-2.5 truncate">
-                                    <span
-                                      className={`text-[9px] font-oswald font-bold px-1.5 py-0.5 rounded transition-colors ${
-                                        isSelected
-                                          ? "bg-[#121417] text-[#F5B82E]"
-                                          : "bg-gray-200 text-gray-600 group-hover:bg-[#121417] group-hover:text-white"
-                                      }`}
-                                    >
-                                      0{step.id}
-                                    </span>
-                                    <span className="truncate">{step.name}</span>
-                                  </div>
-                                  <ChevronRight
-                                    size={13}
-                                    className={`flex-shrink-0 transition-transform ${
-                                      isSelected
-                                        ? "text-[#F5B82E] translate-x-1"
-                                        : "opacity-40 group-hover:opacity-100"
-                                    }`}
-                                  />
-                                </div>
-                              );
-                            })}
-                          </div>
-                        </div>
-
-                        <div className="pt-2 border-t border-gray-100 mt-1">
-                          <Link
-                            href="/#section-services"
-                            onClick={(e) => handleNavClick(e, "/#section-services")}
-                            className="w-full flex items-center justify-between text-xs font-oswald uppercase tracking-wider text-[#D99A16] hover:text-black font-bold transition-colors"
-                          >
-                            <span>Interactive Process Loop</span>
-                            <ArrowRight size={13} />
-                          </Link>
-                        </div>
-                      </div>
-
-                      {/* Box 3 (Right): Scope, Specifications & Deliverables */}
-                      <div className="flex-1 h-[380px] flex flex-col justify-between py-1 bg-[#FBFBFA] rounded-2xl p-5 border border-gray-100">
-                        <div>
-                          <div className="flex items-center justify-between text-[11px] font-oswald uppercase tracking-widest text-gray-400 font-bold mb-2 pb-1 border-b border-gray-200/60">
-                            <span>
-                              STAGE 0{activeHowWeDoStep.id} • SCOPE & DELIVERABLES
-                            </span>
-                            <span className="text-[#D99A16] text-[10px] font-oswald font-bold px-2 py-0.5 rounded bg-[#F5B82E]/10">
-                              CLOSED LOOP
-                            </span>
-                          </div>
-
-                          <h4 className="text-sm xl:text-base font-oswald uppercase font-bold text-gray-900 tracking-wide mb-1 leading-snug">
-                            {activeHowWeDoStep.name}: {activeHowWeDoStep.tagline}
-                          </h4>
-
-                          <p className="text-xs text-gray-600 font-roboto leading-relaxed mb-4">
-                            {activeHowWeDoStep.description}
-                          </p>
-
-                          {/* Mandatory Deliverables */}
-                          <div>
-                            <div className="text-[10px] font-oswald uppercase tracking-wider text-gray-400 font-bold mb-2">
-                              STAGE SPECIFICATIONS & ARTIFACTS
-                            </div>
-                            <div className="flex flex-col gap-2">
-                              {activeHowWeDoStep.deliverables.map((deliv, dIdx) => (
-                                <div
-                                  key={dIdx}
-                                  className="flex items-center gap-2.5 px-3 py-2 rounded-xl bg-white border border-gray-200/80 shadow-[0_1px_3px_rgba(0,0,0,0.02)] text-xs text-gray-800 font-roboto"
-                                >
-                                  <CheckCircle2
-                                    size={14}
-                                    className="text-[#F5B82E] flex-shrink-0"
-                                  />
-                                  <span className="font-medium text-gray-800">
-                                    {deliv}
-                                  </span>
-                                </div>
-                              ))}
-                            </div>
-                          </div>
-                        </div>
-
-                        {/* Bottom CTA to View Process on Homepage */}
-                        <div className="pt-3 border-t border-gray-200/60 mt-3 flex items-center justify-between">
-                          <span className="text-xs text-gray-500 font-roboto hidden sm:inline-block">
-                            100% in-house engineering, fabrication & nationwide deployment
-                          </span>
-                          <Link
-                            href="/#section-services"
-                            onClick={(e) => handleNavClick(e, "/#section-services")}
-                            className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black font-oswald text-xs uppercase tracking-wider font-bold transition-all duration-300 shadow-sm ml-auto"
-                          >
-                            <span>Explore {activeHowWeDoStep.name}</span>
-                            <ArrowRight size={13} />
-                          </Link>
-                        </div>
-                      </div>
-                    </div>
+                    {/* Embedded Compact White-BG Orbital Execution Loop */}
+                    <ExecutionLoopShowcase
+                      compact
+                      onNavigate={() => setActiveDropdown(null)}
+                    />
                   </motion.div>
                 ) : (
                   /* Standard Mega Menu for About and Group Companies */

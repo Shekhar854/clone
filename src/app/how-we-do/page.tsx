@@ -38,49 +38,48 @@ const pillars = [
 
 export default function HowWeDoPage() {
   return (
-    <div className="min-h-screen bg-[#121417] text-white flex flex-col justify-between selection:bg-[#F5B82E] selection:text-black">
+    <div className="min-h-screen bg-white text-[#121417] flex flex-col justify-between selection:bg-[#F5B82E] selection:text-black">
       <Header />
 
       <main className="flex-1 pt-24">
-        {/* Breadcrumb */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <nav className="flex items-center gap-2 text-xs font-roboto text-gray-400">
-            <Link href="/" className="hover:text-[#F5B82E] transition-colors">
-              Home
-            </Link>
-            <ChevronRight size={13} className="text-gray-600" />
-            <span className="text-[#F5B82E] font-medium">How We Do</span>
-          </nav>
-        </div>
+        {/* Top Dark Header Band for Contrast under Transparent Fixed Nav */}
+        <section className="bg-[#121417] text-white py-12 sm:py-16">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav className="flex items-center gap-2 text-xs font-roboto text-gray-400 mb-6">
+              <Link href="/" className="hover:text-[#F5B82E] transition-colors">
+                Home
+              </Link>
+              <ChevronRight size={13} className="text-gray-600" />
+              <span className="text-[#F5B82E] font-medium">How We Do</span>
+            </nav>
 
-        {/* Hero Header */}
-        <section className="py-10 sm:py-14 border-b border-white/10 text-center">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F5B82E]/15 border border-[#F5B82E]/30 text-[#F5B82E] text-xs font-oswald uppercase tracking-widest font-bold mb-5">
-              <Sparkles size={13} />
-              <span>Turnkey Delivery Architecture</span>
+            <div className="max-w-4xl mx-auto text-center">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F5B82E]/15 border border-[#F5B82E]/30 text-[#F5B82E] text-xs font-oswald uppercase tracking-widest font-bold mb-5">
+                <Sparkles size={13} />
+                <span>Turnkey Delivery Architecture</span>
+              </div>
+              <h1 className="font-oswald text-4xl sm:text-5xl lg:text-6xl uppercase font-extrabold tracking-tight text-white mb-4">
+                How We Do It —{" "}
+                <span className="text-[#F5B82E]">8-Stage Execution Loop</span>
+              </h1>
+              <p className="text-sm sm:text-base text-gray-300 font-roboto leading-relaxed max-w-2xl mx-auto font-light">
+                A precision closed-loop engineering workflow taking brands from
+                initial site feasibility to fabrication, nationwide rigging, and
+                24/7 lifecycle illumination care.
+              </p>
             </div>
-            <h1 className="font-oswald text-4xl sm:text-5xl lg:text-6xl uppercase font-extrabold tracking-tight text-white mb-4">
-              How We Do It —{" "}
-              <span className="text-[#F5B82E]">8-Stage Execution Loop</span>
-            </h1>
-            <p className="text-sm sm:text-base text-gray-300 font-roboto leading-relaxed max-w-2xl mx-auto font-light">
-              A precision closed-loop engineering workflow taking brands from
-              initial site feasibility to fabrication, nationwide rigging, and
-              24/7 lifecycle illumination care.
-            </p>
           </div>
         </section>
 
-        {/* Redesigned Execution Loop Showcase */}
-        <section className="py-12 sm:py-16 bg-[#0F1115]">
+        {/* Redesigned Execution Loop Showcase on Clean White BG */}
+        <section className="py-14 sm:py-20 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <ExecutionLoopShowcase />
           </div>
         </section>
 
         {/* 3 Core Execution Pillars */}
-        <section className="py-16 bg-[#16181C] border-t border-white/10">
+        <section className="py-16 bg-[#F8F7F3] border-t border-gray-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {pillars.map((pillar) => {
@@ -88,15 +87,15 @@ export default function HowWeDoPage() {
                 return (
                   <div
                     key={pillar.title}
-                    className="p-7 rounded-2xl bg-[#121417] border border-white/10 hover:border-[#F5B82E]/50 transition-colors"
+                    className="p-7 rounded-2xl bg-white border border-gray-200/80 hover:border-[#F5B82E] transition-colors shadow-xs"
                   >
-                    <div className="w-11 h-11 rounded-xl bg-[#F5B82E]/15 border border-[#F5B82E]/30 flex items-center justify-center text-[#F5B82E] mb-4">
+                    <div className="w-11 h-11 rounded-xl bg-[#F5B82E]/15 border border-[#F5B82E]/30 flex items-center justify-center text-[#D99A16] mb-4">
                       <Icon size={20} />
                     </div>
-                    <h3 className="font-oswald text-xl uppercase font-bold text-white mb-2">
+                    <h3 className="font-oswald text-xl uppercase font-bold text-[#121417] mb-2">
                       {pillar.title}
                     </h3>
-                    <p className="font-roboto text-sm text-gray-400 leading-relaxed">
+                    <p className="font-roboto text-sm text-gray-600 leading-relaxed">
                       {pillar.desc}
                     </p>
                   </div>
