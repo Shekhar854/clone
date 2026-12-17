@@ -1,5 +1,3 @@
-"use client";
-
 import Link from "next/link";
 import SignageGroupLogo from "./SignageGroupLogo";
 import { ChevronRight } from "lucide-react";

@@ -4,9 +4,14 @@ import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
 import Image from "next/image";
+import dynamic from "next/dynamic";
 import SignageGroupLogo from "./SignageGroupLogo";
 import { whatWeDoCategories } from "@/data/whatWeDoData";
-import ExecutionLoopShowcase from "@/components/ExecutionLoopShowcase";
+
+const ExecutionLoopShowcase = dynamic(
+  () => import("@/components/ExecutionLoopShowcase"),
+  { ssr: false }
+);
 import {
   ChevronDown,
   Menu,

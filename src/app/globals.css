@@ -105,3 +105,9 @@ html, body {
   animation-play-state: paused;
 }
 
+/* Defer offscreen layout/paint for below-the-fold sections */
+.below-fold-section {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 650px;
+}
+

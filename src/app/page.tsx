@@ -1,16 +1,18 @@
+import dynamic from "next/dynamic";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import AboutSection from "@/components/AboutSection";
-import QuoteBand from "@/components/QuoteBand";
-import TeamSection from "@/components/TeamSection";
-import AchievementsSection from "@/components/AchievementsSection";
-import ServicesSection from "@/components/ServicesSection";
-import WorkSection from "@/components/WorkSection";
-import GetConnectedSection from "@/components/GetConnectedSection";
-import ClientsSection from "@/components/ClientsSection";
-import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
-import BackToTop from "@/components/BackToTop";
+
+const AboutSection = dynamic(() => import("@/components/AboutSection"));
+const QuoteBand = dynamic(() => import("@/components/QuoteBand"));
+const TeamSection = dynamic(() => import("@/components/TeamSection"));
+const AchievementsSection = dynamic(() => import("@/components/AchievementsSection"));
+const ServicesSection = dynamic(() => import("@/components/ServicesSection"));
+const WorkSection = dynamic(() => import("@/components/WorkSection"));
+const GetConnectedSection = dynamic(() => import("@/components/GetConnectedSection"));
+const ClientsSection = dynamic(() => import("@/components/ClientsSection"));
+const ContactSection = dynamic(() => import("@/components/ContactSection"));
+const BackToTop = dynamic(() => import("@/components/BackToTop"));
 
 export default function Home() {
   return (
@@ -21,15 +23,33 @@ export default function Home() {
       {/* Main One-Page Section Structure */}
       <main>
         <Hero />
-        <AboutSection />
-        <QuoteBand />
-        <TeamSection />
-        <AchievementsSection />
-        <ServicesSection />
-        <WorkSection />
-        <GetConnectedSection />
-        <ClientsSection />
-        <ContactSection />
+        <div className="below-fold-section">
+          <AboutSection />
+        </div>
+        <div className="below-fold-section">
+          <QuoteBand />
+        </div>
+        <div className="below-fold-section">
+          <TeamSection />
+        </div>
+        <div className="below-fold-section">
+          <AchievementsSection />
+        </div>
+        <div className="below-fold-section">
+          <ServicesSection />
+        </div>
+        <div className="below-fold-section">
+          <WorkSection />
+        </div>
+        <div className="below-fold-section">
+          <GetConnectedSection />
+        </div>
+        <div className="below-fold-section">
+          <ClientsSection />
+        </div>
+        <div className="below-fold-section">
+          <ContactSection />
+        </div>
       </main>
 
       {/* Footer & Floating Back-To-Top Button */}

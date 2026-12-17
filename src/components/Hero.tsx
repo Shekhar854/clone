@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
 import Image from "next/image";
 import { ChevronDown } from "lucide-react";
@@ -45,76 +44,51 @@ export default function Hero() {
       {/* Background Architectural Hero Visual with Dark Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=85"
+          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=75"
           alt="The Signage Group Architectural Signage & Visual Communication"
           fill
           priority
+          fetchPriority="high"
           sizes="100vw"
           className="object-cover object-center scale-105"
         />
         <div className="absolute inset-0 bg-black/55 bg-gradient-to-b from-black/70 via-black/45 to-[#121417]/95" />
       </div>
 
-      {/* Content Container */}
+      {/* Content Container (Immediate SSR Paint for Optimal LCP) */}
       <div className="relative z-10 max-w-5xl mx-auto text-center flex flex-col items-center pt-12 sm:pt-16">
         {/* Eyebrow */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="inline-flex flex-col items-center mb-4 sm:mb-6"
-        >
+        <div className="inline-flex flex-col items-center mb-4 sm:mb-6">
           <span className="font-oswald uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[10px] sm:text-xs md:text-sm font-semibold text-gray-200 text-center">
             THE SIGNAGE GROUP — 45+ YEARS EXCELLENCE
           </span>
-          <motion.div
-            initial={{ width: 0 }}
-            animate={{ width: "45px" }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="h-[3px] bg-[#F5B82E] mt-2"
-          />
-        </motion.div>
+          <div className="w-[45px] h-[3px] bg-[#F5B82E] mt-2" />
+        </div>
 
         {/* Rotating Headline */}
         <div className="h-20 sm:h-28 md:h-32 flex items-center justify-center my-2 max-w-full px-2">
-          <AnimatePresence mode="wait">
-            <motion.h1
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -20 }}
-              transition={{ duration: 0.45, ease: "easeInOut" }}
-              className="font-oswald font-extrabold uppercase text-3xl sm:text-5xl md:text-7xl lg:text-8xl tracking-tight text-white leading-none text-center"
-            >
-              {rotatingHeadlines[index].text}
-              <span className="text-[#F5B82E] block sm:inline mt-1 sm:mt-0">
-                {rotatingHeadlines[index].yellow}
-              </span>
-            </motion.h1>
-          </AnimatePresence>
+          <h1
+            key={index}
+            className="font-oswald font-extrabold uppercase text-3xl sm:text-5xl md:text-7xl lg:text-8xl tracking-tight text-white leading-none text-center transition-opacity duration-300"
+          >
+            {rotatingHeadlines[index].text}
+            <span className="text-[#F5B82E] block sm:inline mt-1 sm:mt-0">
+              {rotatingHeadlines[index].yellow}
+            </span>
+          </h1>
         </div>
 
         {/* Description Paragraph */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="max-w-2xl text-xs sm:text-sm md:text-base text-gray-300 font-roboto font-light leading-relaxed my-4 sm:my-6 px-2"
-        >
-          For over 45 years, leading international & domestic brands trust{" "}
+        <p className="max-w-2xl text-xs sm:text-sm md:text-base text-gray-300 font-roboto font-light leading-relaxed my-4 sm:my-6 px-2">
+          For over 45 years, leading international &amp; domestic brands trust{" "}
           <strong className="font-semibold text-white">The Signage Group</strong> to
           deliver high-standard products,{" "}
           <strong className="font-semibold text-white">visual communications</strong>,
           and <strong className="font-semibold text-white">event signage</strong>.
-        </motion.p>
+        </p>
 
         {/* CTA Button */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.6 }}
-          className="mt-2 sm:mt-4"
-        >
+        <div className="mt-2 sm:mt-4">
           <Link
             href="#section-about"
             onClick={handleScrollDown}
@@ -122,15 +96,11 @@ export default function Hero() {
           >
             OUR SERVICES
           </Link>
-        </motion.div>
+        </div>
       </div>
 
       {/* Bouncing Scroll Down Chevron */}
-      <motion.div
-        animate={{ y: [0, 10, 0] }}
-        transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute bottom-6 sm:bottom-8 z-10 text-white/80 hover:text-[#F5B82E] transition-colors cursor-pointer"
-      >
+      <div className="absolute bottom-6 sm:bottom-8 z-10 text-white/80 hover:text-[#F5B82E] transition-colors cursor-pointer animate-bounce">
         <Link
           href="#section-about"
           onClick={handleScrollDown}
@@ -138,7 +108,7 @@ export default function Hero() {
         >
           <ChevronDown size={26} className="sm:w-7 sm:h-7" />
         </Link>
-      </motion.div>
+      </div>
     </section>
   );
 }
