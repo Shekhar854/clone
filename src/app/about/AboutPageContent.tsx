@@ -30,7 +30,7 @@ import { LinkedinIcon, TwitterIcon } from "@/components/SocialIcons";
 
 // 1. Stats
 const stats = [
-  { value: "25+", label: "Years Industrial Heritage", detail: "Pioneering since 1998" },
+  { value: "45+", label: "Years Industrial Heritage", detail: "Pioneering since 1981" },
   { value: "50,000+", label: "Projects Delivered", detail: "Pan-India brand assets" },
   { value: "60,000", unit: "SQ.FT", label: "Central Mega-Plant", detail: "Integrated fabrication in Delhi NCR" },
   { value: "100%", label: "Pan-India Execution", detail: "28 States & 8 Union Territories" },
@@ -280,7 +280,7 @@ export default function AboutPageContent() {
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F5B82E]/15 border border-[#F5B82E]/30 text-[#F5B82E] text-xs font-oswald uppercase tracking-widest font-bold mb-6"
             >
               <ShieldCheck size={14} />
-              <span>EST. 1998 • 25+ YEARS OF VISUAL EXCELLENCE</span>
+              <span>EST.1981 • 45+ YEARS OF VISUAL EXCELLENCE</span>
             </motion.div>
 
             <motion.h1
@@ -508,7 +508,7 @@ export default function AboutPageContent() {
               Timeline / History
             </h2>
             <p className="font-roboto text-sm text-gray-400 mt-4 max-w-2xl mx-auto">
-              A 25+ year chronicle of relentless industrial growth, pioneering technology adoption, and landmark national installations.
+              A 45+ year chronicle of relentless industrial growth, pioneering technology adoption, and landmark national installations.
             </p>
             <div className="w-16 h-1 bg-[#F5B82E] mx-auto mt-4 rounded-full" />
           </div>
@@ -519,11 +519,10 @@ export default function AboutPageContent() {
               <button
                 key={idx}
                 onClick={() => setActiveMilestone(idx)}
-                className={`px-4 sm:px-6 py-2.5 rounded-full font-oswald text-xs sm:text-sm uppercase tracking-wider font-bold transition-all duration-300 ${
-                  activeMilestone === idx
-                    ? "bg-[#F5B82E] text-black shadow-lg shadow-[#F5B82E]/20 scale-105"
-                    : "bg-[#181B20] text-gray-400 border border-white/10 hover:text-white hover:border-[#F5B82E]/50"
-                }`}
+                className={`px-4 sm:px-6 py-2.5 rounded-full font-oswald text-xs sm:text-sm uppercase tracking-wider font-bold transition-all duration-300 ${activeMilestone === idx
+                  ? "bg-[#F5B82E] text-black shadow-lg shadow-[#F5B82E]/20 scale-105"
+                  : "bg-[#181B20] text-gray-400 border border-white/10 hover:text-white hover:border-[#F5B82E]/50"
+                  }`}
               >
                 {item.year}
               </button>
@@ -578,11 +577,10 @@ export default function AboutPageContent() {
               <div
                 key={idx}
                 onClick={() => setActiveMilestone(idx)}
-                className={`p-6 rounded-2xl cursor-pointer transition-all duration-300 border ${
-                  activeMilestone === idx
-                    ? "bg-[#181B20] border-[#F5B82E] shadow-lg"
-                    : "bg-[#16181C] border-white/5 hover:border-white/20"
-                }`}
+                className={`p-6 rounded-2xl cursor-pointer transition-all duration-300 border ${activeMilestone === idx
+                  ? "bg-[#181B20] border-[#F5B82E] shadow-lg"
+                  : "bg-[#16181C] border-white/5 hover:border-white/20"
+                  }`}
               >
                 <div className="flex items-center justify-between mb-3">
                   <span className="font-oswald text-2xl font-bold text-[#F5B82E]">{m.year}</span>

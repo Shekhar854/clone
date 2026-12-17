@@ -114,7 +114,7 @@ export default function AchievementsSection() {
 
         {/* 3 Counters Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 my-12">
-          {/* 25+ Y */}
+          {/* 45+ Y */}
           <CounterItem
             targetNumber={25}
             format={(val) => `${Math.floor(val)}+ Y`}

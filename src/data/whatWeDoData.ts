@@ -103,7 +103,7 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     keyStats: [
       { label: "Projects Planned", value: "500+" },
       { label: "Pan-India Network", value: "28 States" },
-      { label: "CAD Engineers", value: "25+ Experts" },
+      { label: "CAD Engineers", value: "45+ Experts" },
       { label: "Turnaround Speed", value: "72 Hours" },
     ],
   },
@@ -447,7 +447,7 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     ],
     keyStats: [
       { label: "Stadiums Dressed", value: "45+ Venues" },
-      { label: "Global Tournaments", value: "25+ Major Cups" },
+      { label: "Global Tournaments", value: "45+ Major Cups" },
       { label: "Broadcast Viewers", value: "1 Billion+" },
       { label: "Installation Speed", value: "72-Hour Turnaround" },
     ],

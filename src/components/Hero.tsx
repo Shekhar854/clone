@@ -65,7 +65,7 @@ export default function Hero() {
           className="inline-flex flex-col items-center mb-4 sm:mb-6"
         >
           <span className="font-oswald uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[10px] sm:text-xs md:text-sm font-semibold text-gray-200 text-center">
-            THE SIGNAGE GROUP — 25+ YEARS EXCELLENCE
+            THE SIGNAGE GROUP — 45+ YEARS EXCELLENCE
           </span>
           <motion.div
             initial={{ width: 0 }}

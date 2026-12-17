@@ -50,7 +50,7 @@ export const groupCompanies: GroupCompany[] = [
     name: "Signage India Pvt. Ltd.",
     shortName: "Signage India",
     category: "Founding Anchor & Industrial Fabrication",
-    tagline: "Turnkey Architectural Signs, Wayfinding & Structural Pylons Since 1998",
+    tagline: "Turnkey Architectural Signs, Wayfinding & Structural Pylons Since 1981",
     logo: "/logos/signage-group-yellow-cropped.png",
     color: "#F5B82E",
     accentBg: "from-[#F5B82E]/20 to-[#F5B82E]/5",
@@ -59,11 +59,11 @@ export const groupCompanies: GroupCompany[] = [
     summary:
       "The flagship engineering and fabrication powerhouse of The Signage Group. Specializing in massive architectural sky signs, highway cantilevers, international sporting stadium overlays, and BIM-integrated wayfinding across India.",
     overview:
-      "Founded in 1998 in Delhi NCR, Signage India Pvt. Ltd. transformed the Indian visual communication landscape from manual sign-making into a CAD/CAM industrialized science. With over 50,000 installations across 28 states, Signage India manages high-altitude structural engineering, seismic-compliant pylon foundations, and multi-venue turnkey tournament overlays.",
+      "Founded in1981 in Delhi NCR, Signage India Pvt. Ltd. transformed the Indian visual communication landscape from manual sign-making into a CAD/CAM industrialized science. With over 50,000 installations across 28 states, Signage India manages high-altitude structural engineering, seismic-compliant pylon foundations, and multi-venue turnkey tournament overlays.",
     mandate:
       "To engineer monumental, structurally sound visual markers that define city skylines and guide millions of citizens with zero failure tolerance.",
     stats: [
-      { label: "Established Legacy", value: "1998", detail: "25+ Years of Leadership" },
+      { label: "Established Legacy", value: "1998", detail: "45+ Years of Leadership" },
       { label: "Assets Delivered", value: "50,000+", detail: "Pan-India Installation" },
       { label: "Central Facility", value: "60,000", detail: "Sq.Ft Mega-Plant in NCR" },
       { label: "Height Riggers", value: "150+", detail: "Certified Safety Specialists" },
