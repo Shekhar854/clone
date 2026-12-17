@@ -57,7 +57,7 @@ const dropdownCategories: DropdownCategory[] = [
       title: "About Signage Group",
       subtitle: "Pioneering visual communication & large-format manufacturing Since 1981",
       image:
-        "https://unsplash.com/photos/screen-printing-machine-with-yellow-ink-design-6H2Ti474w_w",
+        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
       badge: "Since 1981",
       link: "/about",
     },
