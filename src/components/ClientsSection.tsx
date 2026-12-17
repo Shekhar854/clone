@@ -45,17 +45,23 @@ const testimonials = [
   },
 ];
 
-const clientLogos = [
-  "NESTLÉ",
-  "MARUTI SUZUKI",
-  "HERO HONDA",
-  "SAMSUNG",
-  "VODAFONE",
-  "VIRGIN ATLANTIC",
-  "BHARAT PETROLEUM",
-  "CITI BANK",
-  "ICICI BANK",
-  "IDBI BANK",
+const marqueeLogos = [
+  { name: "Orbital", src: "/logos/orbital.png", width: 140, height: 32 },
+  { name: "Splash", src: "/logos/splash.png", width: 115, height: 36 },
+  { name: "Novaink", src: "/logos/novaink.png", width: 145, height: 36 },
+  { name: "PromoCare", src: "/logos/promocare.png", width: 140, height: 32 },
+  { name: "Start Retail", src: "/logos/start-retail.svg", width: 140, height: 36 },
+  { name: "Shock Innovation", src: "/logos/shock-innovation.svg", width: 150, height: 36 },
+  { name: "Asilo", src: "/logos/asilo.svg", width: 120, height: 36 },
+  { name: "Robotics", src: "/logos/robotics.svg", width: 135, height: 36 },
+];
+
+// Repeat 4 times (even number) for a seamless translateX(-50%) infinite loop
+const repeatedMarqueeLogos = [
+  ...marqueeLogos,
+  ...marqueeLogos,
+  ...marqueeLogos,
+  ...marqueeLogos,
 ];
 
 export default function ClientsSection() {
@@ -170,16 +176,42 @@ export default function ClientsSection() {
           </div>
         </div>
 
-        {/* Dark Strip of Client Logos from PDF */}
-        <div className="mt-20 bg-[#121417] py-10 px-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 items-center justify-items-center">
-          {clientLogos.map((logo, idx) => (
-            <div
-              key={idx}
-              className="font-oswald font-bold text-sm md:text-base tracking-widest text-gray-400 hover:text-[#F5B82E] transition-colors cursor-default select-none uppercase text-center"
-            >
-              {logo}
+        {/* Infinite Continuous Logo Loop (Replaces Black Strip) */}
+        <div className="mt-16 bg-white rounded-2xl border border-gray-200/80 shadow-xs py-7 px-4 sm:px-8 overflow-hidden group">
+          <div className="flex items-center justify-between mb-5 pb-3 border-b border-gray-100">
+            <div className="flex items-center gap-2">
+              <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-pulse" />
+              <span className="font-oswald text-xs uppercase tracking-widest text-[#121417] font-bold">
+                Group &amp; Partner Network
+              </span>
             </div>
-          ))}
+            <span className="text-[11px] font-roboto text-gray-400 hidden sm:inline">
+              Hover to pause &amp; view in full color
+            </span>
+          </div>
+
+          <div className="relative overflow-hidden">
+            {/* Soft Left/Right Fade Overlays */}
+            <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-r from-white via-white/80 to-transparent z-10" />
+            <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-l from-white via-white/80 to-transparent z-10" />
+
+            <div className="animate-header-marquee flex items-center">
+              {repeatedMarqueeLogos.map((logo, idx) => (
+                <div
+                  key={`${logo.name}-${idx}`}
+                  className="flex-shrink-0 px-7 sm:px-10 flex items-center justify-center"
+                >
+                  <Image
+                    src={logo.src}
+                    alt={logo.name}
+                    width={logo.width}
+                    height={logo.height}
+                    className="h-7 sm:h-8 w-auto object-contain grayscale contrast-125 opacity-60 hover:grayscale-0 hover:opacity-100 hover:contrast-100 transition-all duration-300"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>
