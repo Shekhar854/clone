@@ -32,7 +32,7 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     fullText:
       "SignAge Group supplies world-class design and consultancy services, going hand in hand with Architects, Builders, Marketing, and Procurement departments to deliver projects of international calibre. We employ a consultation-led approach at the very beginning of each project to assess potential challenges, treat brand design personality as top priority, and define clear engineering goals.\n\nFrom concept sketches and material specification to structural wind-load calculations and nationwide rollout schedules, our in-house industrial design and technical drafting team bridges the gap between creative vision and real-world durability.",
     additionalText:
-      "Our nationwide partner network ensures consistent execution across India. We provide single-point accountability for site surveys, multi-location feasibility studies, regulatory approvals, and value engineering.",
+      "Our nationwide Clients consistent execution across India. We provide single-point accountability for site surveys, multi-location feasibility studies, regulatory approvals, and value engineering.",
     image:
       "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
     badge: "Consultancy & Design",
@@ -577,7 +577,7 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     fullText:
       "SignAge Group has partnered with various leading design, advertising, and marketing firms for years, delivering large format prints to its discerning clientele. With your art and design expertise combined with our many years of print experience, we work together to create astonishing finished prints on an unmatched variety of flexible and rigid substrates.\n\nWe do understand that it’s more than just a sign or display; it’s art, branding, and inspiration. You describe how and where it will be used, and we prescribe the material. No matter how challenging, there are no limits to the solutions provided by SignAge Group. Versatility is our distinction. We are leading the way in the evolution of large format printing – more than just colors and materials – it’s your masterpiece.",
     additionalText:
-      "SignAge Group provides a single-point-of-contact Project Manager responsible for national roll-outs to ensure that your branding is consistent, on time, and on budget. Whether a large commercial corporation with national presence or a small local business, now you can breathe easier about your next branding or re-branding project with the backup of our pan-India presence through our partner network.\n\nWe lead sustainable production initiatives: eco-friendly UV-curable inks, PVC-free fabric recycling, zero child labour, and certified occupational safety drives.",
+      "SignAge Group provides a single-point-of-contact Project Manager responsible for national roll-outs to ensure that your branding is consistent, on time, and on budget. Whether a large commercial corporation with national presence or a small local business, now you can breathe easier about your next branding or re-branding project with the backup of our pan-India presence through our Clientslead sustainable production initiatives: eco-friendly UV-curable inks, PVC-free fabric recycling, zero child labour, and certified occupational safety drives.",
     image:
       "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
     badge: "Super-Wide Digital Tech",

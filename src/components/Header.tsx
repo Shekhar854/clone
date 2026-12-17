@@ -658,7 +658,7 @@ export default function Header() {
                         <span>
                           {activeCategory.id === "about"
                             ? "Explore Full Story"
-                            : "Explore Partner Network"}
+                            : "Explore Clients"}
                         </span>
                         <ArrowRight size={13} />
                       </Link>
@@ -839,7 +839,7 @@ export default function Header() {
                   <div className="flex items-center gap-2 flex-shrink-0 pr-4 sm:pr-6 border-r border-gray-100">
                     <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-pulse" />
                     <span className="text-[11px] font-oswald uppercase tracking-widest text-gray-900 font-bold whitespace-nowrap">
-                      Partner Network
+                      Clients
                     </span>
                     <span className="text-[9px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 font-roboto whitespace-nowrap hidden sm:inline-block">
                       Continuous Loop
@@ -1080,11 +1080,11 @@ export default function Header() {
                 </Link>
               ))}
 
-              {/* Mobile Partner Network Infinite Ticker */}
+              {/* Mobile Clients Infinite Ticker */}
               <div className="pt-2 pb-1">
                 <div className="text-[10px] font-oswald uppercase tracking-widest text-[#F5B82E] font-bold mb-2 flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#F5B82E]" />
-                  <span>Partner Network Brands</span>
+                  <span>Clients Brands</span>
                 </div>
                 <div className="rounded-xl bg-white/5 border border-white/10 p-3 overflow-hidden relative">
                   <div className="animate-header-marquee flex items-center">

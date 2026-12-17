@@ -182,7 +182,7 @@ export default function ClientsSection() {
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-pulse" />
               <span className="font-oswald text-xs uppercase tracking-widest text-[#121417] font-bold">
-                Group &amp; Partner Network
+                Group &amp; Clients
               </span>
             </div>
             <span className="text-[11px] font-roboto text-gray-400 hidden sm:inline">
