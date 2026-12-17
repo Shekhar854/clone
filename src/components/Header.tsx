@@ -51,7 +51,7 @@ interface DropdownCategory {
 const dropdownCategories: DropdownCategory[] = [
   {
     id: "about",
-    label: "About",
+    label: "About Us",
     href: "/about",
     featured: {
       title: "About Signage Group",
