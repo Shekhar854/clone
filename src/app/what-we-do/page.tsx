@@ -40,7 +40,7 @@ export default function WhatWeDoOverviewPage() {
               What We Do
             </h1>
             <p className="text-base sm:text-lg text-gray-300 font-roboto leading-relaxed max-w-2xl mx-auto font-light">
-              For over 25 years, The Signage Group has delivered turnkey visual
+              For over 45 years, The Signage Group has delivered turnkey visual
               communication across {whatWeDoCategories.length} specialized industry domains. Explore our
               product lines, engineering processes, and landmark case studies.
             </p>
