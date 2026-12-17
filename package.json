@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "sync:watch": "node scripts/git-auto-push.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.9.1",

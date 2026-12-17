@@ -56,7 +56,7 @@ This file serves as a persistent reminder of all design decisions, implemented f
   1. About Hero
   2. Mission
   3. Vision
-  4. 25-Year Timeline / History
+  4. 45-Year Timeline / History
   5. Where We Are (Footprint & 60,000 sq.ft Mega-Plant)
   6. Visionaries (3 circular portraits)
   7. Team (3 circular portraits)

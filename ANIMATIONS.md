@@ -39,7 +39,7 @@ This document outlines all exact animation parameters, transitions, scroll behav
   - Border: `3px solid #121417` (light sections) / `3px solid #FFFFFF` (dark sections)
   - Display: Inline-block with padded container (`16px 32px`)
 - **Scroll Entrance**:
-  - Target: `whileInView`, `viewport={{ once: true, amount: 0.25 }}`
+  - Target: `whileInView`, `viewport={{ once: true, amount: 0.45 }}`
   - Animation: opacity `0` → `1`, translateY(`40px` → `0px`), duration `0.6s`, easing `[0.215, 0.61, 0.355, 1]` (cubic-bezier easeOutCubic)
   - Stagger Children: `0.1s` per grid element
 
@@ -48,7 +48,7 @@ This document outlines all exact animation parameters, transitions, scroll behav
 ## 4. Parallax Background Layers
 - **Hook**: `useScroll({ target: containerRef, offset: ["start end", "end start"] })`
 - **Transform**: `useTransform(scrollYProgress, [0, 1], ["-15%", "15%"])`
-- **Smoothing**: `useSpring(transform, { damping: 25, stiffness: 120 })`
+- **Smoothing**: `useSpring(transform, { damping: 45, stiffness: 120 })`
 - **Dark Overlay**: `bg-black/65` to `bg-black/75` across quote/achievements/services/contact parallax bands
 - **Reduced Motion Support**: `useReducedMotion()` fallback sets static background Y position to `0%`.
 
@@ -76,7 +76,7 @@ This document outlines all exact animation parameters, transitions, scroll behav
 
 ## 7. Services Section
 - **Tile Design**: Dark box (`#16181B`) with right-side SVG notch path cutout
-- **Hover State**: Border/accent yellow glow, icon scales `1.0` → `1.1` duration `0.25s`
+- **Hover State**: Border/accent yellow glow, icon scales `1.0` → `1.1` duration `0.45s`
 - **Stagger**: Entrance staggered by `0.12s` per service card
 
 ---
@@ -94,7 +94,7 @@ This document outlines all exact animation parameters, transitions, scroll behav
   - Animate height `0` → `auto`, opacity `0` → `1`, duration `0.4s easeOut`
   - Close button retracts panel back to `0` height
 - **Lightbox Modal**:
-  - Backdrop: opacity `0` → `1`, duration `0.25s`
+  - Backdrop: opacity `0` → `1`, duration `0.45s`
   - Window: scale `0.92` → `1.0`, opacity `0` → `1`, duration `0.3s spring`
 - **Video Modal**: Embed iframe with autoplay, full overlay backdrop and close button.
 
@@ -119,7 +119,7 @@ This document outlines all exact animation parameters, transitions, scroll behav
 ## 11. Contact Form
 - **Form Inputs**: Translucent dark (`bg-white/5 border border-white/10 focus:border-[#F5B82E]`)
 - **Validation**: React Hook Form + Zod schema validation
-- **Send Button**: Accent yellow (`#F5B82E`) background with `whileHover={{ y: -2, boxShadow: "0 10px 25px -5px rgba(245, 184, 46, 0.4)" }}`
+- **Send Button**: Accent yellow (`#F5B82E`) background with `whileHover={{ y: -2, boxShadow: "0 10px 45px -5px rgba(245, 184, 46, 0.4)" }}`
 
 ---
 
