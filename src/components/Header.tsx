@@ -55,10 +55,10 @@ const dropdownCategories: DropdownCategory[] = [
     href: "/about",
     featured: {
       title: "About Signage Group",
-      subtitle: "Pioneering visual communication & large-format manufacturing since 1998",
+      subtitle: "Pioneering visual communication & large-format manufacturing Since 1981",
       image:
         "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
-      badge: "Since 1998",
+      badge: "Since 1981",
       link: "/about",
     },
     col1Title: "COMPANY OVERVIEW",
@@ -75,9 +75,6 @@ const dropdownCategories: DropdownCategory[] = [
       { name: "Founding Leadership & Visionaries", href: "/about#visionaries" },
       { name: "Core Executive Operations Team", href: "/about#team" },
       { name: "Technical & Structural Advisory Board", href: "/about#advisors" },
-      { name: "Structural Safety & Wind Load Compliance", href: "/about#mission" },
-      { name: "Central 60,000 Sq.Ft Mega-Plant", href: "/about#footprint" },
-      { name: "Consult With Leadership →", href: "/#contact-section" },
     ],
     callout: {
       title: "25+ Years of Excellence",
@@ -289,8 +286,8 @@ export default function Header() {
     <>
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-            ? "bg-white/95 backdrop-blur-md text-[#121417] shadow-[0_4px_20px_rgba(0,0,0,0.08)] py-3"
-            : "bg-[#121417]/85 backdrop-blur-md text-white py-4 border-b border-white/10"
+          ? "bg-white/95 backdrop-blur-md text-[#121417] shadow-[0_4px_20px_rgba(0,0,0,0.08)] py-3"
+          : "bg-[#121417]/85 backdrop-blur-md text-white py-4 border-b border-white/10"
           }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -319,12 +316,12 @@ export default function Header() {
                     href={cat.href}
                     onClick={(e) => handleNavClick(e, cat.href)}
                     className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-roboto font-semibold tracking-wide uppercase transition-all duration-200 cursor-pointer ${isOpen
-                        ? scrolled
-                          ? "bg-gray-100 text-black shadow-inner"
-                          : "bg-white/15 text-[#F5B82E]"
-                        : scrolled
-                          ? "text-gray-700 hover:text-black hover:bg-gray-50"
-                          : "text-gray-200 hover:text-white hover:bg-white/10"
+                      ? scrolled
+                        ? "bg-gray-100 text-black shadow-inner"
+                        : "bg-white/15 text-[#F5B82E]"
+                      : scrolled
+                        ? "text-gray-700 hover:text-black hover:bg-gray-50"
+                        : "text-gray-200 hover:text-white hover:bg-white/10"
                       }`}
                     aria-expanded={isOpen}
                   >
@@ -346,8 +343,8 @@ export default function Header() {
                 href={link.href}
                 onClick={(e) => handleNavClick(e, link.href)}
                 className={`px-3.5 py-1.5 rounded-full text-xs font-roboto font-semibold tracking-wide uppercase transition-colors duration-200 ${scrolled
-                    ? "text-gray-700 hover:text-black hover:bg-gray-50"
-                    : "text-gray-200 hover:text-white hover:bg-white/10"
+                  ? "text-gray-700 hover:text-black hover:bg-gray-50"
+                  : "text-gray-200 hover:text-white hover:bg-white/10"
                   }`}
               >
                 {link.name}
@@ -371,11 +368,11 @@ export default function Header() {
               href="/#contact-section"
               onClick={(e) => handleNavClick(e, "/#contact-section")}
               className={`hidden sm:inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full text-xs font-roboto font-bold uppercase tracking-wider transition-all duration-300 shadow-sm group ${scrolled
-                  ? "bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black"
-                  : "bg-white text-black hover:bg-[#F5B82E] hover:text-black"
+                ? "bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black"
+                : "bg-white text-black hover:bg-[#F5B82E] hover:text-black"
                 }`}
             >
-              
+
             </Link>
           </div>
         </div>
@@ -498,15 +495,15 @@ export default function Header() {
                                   }
                                   onClick={() => setActiveDropdown(null)}
                                   className={`group flex items-center justify-between px-3 py-1.5 rounded-xl text-xs font-roboto transition-all duration-200 ${isSelected
-                                      ? "bg-gray-100 text-black font-semibold shadow-sm border-l-4 border-[#F5B82E]"
-                                      : "text-gray-700 hover:bg-gray-50 hover:text-black"
+                                    ? "bg-gray-100 text-black font-semibold shadow-sm border-l-4 border-[#F5B82E]"
+                                    : "text-gray-700 hover:bg-gray-50 hover:text-black"
                                     }`}
                                 >
                                   <div className="flex items-center gap-2.5 truncate">
                                     <span
                                       className={`text-[9px] font-oswald font-bold px-1.5 py-0.5 rounded ${isSelected
-                                          ? "bg-[#121417] text-[#F5B82E]"
-                                          : "bg-gray-200 text-gray-600 group-hover:bg-[#121417] group-hover:text-white"
+                                        ? "bg-[#121417] text-[#F5B82E]"
+                                        : "bg-gray-200 text-gray-600 group-hover:bg-[#121417] group-hover:text-white"
                                         }`}
                                     >
                                       0{cat.sNo}
@@ -516,8 +513,8 @@ export default function Header() {
                                   <ChevronRight
                                     size={13}
                                     className={`flex-shrink-0 transition-transform ${isSelected
-                                        ? "text-[#F5B82E] translate-x-1"
-                                        : "opacity-40 group-hover:opacity-100"
+                                      ? "text-[#F5B82E] translate-x-1"
+                                      : "opacity-40 group-hover:opacity-100"
                                       }`}
                                   />
                                 </Link>
@@ -651,7 +648,7 @@ export default function Header() {
                         </span>
                         <span className="text-[10px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 font-roboto">
                           {activeCategory.id === "about"
-                            ? "Pioneering Visual Communication Since 1998"
+                            ? "Pioneering Visual Communication Since 1981"
                             : "8 Operating Divisions Across India"}
                         </span>
                       </div>
@@ -732,14 +729,14 @@ export default function Header() {
                                   href={item.href}
                                   onClick={(e) => handleNavClick(e, item.href)}
                                   className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${item.isAction
-                                      ? "text-[#D99A16] font-bold mt-2 hover:underline"
-                                      : "text-gray-700 hover:text-black hover:translate-x-1"
+                                    ? "text-[#D99A16] font-bold mt-2 hover:underline"
+                                    : "text-gray-700 hover:text-black hover:translate-x-1"
                                     }`}
                                 >
                                   <span
                                     className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${item.isAction
-                                        ? "bg-[#F5B82E]"
-                                        : "bg-gray-300 group-hover:bg-[#F5B82E]"
+                                      ? "bg-[#F5B82E]"
+                                      : "bg-gray-300 group-hover:bg-[#F5B82E]"
                                       }`}
                                   />
                                   <span>{item.name}</span>
@@ -760,14 +757,14 @@ export default function Header() {
                                   href={item.href}
                                   onClick={(e) => handleNavClick(e, item.href)}
                                   className={`group flex items-center gap-2 py-1.5 text-xs font-roboto transition-all duration-200 ${item.isAction
-                                      ? "text-[#D99A16] font-bold mt-2 hover:underline"
-                                      : "text-gray-700 hover:text-black hover:translate-x-1"
+                                    ? "text-[#D99A16] font-bold mt-2 hover:underline"
+                                    : "text-gray-700 hover:text-black hover:translate-x-1"
                                     }`}
                                 >
                                   <span
                                     className={`w-1.5 h-1.5 rounded-full transition-colors duration-200 ${item.isAction
-                                        ? "bg-[#F5B82E]"
-                                        : "bg-gray-300 group-hover:bg-[#F5B82E]"
+                                      ? "bg-[#F5B82E]"
+                                      : "bg-gray-300 group-hover:bg-[#F5B82E]"
                                       }`}
                                   />
                                   <span>{item.name}</span>
@@ -1058,8 +1055,8 @@ export default function Header() {
                                   href={sub.href}
                                   onClick={(e) => handleNavClick(e, sub.href)}
                                   className={`block text-xs py-1 transition-colors ${sub.isAction
-                                      ? "text-[#F5B82E] font-bold"
-                                      : "text-gray-300 hover:text-white"
+                                    ? "text-[#F5B82E] font-bold"
+                                    : "text-gray-300 hover:text-white"
                                     }`}
                                 >
                                   • {sub.name}
