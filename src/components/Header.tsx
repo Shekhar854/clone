@@ -57,7 +57,7 @@ const dropdownCategories: DropdownCategory[] = [
       title: "About Signage Group",
       subtitle: "Pioneering visual communication & large-format manufacturing Since 1981",
       image:
-        "https://images.stockcake.com/public/b/1/d/b1d23b4f-780d-4824-aaad-e26fb680e738_large/vibrant-ink-collision-stockcake.jpg ,
+        "https://images.stockcake.com/public/b/1/d/b1d23b4f-780d-4824-aaad-e26fb680e738_large/vibrant-ink-collision-stockcake.jpg ",
       badge: "Since 1981",
       link: "/about",
     },
