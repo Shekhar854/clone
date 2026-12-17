@@ -207,7 +207,7 @@ const repeatedAttachedLogos = [
   ...attachedGroupLogos,
 ];
 
-const CertificationsAndCertifications = [
+const Certifications = [
   { code: "ISO 9001:2015", subtitle: "Quality Management" },
   { code: "ISO 14001:2015", subtitle: "Environmental Care" },
   { code: "ISO 45001:2018", subtitle: "Health & Safety" },
