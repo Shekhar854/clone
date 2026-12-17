@@ -207,7 +207,7 @@ const repeatedAttachedLogos = [
   ...attachedGroupLogos,
 ];
 
-const awardsAndCertifications = [
+const CertificationsAndCertifications = [
   { code: "ISO 9001:2015", subtitle: "Quality Management" },
   { code: "ISO 14001:2015", subtitle: "Environmental Care" },
   { code: "ISO 45001:2018", subtitle: "Health & Safety" },
@@ -958,7 +958,7 @@ export default function Header() {
                     <div className="flex items-center gap-2">
                       <span className="w-2 h-2 rounded-full bg-[#F5B82E]" />
                       <span className="text-[11px] font-oswald uppercase tracking-wider text-gray-900 font-bold">
-                        Awards &amp; Certifications
+                        Certifications &amp; Certifications
                       </span>
                       <span className="text-[9px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 font-roboto">
                         ISO &amp; Global Quality Standards
@@ -971,7 +971,7 @@ export default function Header() {
                   </div>
 
                   <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 items-center">
-                    {awardsAndCertifications.map((item) => (
+                    {CertificationsAndCertifications.map((item) => (
                       <div
                         key={item.code}
                         className="group/cert flex items-center gap-2.5 py-2 px-3 rounded-xl bg-gray-50/70 border border-gray-100 hover:border-[#F5B82E]/60 hover:bg-white hover:shadow-sm transition-all duration-300 cursor-default"
