@@ -59,7 +59,7 @@ const dropdownCategories: DropdownCategory[] = [
       title: "About Signage Group",
       subtitle: "Pioneering visual communication & large-format manufacturing Since 1981",
       image:
-        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1773525912476-213bff96b8a4?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
       badge: "Since 1981",
       link: "/about",
     },
