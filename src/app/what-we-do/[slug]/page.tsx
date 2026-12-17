@@ -235,7 +235,7 @@ export default async function WhatWeDoCategoryPage({
                       className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-white/10 hover:bg-[#F5B82E] hover:text-black text-xs font-oswald uppercase tracking-wider font-bold transition-colors"
                     >
                       <Phone size={13} />
-                      <span>+9899577594</span>
+                      <span>+918800557714</span>
                     </a>
                     <Link
                       href="/#contact-section"
@@ -521,7 +521,7 @@ export default async function WhatWeDoCategoryPage({
                 href="tel:+911126811234"
                 className="px-8 py-4 rounded-full border-2 border-black/30 hover:border-black font-oswald text-xs uppercase tracking-widest font-bold transition-colors"
               >
-                Call Hotline: +9899577594
+                Call Hotline: +918800557714
               </a>
             </div>
           </div>
