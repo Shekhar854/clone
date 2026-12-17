@@ -213,7 +213,7 @@ const Certifications = [
   { code: "ISO 45001:2018", subtitle: "Health & Safety" },
   { code: "CE & UL Listed", subtitle: "LED & Electrical" },
   { code: "IGBC Green", subtitle: "Eco Substrates" },
-  { code: "Excellence Award", subtitle: "25+ Yrs Leadership" },
+  { code: "Excellence Award", subtitle: "45+ Yrs Leadership" },
 ];
 
 export default function Header() {
