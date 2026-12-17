@@ -946,7 +946,7 @@ export default function Header() {
                   </div>
                 </motion.div>
 
-                {/* NEW STATIC STRIP: AWARDS & CERTIFICATIONS (ISO & INDUSTRY STANDARDS) */}
+                {/* NEW STATIC STRIP: Certifications (ISO & INDUSTRY STANDARDS) */}
                 <motion.div
                   initial={{ opacity: 0, y: -4 }}
                   animate={{ opacity: 1, y: 0 }}
