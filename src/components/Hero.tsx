@@ -109,7 +109,6 @@ export default function Hero() {
           <ChevronDown size={26} className="sm:w-7 sm:h-7" />
         </Link>
       </div>
-e    </section>
+    </section>
   );
 }
-ee
