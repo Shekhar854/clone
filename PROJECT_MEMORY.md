@@ -41,7 +41,7 @@ This file serves as a persistent reminder of all design decisions, implemented f
   - Center: Interactive 8-stage stepper (`Define`, `Design`, `Translate`, `Estimate`, `Prototype`, `Produce`, `Install`, `Maintain & Monitor`).
   - Right: Soft stone (`#FBFBFA`) scope & 3 checkmarked deliverables card.
 - **Below-Dropdown Logo Bars:**
-  - **Group Network:** Continuous infinite marquee loop of logos (`Orbital`, `Splash`, `Novaink`, `PromoCare`) with grayscale-to-color hover animation.
+  - **Partner Network:** Continuous infinite marquee loop of logos (`Orbital`, `Splash`, `Novaink`, `PromoCare`) with grayscale-to-color hover animation.
   - **Group Companies Row:** Static logo bar displaying `Signage Group` and `PromoCare` repeated 3x in a row with hover illumination.
 
 ---
