@@ -782,7 +782,7 @@ export default function Header() {
                           >
                             <span>
                               {activeCategory.id === "about"
-                                ? "Discover our full 4-year corporate story"
+                                ? "Discover our full 45-year corporate story"
                                 : "Explore our unified multi-brand operations"}
                             </span>
                             <ArrowRight size={13} />
