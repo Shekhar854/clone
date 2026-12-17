@@ -101,7 +101,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="max-w-2xl text-xs sm:text-sm md:text-base text-gray-300 font-roboto font-light leading-relaxed my-4 sm:my-6 px-2"
         >
-          For over 25 years, leading international & domestic brands trust{" "}
+          For over 45 years, leading international & domestic brands trust{" "}
           <strong className="font-semibold text-white">The Signage Group</strong> to
           deliver high-standard products,{" "}
           <strong className="font-semibold text-white">visual communications</strong>,
