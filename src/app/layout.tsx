@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://signage-group.vercel.app"),
   title: "The Signage Group — Giving Life to Ideas | Event Signage & Visual Communication",
   description:
-    "For over 25 years, leading international & domestic brands trust The Signage Group for high-standard event signage, wayfinding, retail POS, OOH solutions, and custom printing.",
+    "For over 45 years, leading international & domestic brands trust The Signage Group for high-standard event signage, wayfinding, retail POS, OOH solutions, and custom printing.",
   openGraph: {
     title: "The Signage Group — Giving Life to Ideas",
     description:
