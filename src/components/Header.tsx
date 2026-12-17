@@ -819,7 +819,7 @@ export default function Header() {
 
                           <div className="flex items-center justify-center gap-1.5 text-[11px] text-gray-500 font-roboto">
                             <Phone size={11} className="text-[#F5B82E]" />
-                            <span>Direct: +918800557714</span>
+                            <span>Direct: +91 8800557714</span>
                           </div>
                         </div>
                       </div>
