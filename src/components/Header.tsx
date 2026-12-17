@@ -57,7 +57,7 @@ const dropdownCategories: DropdownCategory[] = [
       title: "About Signage Group",
       subtitle: "Pioneering visual communication & large-format manufacturing Since 1981",
       image:
-        "https://images.stockcake.com/public/b/1/d/b1d23b4f-780d-4824-aaad-e26fb680e738_large/vibrant-ink-collision-stockcake.jpg",
+        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
       badge: "Since 1981",
       link: "/about",
     },
@@ -782,7 +782,7 @@ export default function Header() {
                           >
                             <span>
                               {activeCategory.id === "about"
-                                ? "Discover our full 45-year corporate story"
+                                ? "Discover our full 4-year corporate story"
                                 : "Explore our unified multi-brand operations"}
                             </span>
                             <ArrowRight size={13} />
