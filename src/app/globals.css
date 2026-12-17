@@ -100,8 +100,26 @@ html, body {
   animation: header-marquee 28s linear infinite;
 }
 
+@keyframes header-marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-header-marquee-reverse {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: header-marquee-reverse 28s linear infinite;
+}
+
 .animate-header-marquee:hover,
-.group:hover .animate-header-marquee {
+.group:hover .animate-header-marquee,
+.animate-header-marquee-reverse:hover,
+.group:hover .animate-header-marquee-reverse {
   animation-play-state: paused;
 }
 
