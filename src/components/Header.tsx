@@ -16,6 +16,8 @@ import {
   Sparkles,
   CheckCircle2,
   ChevronRight,
+  Award,
+  ShieldCheck,
 } from "lucide-react";
 
 interface SubItem {
@@ -203,6 +205,15 @@ const repeatedAttachedLogos = [
   ...attachedGroupLogos,
   ...attachedGroupLogos,
   ...attachedGroupLogos,
+];
+
+const awardsAndCertifications = [
+  { code: "ISO 9001:2015", subtitle: "Quality Management" },
+  { code: "ISO 14001:2015", subtitle: "Environmental Care" },
+  { code: "ISO 45001:2018", subtitle: "Health & Safety" },
+  { code: "CE & UL Listed", subtitle: "LED & Electrical" },
+  { code: "IGBC Green", subtitle: "Eco Substrates" },
+  { code: "Excellence Award", subtitle: "25+ Yrs Leadership" },
 ];
 
 export default function Header() {
@@ -929,6 +940,56 @@ export default function Header() {
                             height={25}
                             className="h-6 sm:h-6.5 w-auto object-contain filter grayscale contrast-125 opacity-70 group-hover/static-set:grayscale-0 group-hover/static-set:opacity-100 group-hover/static-set:contrast-100 transition-all duration-300"
                           />
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </motion.div>
+
+                {/* NEW STATIC STRIP: AWARDS & CERTIFICATIONS (ISO & INDUSTRY STANDARDS) */}
+                <motion.div
+                  initial={{ opacity: 0, y: -4 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -4 }}
+                  transition={{ duration: 0.18, delay: 0.07 }}
+                  className="mt-2.5 bg-white text-gray-900 rounded-2xl border border-gray-100 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.22)] px-5 py-2.5 overflow-hidden"
+                >
+                  <div className="flex items-center justify-between pb-2 mb-2.5 border-b border-gray-100">
+                    <div className="flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-[#F5B82E]" />
+                      <span className="text-[11px] font-oswald uppercase tracking-wider text-gray-900 font-bold">
+                        Awards &amp; Certifications
+                      </span>
+                      <span className="text-[9px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 font-roboto">
+                        ISO &amp; Global Quality Standards
+                      </span>
+                    </div>
+
+                    <span className="text-[10px] font-roboto text-gray-400 hidden sm:inline-block">
+                      Certified Quality &amp; Structural Safety
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 items-center">
+                    {awardsAndCertifications.map((item) => (
+                      <div
+                        key={item.code}
+                        className="group/cert flex items-center gap-2.5 py-2 px-3 rounded-xl bg-gray-50/70 border border-gray-100 hover:border-[#F5B82E]/60 hover:bg-white hover:shadow-sm transition-all duration-300 cursor-default"
+                      >
+                        <div className="w-7 h-7 rounded-lg bg-gray-200/70 text-gray-500 group-hover/cert:bg-[#F5B82E]/15 group-hover/cert:text-[#D99A16] flex items-center justify-center flex-shrink-0 transition-colors duration-300">
+                          {item.code.startsWith("ISO") ? (
+                            <ShieldCheck size={15} />
+                          ) : (
+                            <Award size={15} />
+                          )}
+                        </div>
+                        <div className="min-w-0">
+                          <div className="font-oswald text-[11px] font-bold uppercase tracking-wide text-gray-700 group-hover/cert:text-[#121417] truncate transition-colors">
+                            {item.code}
+                          </div>
+                          <div className="font-roboto text-[9px] text-gray-400 group-hover/cert:text-gray-600 truncate transition-colors">
+                            {item.subtitle}
+                          </div>
                         </div>
                       </div>
                     ))}
