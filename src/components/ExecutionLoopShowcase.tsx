@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion, AnimatePresence } from "motion/react";
 import {
   Play,
@@ -19,6 +20,56 @@ interface ExecutionLoopShowcaseProps {
   compact?: boolean;
   onNavigate?: () => void;
 }
+
+/**
+ * Relevant stage photos for each of the 8 execution stages.
+ * Replace any `src` URL with your own `/images/...` path in `public/` anytime.
+ */
+export const stageImages: Record<
+  number,
+  { src: string; badge: string; caption: string }
+> = {
+  1: {
+    src: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80",
+    badge: "01 • Discovery & Audit",
+    caption: "On-site architectural surveys, measurements & brand feasibility audits",
+  },
+  2: {
+    src: "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80",
+    badge: "02 • Concept & 3D Renders",
+    caption: "Wayfinding masterplans, CAD blueprints & nighttime lux renders",
+  },
+  3: {
+    src: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+    badge: "03 • Structural Translation",
+    caption: "Metal gauge engineering, wind-load stress & thermal specs",
+  },
+  4: {
+    src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+    badge: "04 • BOQ & Costing",
+    caption: "Transparent itemized BOQ costing & substrate value engineering",
+  },
+  5: {
+    src: "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80",
+    badge: "05 • 1:1 Scale Mockups",
+    caption: "Physical prototypes, Pantone calibration & photometric lux trials",
+  },
+  6: {
+    src: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+    badge: "06 • Factory Production",
+    caption: "5m UV printing, CNC routing & precision metal fabrication",
+  },
+  7: {
+    src: "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=800&q=80",
+    badge: "07 • Rigging & Install",
+    caption: "Certified nationwide high-altitude rigging & civil anchorage",
+  },
+  8: {
+    src: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+    badge: "08 • Maintain & Monitor",
+    caption: "24/7 illumination audits, preventative care & asset warranty",
+  },
+};
 
 export default function ExecutionLoopShowcase({
   compact = false,
@@ -43,6 +94,7 @@ export default function ExecutionLoopShowcase({
     ) || processSteps[0];
 
   const ActiveIcon = activeStep.icon;
+  const activePhoto = stageImages[activeStep.id] || stageImages[1];
 
   // Geometry for a clean 8-node circular orbital ring inside 520x520 viewBox
   const cx = 260;
@@ -74,10 +126,47 @@ export default function ExecutionLoopShowcase({
 
   if (compact) {
     return (
-      <div className="w-full h-[380px] flex items-stretch gap-6 xl:gap-8 bg-white text-[#121417]">
-        {/* Left: Compact Precision Orbital Dial on Pure White BG */}
-        <div className="w-[330px] xl:w-[360px] h-[380px] flex-shrink-0 flex items-center justify-center bg-[#F8F7F3] rounded-2xl border border-stone-200/80 p-3 relative overflow-hidden">
-          <div className="relative w-[310px] h-[310px] xl:w-[330px] xl:h-[330px]">
+      <div className="w-full h-[380px] flex items-stretch gap-4 xl:gap-6 bg-white text-[#121417]">
+        {/* Box 1 (Left): Relevant Stage Photo Card (Changes per hovered/active stage) */}
+        <Link
+          href="/how-we-do"
+          onClick={onNavigate}
+          className="relative w-52 xl:w-64 h-[380px] rounded-2xl overflow-hidden group cursor-pointer flex-shrink-0 shadow-md bg-gray-900 block"
+        >
+          <Image
+            key={activePhoto.src}
+            src={activePhoto.src}
+            alt={activeStep.name}
+            fill
+            sizes="(max-width: 1280px) 208px, 256px"
+            className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-black/15" />
+
+          {/* Top Stage Badge */}
+          <div className="absolute top-3.5 left-3.5">
+            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#121417]/80 backdrop-blur-md text-[10px] font-oswald uppercase tracking-wider text-[#F5B82E] font-bold border border-white/15">
+              {activePhoto.badge}
+            </span>
+          </div>
+
+          {/* Bottom Stage Info */}
+          <div className="absolute bottom-4 left-4 right-4 text-white">
+            <span className="text-[10px] font-oswald uppercase tracking-widest text-[#F5B82E] font-semibold block">
+              Stage 0{activeStep.id} of 08
+            </span>
+            <h3 className="font-oswald text-xl font-bold uppercase tracking-wide text-white leading-tight mt-0.5">
+              {activeStep.name}
+            </h3>
+            <p className="text-[11px] text-gray-200 font-roboto line-clamp-2 mt-1 leading-snug">
+              {activePhoto.caption}
+            </p>
+          </div>
+        </Link>
+
+        {/* Box 2 (Center): Compact Precision Orbital Dial on Pure White BG */}
+        <div className="w-[300px] xl:w-[325px] h-[380px] flex-shrink-0 flex items-center justify-center bg-[#F8F7F3] rounded-2xl border border-stone-200/80 p-2 relative overflow-hidden">
+          <div className="relative w-[285px] h-[285px] xl:w-[305px] xl:h-[305px]">
             <svg
               viewBox="0 0 520 520"
               className="w-full h-full overflow-visible select-none"
