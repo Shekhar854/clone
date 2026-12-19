@@ -221,13 +221,6 @@ const Certifications = [
   { code: "Excellence Award", subtitle: "45+ Yrs Leadership" },
 ];
 
-const repeatedCertifications = [
-  ...Certifications,
-  ...Certifications,
-  ...Certifications,
-  ...Certifications,
-];
-
 const groupCompanyStripLogos = [
   { name: "Signage Group", src: "/logos/signage-group-yellow-cropped.png", width: 124, height: 28 },
   { name: "PromoCare", src: "/logos/promocare.png", width: 130, height: 30 },
@@ -235,13 +228,6 @@ const groupCompanyStripLogos = [
   { name: "Shock Innovation", src: "/logos/shock-innovation.svg", width: 140, height: 30 },
   { name: "Asilo", src: "/logos/asilo.svg", width: 110, height: 30 },
   { name: "Robotics", src: "/logos/robotics.svg", width: 125, height: 30 },
-];
-
-const repeatedGroupCompanyLogos = [
-  ...groupCompanyStripLogos,
-  ...groupCompanyStripLogos,
-  ...groupCompanyStripLogos,
-  ...groupCompanyStripLogos,
 ];
 
 export default function Header() {
@@ -866,13 +852,51 @@ export default function Header() {
                   </motion.div>
                 )}
 
-                {/* INFINITY LOOP OF ATTACHED LOGOS (BELOW THE HOVER WINDOW) */}
+                {/* 1. GROUP COMPANIES (STATIC / FIXED — DOES NOT MOVE) */}
                 <motion.div
                   initial={{ opacity: 0, y: -4 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -4 }}
                   transition={{ duration: 0.18, delay: 0.03 }}
-                  className="mt-3 bg-white text-gray-900 rounded-2xl border border-gray-100 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.22)] px-5 py-2.5 overflow-hidden flex items-center gap-4 sm:gap-6 group"
+                  className="mt-3 bg-white text-gray-900 rounded-2xl border border-gray-100 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.22)] px-5 py-2.5 overflow-hidden flex items-center gap-4 sm:gap-6"
+                >
+                  {/* Left Indicator Badge */}
+                  <div className="flex items-center gap-2 flex-shrink-0 pr-4 sm:pr-6 border-r border-gray-100">
+                    <span className="w-2 h-2 rounded-full bg-[#F5B82E]" />
+                    <span className="text-[11px] font-oswald uppercase tracking-widest text-gray-900 font-bold whitespace-nowrap">
+                      Group Companies
+                    </span>
+                    <span className="text-[9px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 font-roboto whitespace-nowrap hidden sm:inline-block">
+                      6 Entities
+                    </span>
+                  </div>
+
+                  {/* Static Fixed Row of Group Company Logos */}
+                  <div className="flex-1 grid grid-cols-3 sm:grid-cols-6 gap-3 items-center justify-items-center">
+                    {groupCompanyStripLogos.map((logo) => (
+                      <div
+                        key={logo.name}
+                        className="relative flex items-center justify-center py-1 px-2 group/item cursor-pointer"
+                      >
+                        <Image
+                          src={logo.src}
+                          alt={logo.name}
+                          width={logo.width}
+                          height={logo.height}
+                          className="h-5 sm:h-6 w-auto object-contain filter grayscale contrast-125 opacity-70 group-hover/item:grayscale-0 group-hover/item:opacity-100 group-hover/item:contrast-100 group-hover/item:scale-105 transition-all duration-300"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                </motion.div>
+
+                {/* 2. CLIENTS (CONTINUOUS INFINITY LOOP) */}
+                <motion.div
+                  initial={{ opacity: 0, y: -4 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -4 }}
+                  transition={{ duration: 0.18, delay: 0.05 }}
+                  className="mt-2.5 bg-white text-gray-900 rounded-2xl border border-gray-100 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.22)] px-5 py-2.5 overflow-hidden flex items-center gap-4 sm:gap-6 group"
                 >
                   {/* Left Indicator Badge */}
                   <div className="flex items-center gap-2 flex-shrink-0 pr-4 sm:pr-6 border-r border-gray-100">
@@ -914,99 +938,49 @@ export default function Header() {
                   </div>
                 </motion.div>
 
-                {/* GROUP COMPANIES INFINITY LOOP (REVERSE DIRECTION: MOVES RIGHT) */}
-                <motion.div
-                  initial={{ opacity: 0, y: -4 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -4 }}
-                  transition={{ duration: 0.18, delay: 0.05 }}
-                  className="mt-2.5 bg-white text-gray-900 rounded-2xl border border-gray-100 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.22)] px-5 py-2.5 overflow-hidden flex items-center gap-4 sm:gap-6 group"
-                >
-                  {/* Left Indicator Badge (Matches Clients Strip) */}
-                  <div className="flex items-center gap-2 flex-shrink-0 pr-4 sm:pr-6 border-r border-gray-100">
-                    <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-pulse" />
-                    <span className="text-[11px] font-oswald uppercase tracking-widest text-gray-900 font-bold whitespace-nowrap">
-                      Group Companies
-                    </span>
-                    <span className="text-[9px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 font-roboto whitespace-nowrap hidden sm:inline-block">
-                      Continuous Loop
-                    </span>
-                  </div>
-
-                  {/* Reverse Infinite Ticker */}
-                  <div className="relative flex-1 overflow-hidden">
-                    <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-10 sm:w-16 bg-gradient-to-r from-white via-white/80 to-transparent z-10" />
-                    <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-10 sm:w-16 bg-gradient-to-l from-white via-white/80 to-transparent z-10" />
-
-                    <div className="animate-header-marquee-reverse flex items-center">
-                      {repeatedGroupCompanyLogos.map((logo, idx) => (
-                        <div
-                          key={`${logo.name}-${idx}`}
-                          className="relative flex items-center justify-center px-6 sm:px-8 py-1 group/item cursor-pointer flex-shrink-0"
-                        >
-                          <div className="relative flex items-center justify-center transition-all duration-300 transform group-hover/item:scale-110">
-                            <Image
-                              src={logo.src}
-                              alt={logo.name}
-                              width={logo.width}
-                              height={logo.height}
-                              className="h-6 sm:h-7 w-auto object-contain filter grayscale contrast-125 opacity-60 group-hover/item:grayscale-0 group-hover/item:opacity-100 group-hover/item:contrast-100 transition-all duration-300 drop-shadow-sm"
-                            />
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </motion.div>
-
-                {/* CERTIFICATIONS INFINITY LOOP (MATCHES CLIENTS HEADING & MOVES LEFT) */}
+                {/* 3. CERTIFICATIONS (STATIC / FIXED — DOES NOT MOVE) */}
                 <motion.div
                   initial={{ opacity: 0, y: -4 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -4 }}
                   transition={{ duration: 0.18, delay: 0.07 }}
-                  className="mt-2.5 bg-white text-gray-900 rounded-2xl border border-gray-100 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.22)] px-5 py-2.5 overflow-hidden flex items-center gap-4 sm:gap-6 group"
+                  className="mt-2.5 bg-white text-gray-900 rounded-2xl border border-gray-100 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.22)] px-5 py-2.5 overflow-hidden flex items-center gap-4 sm:gap-6"
                 >
-                  {/* Left Indicator Badge (Matches Clients Strip) */}
+                  {/* Left Indicator Badge */}
                   <div className="flex items-center gap-2 flex-shrink-0 pr-4 sm:pr-6 border-r border-gray-100">
-                    <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-pulse" />
+                    <span className="w-2 h-2 rounded-full bg-[#F5B82E]" />
                     <span className="text-[11px] font-oswald uppercase tracking-widest text-gray-900 font-bold whitespace-nowrap">
                       Certifications
                     </span>
                     <span className="text-[9px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 font-roboto whitespace-nowrap hidden sm:inline-block">
-                      Continuous Loop
+                      ISO &amp; Standards
                     </span>
                   </div>
 
-                  {/* Infinite Ticker */}
-                  <div className="relative flex-1 overflow-hidden">
-                    <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-10 sm:w-16 bg-gradient-to-r from-white via-white/80 to-transparent z-10" />
-                    <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-10 sm:w-16 bg-gradient-to-l from-white via-white/80 to-transparent z-10" />
-
-                    <div className="animate-header-marquee flex items-center">
-                      {repeatedCertifications.map((item, idx) => (
-                        <div
-                          key={`${item.code}-${idx}`}
-                          className="group/cert flex items-center gap-2.5 px-5 sm:px-7 py-1 flex-shrink-0 cursor-default"
-                        >
-                          <div className="w-7 h-7 rounded-lg bg-gray-100 text-gray-500 group-hover/cert:bg-[#F5B82E]/15 group-hover/cert:text-[#D99A16] flex items-center justify-center flex-shrink-0 transition-colors duration-300">
-                            {item.code.startsWith("ISO") ? (
-                              <ShieldCheck size={15} />
-                            ) : (
-                              <Award size={15} />
-                            )}
+                  {/* Static Fixed Row of Certifications */}
+                  <div className="flex-1 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 items-center">
+                    {Certifications.map((item) => (
+                      <div
+                        key={item.code}
+                        className="group/cert flex items-center gap-2 py-1 px-2 rounded-xl hover:bg-gray-50 transition-colors duration-200 cursor-default"
+                      >
+                        <div className="w-6 h-6 rounded-lg bg-gray-100 text-gray-500 group-hover/cert:bg-[#F5B82E]/15 group-hover/cert:text-[#D99A16] flex items-center justify-center flex-shrink-0 transition-colors duration-300">
+                          {item.code.startsWith("ISO") ? (
+                            <ShieldCheck size={14} />
+                          ) : (
+                            <Award size={14} />
+                          )}
+                        </div>
+                        <div className="min-w-0">
+                          <div className="font-oswald text-[10px] xl:text-[11px] font-bold uppercase tracking-wide text-gray-700 group-hover/cert:text-[#121417] truncate transition-colors">
+                            {item.code}
                           </div>
-                          <div className="whitespace-nowrap">
-                            <div className="font-oswald text-[11px] font-bold uppercase tracking-wide text-gray-700 group-hover/cert:text-[#121417] transition-colors">
-                              {item.code}
-                            </div>
-                            <div className="font-roboto text-[9px] text-gray-400 group-hover/cert:text-gray-600 transition-colors">
-                              {item.subtitle}
-                            </div>
+                          <div className="font-roboto text-[9px] text-gray-400 group-hover/cert:text-gray-600 truncate transition-colors">
+                            {item.subtitle}
                           </div>
                         </div>
-                      ))}
-                    </div>
+                      </div>
+                    ))}
                   </div>
                 </motion.div>
               </div>
