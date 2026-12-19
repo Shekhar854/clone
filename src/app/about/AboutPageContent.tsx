@@ -25,6 +25,7 @@ import {
   Mail,
 } from "lucide-react";
 import { LinkedinIcon, TwitterIcon } from "@/components/SocialIcons";
+import PanIndiaMap from "@/components/PanIndiaMap";
 
 // --- DATA DEFINITIONS ---
 
@@ -618,6 +619,9 @@ export default function AboutPageContent() {
             </p>
             <div className="w-16 h-1 bg-[#F5B82E] mx-auto mt-4 rounded-full" />
           </div>
+
+          {/* Interactive Pan-India Execution Map */}
+          <PanIndiaMap />
 
           {/* Central Mega-Facility Spotlight Card */}
           <div className="rounded-3xl bg-gradient-to-r from-[#181B20] via-[#1E2228] to-[#181B20] border border-[#F5B82E]/50 p-8 sm:p-12 shadow-2xl mb-12">
