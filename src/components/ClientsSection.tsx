@@ -12,36 +12,36 @@ const testimonials = [
   {
     id: 1,
     quote:
-      "The Signage Group delivered the entire stadium venue decoration and event signage for IPL on a razor-thin timeline. Flawless execution and zero delays under high pressure!",
-    name: "EVENT DIRECTOR",
-    city: "BCCI / IPL COMMITTEE",
+      "Sign-Age India Pvt. Ltd. worked as signage supplier for us during the Hockey World Cup and delivered quality products on time. Sign-Age stands as our preferred supplier for ICC World Cup.",
+    name: "J. NARAIN",
+    city: "ADVISOR - SPORTS, HERO HONDA MOTORS LTD.",
     avatar:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
   },
   {
     id: 2,
     quote:
-      "For over 20 years, Maruti Suzuki has relied on Signage Group for our showroom slat walls, illuminated pylons, and POS retail branding across India.",
-    name: "RETAIL OPERATIONS HEAD",
-    city: "MARUTI SUZUKI INDIA",
-    avatar:
-      "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=80",
-  },
-  {
-    id: 3,
-    quote:
-      "Their in-house 3M graphics production, UV printing capacity, and professional installation teams make Signage Group our top partner for OOH campaigns.",
-    name: "BRAND MANAGER",
-    city: "VODAFONE INDIA",
+      "Sign-Age (India) Pvt. Ltd. has been working with Maruti Suzuki India since 1998 for our promotional events. Their work meets exact specifications with consistent flexibility and courteous service.",
+    name: "SUNILA DHAR",
+    city: "ASST. GENERAL MANAGER, MARUTI SUZUKI INDIA LTD.",
     avatar:
       "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
   },
   {
+    id: 3,
+    quote:
+      "Sign-Age has been working with Nestlé India Ltd. since 2000 for all promotional events undertaken by us. The quality of products and services rendered by the company is highly commendable.",
+    name: "MANASVI RASGOTRA",
+    city: "MARKETING MANAGER, NESTLÉ INDIA LIMITED",
+    avatar:
+      "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=80",
+  },
+  {
     id: 4,
     quote:
-      "Signage Group's expertise during the Commonwealth Games 2010 was unmatched. They truly know how to give life to ideas for international mega-events.",
-    name: "INFRASTRUCTURE CHIEF",
-    city: "COMMONWEALTH GAMES 2010",
+      "We worked with Sign-Age across Chennai Open Tennis, Scorpio Speedster, Johnnie Walker Classic Golf, Bilt Skins Golf, and Avantha Masters Golf. Sincere efforts that helped make these tournaments a success.",
+    name: "BIKRAM SINGH",
+    city: "VP EVENT MANAGEMENT, IMG (INTERNATIONAL MERCHANDISING CORP.)",
     avatar:
       "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80",
   },

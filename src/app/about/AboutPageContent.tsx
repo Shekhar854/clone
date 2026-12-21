@@ -635,8 +635,36 @@ export default function AboutPageContent() {
                   Delhi NCR Industrial Mega-Hub
                 </h3>
                 <p className="font-roboto text-sm sm:text-base text-gray-300 font-light leading-relaxed mb-6">
-                  Our primary manufacturing complex houses 60,000 sq.ft of precision production lines: 5-meter UV roll-to-roll printing, high-speed flatbed cutters, multi-axis CNC routers, automated channel letter bending, cleanroom electrostatic powder coating, and heavy structural steel welding.
+                  With heritage dating back to 1984 (&ldquo;We are not into manufacturing of products, we manufacture ideas!&rdquo;), our primary manufacturing complex houses 60,000 sq.ft of precision production lines—backed by 5 coordinated workstations across Delhi NCR.
                 </p>
+
+                {/* 3-Unit Machinery Specs from Company Profile */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6 text-xs font-roboto">
+                  <div className="p-3.5 rounded-xl bg-black/30 border border-white/10">
+                    <div className="font-oswald uppercase text-[#F5B82E] font-bold tracking-wider mb-1">
+                      Printing Unit
+                    </div>
+                    <p className="text-gray-300 leading-relaxed">
+                      Roland 8-Color Digital, Vutek 10.5 Ft, Mutoh 84&rdquo;, HP 9000 Eco-Solvent, HP Scitex 950 UV &amp; Heidelberg Offset.
+                    </p>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-black/30 border border-white/10">
+                    <div className="font-oswald uppercase text-[#F5B82E] font-bold tracking-wider mb-1">
+                      Fabrication &amp; Erection
+                    </div>
+                    <p className="text-gray-300 leading-relaxed">
+                      Gerber &lsquo;Sabre&rsquo; Router, Spot &amp; Argon Welding, Powder Coating Plant, Lathe, Pipe &amp; Sheet Bending.
+                    </p>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-black/30 border border-white/10">
+                    <div className="font-oswald uppercase text-[#F5B82E] font-bold tracking-wider mb-1">
+                      Screen &amp; Textile Unit
+                    </div>
+                    <p className="text-gray-300 leading-relaxed">
+                      Cotton/Satin/Jeans backdrops, flags, T-shirts, caps, umbrellas &amp; 3M preferred media stock.
+                    </p>
+                  </div>
+                </div>
                 <div className="flex flex-wrap gap-4 text-xs font-roboto text-gray-300">
                   <div className="flex items-center gap-2">
                     <CheckCircle2 size={14} className="text-[#F5B82E]" />

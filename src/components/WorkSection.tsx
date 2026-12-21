@@ -77,21 +77,21 @@ const portfolioItems: PortfolioItem[] = [
     id: "fih-hockey-wc",
     title: "FIH HOCKEY WORLD CUP",
     category: "SPORTS ARENA & EVENTS",
-    subtitle: "Illuminated Scoreboards & Tier Advertising",
+    subtitle: "Illuminated Scoreboards, Welcome Portals & Tier Branding",
     image: "/projects/Sports_Hockey_WC.jpg",
-    location: "Major Dhyan Chand National Stadium",
+    location: "Major Dhyan Chand National Stadium, New Delhi",
     description:
-      "High-stadium lighting execution featuring illuminated scoreboards and tier advertising for SAIL, Hero Honda, and ABN AMRO.",
+      "Complete stadium look & feel featuring illuminated scoreboards, spectator welcome portals, and tier perimeter branding for Hero Honda, SAIL, and ABN AMRO.",
   },
   {
     id: "cwg-2010-pitch",
-    title: "DELHI 2010 COMMONWEALTH GAMES",
+    title: "DELHI 2010 XIX COMMONWEALTH GAMES",
     category: "SPORTS ARENA & EVENTS",
-    subtitle: "Full Pitch View & Field-of-Play Perimeter Boards",
+    subtitle: "Stadium Pitch Perimeter, Airport Green Channel & City Wraps",
     image: "/projects/SDC11952.JPG",
-    location: "New Delhi",
+    location: "New Delhi (Stadiums, Airport & Nizamuddin Station)",
     description:
-      "Full pitch view from Delhi 2010 Commonwealth Games / FIH World Cup highlighting field-of-play perimeter boards.",
+      "Multi-venue execution across Delhi 2010 Commonwealth Games: field-of-play perimeter boards, Delhi Tourism bus wraps, Airport Green Channel floor graphics, and Nizamuddin Railway Station murals.",
   },
   {
     id: "nba-basketball-school",
