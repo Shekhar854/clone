@@ -374,9 +374,9 @@ export default function Header() {
             ))}
           </nav>
 
-          {/* Right Action Buttons */}
-          <div className="flex items-center gap-3">
-            {/* Quick hamburger icon button (MindMarket style circle) */}
+          {/* Right Action Buttons (Mobile & Tablet Hamburger Only) */}
+          <div className="flex items-center gap-3 lg:hidden">
+            {/* Responsive hamburger icon button (visible only on mobile & tablet < 1024px) */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-[#F5B82E] text-black hover:bg-white transition-all duration-300 shadow-sm cursor-pointer"
@@ -384,18 +384,6 @@ export default function Header() {
             >
               {mobileMenuOpen ? <X size={18} /> : <Menu size={18} />}
             </button>
-
-            {/* "Get a quote" CTA Pill Button */}
-            <Link
-              href="/#contact-section"
-              onClick={(e) => handleNavClick(e, "/#contact-section")}
-              className={`hidden sm:inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full text-xs font-roboto font-bold uppercase tracking-wider transition-all duration-300 shadow-sm group ${scrolled
-                ? "bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black"
-                : "bg-white text-black hover:bg-[#F5B82E] hover:text-black"
-                }`}
-            >
-
-            </Link>
           </div>
         </div>
 
