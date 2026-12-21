@@ -304,6 +304,126 @@ const portfolioItems: PortfolioItem[] = [
     description:
       "Vibrant full-body transit bus wrap featuring Delhi Tourism & CWG 2010 'Come Out and Play' mascot graphics.",
   },
+  {
+    id: "bic-f1-grandstand-track",
+    title: "BUDDH INTERNATIONAL CIRCUIT F1 GRANDSTAND",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Main Grandstand Facade & Trackside Branding",
+    image: "/projects/glimpse/glimpse_p1_1.jpg",
+    location: "Buddh International Circuit, Greater Noida",
+    description:
+      "Large-format stadium facade graphics, circuit logo installation, and trackside dressing for Formula 1 Indian Grand Prix.",
+  },
+  {
+    id: "bic-grandstand-checkered-install",
+    title: "BIC GRANDSTAND CHECKERED FACADE INSTALL",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "High-Elevation Boom Lift Facade Wrap",
+    image: "/projects/glimpse/glimpse_p1_2.jpg",
+    location: "Buddh International Circuit, Greater Noida",
+    description:
+      "Precision high-altitude facade installation of the iconic checkered flag and F1 graphic panels across the main grandstand.",
+  },
+  {
+    id: "fly-emirates-soccer-schools",
+    title: "EMIRATES SOCCER SCHOOLS DUBAI",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Press Conference Backdrop & Event Branding",
+    image: "/projects/glimpse/glimpse_p2_2.png",
+    location: "Dubai, UAE",
+    description:
+      "Custom curved press backdrop and international football launch branding for Fly Emirates & Arsenal Soccer Schools Dubai.",
+  },
+  {
+    id: "f1-checkered-flag-trackside",
+    title: "INDIAN GRAND PRIX TRACKSIDE BRANDING",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Pit Wall & Start-Finish Gantry Graphics",
+    image: "/projects/glimpse/glimpse_p3_2.jpg",
+    location: "Buddh International Circuit",
+    description:
+      "High-visibility trackside perimeter signage and start-finish gantry branding at the Formula 1 Indian Grand Prix.",
+  },
+  {
+    id: "jk-tyre-fmsci-podium",
+    title: "JK TYRE & FMSCI FESTIVAL OF SPEED",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Championship Victory Podium & Backdrop",
+    image: "/projects/glimpse/glimpse_p3_3.jpg",
+    location: "Buddh International Circuit",
+    description:
+      "Multi-tier championship victory podium, sponsor branding walls, and national racing backdrop fabrication.",
+  },
+  {
+    id: "hockey-wc-signage-perimeter",
+    title: "HOCKEY WORLD CUP PITCH PERIMETER",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Field-Level Broadcast Perimeter Boards",
+    image: "/projects/glimpse/glimpse_p4_1.jpg",
+    location: "Major Dhyan Chand National Stadium, New Delhi",
+    description:
+      "Continuous field-level perimeter branding boards and stadium signage engineered for live international hockey broadcasts.",
+  },
+  {
+    id: "yamuna-expressway-welcome-gantry",
+    title: "YAMUNA EXPRESSWAY OVERHEAD GANTRY",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Bilingual Steel Truss Highway Portal Sign",
+    image: "/projects/glimpse/glimpse_p5_2.jpg",
+    location: "Yamuna Expressway, Uttar Pradesh",
+    description:
+      "Full-span structural steel overhead highway gantry featuring high-intensity retro-reflective bilingual welcome signage.",
+  },
+  {
+    id: "yamuna-expressway-approach-plaza",
+    title: "YAMUNA EXPRESSWAY APPROACH & TOLL SIGNAGE",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Multi-Lane Expressway Gantries & Channelization",
+    image: "/projects/glimpse/glimpse_p5_3.jpg",
+    location: "Yamuna Expressway Corridor",
+    description:
+      "Integrated expressway corridor welcome portals, lane-guidance gantries, and high-visibility traffic management signage.",
+  },
+  {
+    id: "motorsport-helicopter-livery",
+    title: "AERIAL MOTORSPORT HELICOPTER LIVERY",
+    category: "VEHICLE & TRANSIT FLEET",
+    subtitle: "Aviation-Grade Checkered Vinyl Branding",
+    image: "/projects/glimpse/glimpse_p6_2.jpg",
+    location: "Buddh International Circuit",
+    description:
+      "Specialized aviation-grade cast vinyl livery and checkered motorsport markings applied to VIP event helicopters.",
+  },
+  {
+    id: "fedex-express-fleet-wrap",
+    title: "FEDEX EXPRESS COMMERCIAL FLEET",
+    category: "VEHICLE & TRANSIT FLEET",
+    subtitle: "Corporate Delivery Fleet Graphics",
+    image: "/projects/glimpse/glimpse_p6_3.jpg",
+    location: "Pan-India Logistics Network",
+    description:
+      "Standardized weather-resistant commercial fleet graphics and corporate identity branding for FedEx Express vehicles.",
+  },
+  {
+    id: "jewar-toll-plaza-emergency-fleet",
+    title: "JEWAR TOLL PLAZA & EMERGENCY FLEET",
+    category: "VEHICLE & TRANSIT FLEET",
+    subtitle: "Plaza Building Fascia & Rescue Vehicle Wraps",
+    image: "/projects/glimpse/glimpse_p7_2.jpg",
+    location: "Jewar Toll Plaza, Yamuna Expressway",
+    description:
+      "Turnkey plaza building signage, First Aid facility fascia, and reflective emergency ambulance & fire rescue fleet branding.",
+  },
+  {
+    id: "backlit-taj-silhouette-wall",
+    title: "BACKLIT ARCHITECTURAL FEATURE WALL",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "LED Halo-Lit Laser-Cut Interior Mural",
+    image: "/projects/glimpse/glimpse_p7_3.jpg",
+    location: "VIP Hospitality Lounge",
+    description:
+      "Custom CNC-cut architectural silhouette wall with warm LED halo backlighting and dimensional geometric mosaic cladding.",
+  },
 ];
 
 const filterCategories: FilterType[] = [
