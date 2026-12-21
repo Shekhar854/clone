@@ -33,8 +33,7 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       "SignAge Group supplies world-class design and consultancy services, going hand in hand with Architects, Builders, Marketing, and Procurement departments to deliver projects of international calibre. We employ a consultation-led approach at the very beginning of each project to assess potential challenges, treat brand design personality as top priority, and define clear engineering goals.\n\nFrom concept sketches and material specification to structural wind-load calculations and nationwide rollout schedules, our in-house industrial design and technical drafting team bridges the gap between creative vision and real-world durability.",
     additionalText:
       "Our nationwide partner network ensures consistent execution across India. We provide single-point accountability for site surveys, multi-location feasibility studies, regulatory approvals, and value engineering.",
-    image:
-      "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
+    image: "/projects/gallery-batch/highway-masala-design-2.jpg",
     badge: "Consultancy & Design",
     galleryImages: [
       {
@@ -460,25 +459,24 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       "To complete your merchandising and national store rollout needs, SignAge Group now offers a wide variety of commercial case goods and complete retail store build outs. With years of complex fabrication and custom signage work experience, SignAge Group has extended its fabrication shop to include store build outs and precision woodworking for a variety of industries: restaurant/food service, healthcare, retail, hospitality, and corporate.\n\nWe can work from existing architectural designs or provide turnkey design and value engineering services. Our woodworking fabrication experts have decades of expertise in construction, thermoforming, painting, finishing, and nationwide on-site installation.",
     additionalText:
       "Our commercial case goods and interior décor products include Cabinetry (Wall or Freestanding Shelving), Wall Units, Tables, Benches, Custom Builds Store Rollouts, Bars, Reception Desks, Cashier Counters, Food Bars, Podiums, Trash Receptacles, and Freestanding Kiosks.\n\nWe have engineered and rolled out high-impact P.O.P. displays across India for market-leading consumer brands including Orbit, Mr Clear, Nestlé KitKat, SanDisk, Maggi, and thousands of automotive dealerships.",
-    image:
-      "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=80",
+    image: "/projects/signage-india/si_p4_1.jpg",
     badge: "Retail Manufacturing",
     galleryImages: [
       {
-        url: "/projects/showcase-batch/IMG_6821.JPG",
-        caption: "Monster Energy & Lay's Custom Branded Lounge Seating & POP Displays",
+        url: "/projects/signage-india/si_p4_1.jpg",
+        caption: "Maruti Suzuki NEXA Showroom Furniture & Glass Partition Build-Out",
       },
       {
-        url: "/projects/showcase-batch/IMG_6818.JPG",
-        caption: "Interactive Digital VR Experience Kiosk & Modular Exhibition Counter",
+        url: "/projects/signage-india/si_p5_1.jpg",
+        caption: "Genuine NEXA Accessories Display Wall & Customer Lounge",
       },
       {
-        url: "/projects/showcase-batch/20150726_154021.JPG",
-        caption: "Turnkey Trade Expo Pavilion with Branded Inflatables & Feather Flags",
+        url: "/projects/signage-india/si_p21_1.jpg",
+        caption: "Burger King Digital Self-Ordering Kiosks & Storefront Fascia",
       },
       {
-        url: "/projects/gallery-batch/IMG-20160807-WA0028.jpg",
-        caption: "Modular Retail Display Towers & Backlit Brand Fascia Systems",
+        url: "/projects/signage-india/si_p10_1.jpg",
+        caption: "Sapphire Foods (KFC) Turnkey Civil & QSR Interior Build-Out",
       },
     ],
     subcategories: [
@@ -575,8 +573,7 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       "SignAge Group has partnered with various leading design, advertising, and marketing firms for years, delivering large format prints to its discerning clientele. With your art and design expertise combined with our many years of print experience, we work together to create astonishing finished prints on an unmatched variety of flexible and rigid substrates.\n\nWe do understand that it’s more than just a sign or display; it’s art, branding, and inspiration. You describe how and where it will be used, and we prescribe the material. No matter how challenging, there are no limits to the solutions provided by SignAge Group. Versatility is our distinction. We are leading the way in the evolution of large format printing – more than just colors and materials – it’s your masterpiece.",
     additionalText:
       "SignAge Group provides a single-point-of-contact Project Manager responsible for national roll-outs to ensure that your branding is consistent, on time, and on budget. Whether a large commercial corporation with national presence or a small local business, now you can breathe easier about your next branding or re-branding project with the backup of our pan-India presence through our partner network.\n\nWe lead sustainable production initiatives: eco-friendly UV-curable inks, PVC-free fabric recycling, zero child labour, and certified occupational safety drives.",
-    image:
-      "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+    image: "/projects/showcase-batch/IMG_1811.JPG",
     badge: "Super-Wide Digital Tech",
     galleryImages: [
       {
@@ -694,20 +691,20 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     badge: "Fleet & Transit",
     galleryImages: [
       {
+        url: "/projects/signage-india/si_p8_1.jpg",
+        caption: "Maruti Suzuki Grand Vitara — Full Matte Black Cast Vinyl Vehicle Wrap",
+      },
+      {
         url: "/projects/cwg-bus-wrap.jpg",
         caption: "Delhi 2010 Commonwealth Games Full-Body Transit Bus Livery",
       },
       {
-        url: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
-        caption: "Transit & Inter-City Passenger Bus Fleet Livery",
+        url: "/projects/gallery-batch/fleet.jpg",
+        caption: "FedEx Express Commercial Logistics & Aviation Ground Fleet Graphics",
       },
       {
-        url: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80",
-        caption: "National Logistics Fleet Container & Box Truck Wraps",
-      },
-      {
-        url: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80",
-        caption: "Aviation Aircraft & Helicopter Exterior Brand Markings",
+        url: "/projects/glimpse/glimpse_p6_2.jpg",
+        caption: "Aviation Helicopter Motorsport Livery & Custom Vinyl Wrap",
       },
     ],
     subcategories: [

@@ -818,6 +818,116 @@ const portfolioItems: PortfolioItem[] = [
     description:
       "Custom-upholstered branded lounge chairs, cylindrical ottomans, and interactive media display walls for FMCG & beverage brands.",
   },
+  {
+    id: "maruti-nexa-showroom-furniture",
+    title: "MARUTI SUZUKI NEXA — SHOWROOM FURNITURE",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "5–6 Showrooms & 7–10 Studio Showrooms / Month Pan-India",
+    image: "/projects/signage-india/si_p4_1.jpg",
+    location: "Maruti Suzuki India Ltd. — Pan-India",
+    description:
+      "Turnkey fabrication & supply of NEXA Showroom modular glass partitions, black monolithic reception desks, and Genuine NEXA Accessories displays.",
+  },
+  {
+    id: "maruti-nexa-accessories-lounge",
+    title: "MARUTI SUZUKI NEXA — ACCESSORIES & LOUNGE",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Genuine NEXA Accessories Wall & Customer Lounge",
+    image: "/projects/signage-india/si_p5_1.jpg",
+    location: "NEXA Flagship Showrooms, Pan-India",
+    description:
+      "Custom-engineered retail display cabinetry, illuminated slatwall merchandising bays, and premium automotive customer lounge furniture.",
+  },
+  {
+    id: "maruti-nexa-service-workshop",
+    title: "MARUTI SUZUKI — NEXA SERVICE WORKSHOPS",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "4–5 NEXA Workshops / Month Pan-India Supply",
+    image: "/projects/signage-india/si_p6_2.jpg",
+    location: "NEXA Service Centers, Pan-India",
+    description:
+      "Standardized NEXA Service reception desks, backlit logo backdrops, advisor workstations, and customer waiting lounges.",
+  },
+  {
+    id: "grand-vitara-full-vehicle-wrap",
+    title: "MARUTI SUZUKI GRAND VITARA — FULL WRAP",
+    category: "VEHICLE & TRANSIT FLEET",
+    subtitle: "Precision Matte Black Cast Automotive Vinyl Wrap",
+    image: "/projects/signage-india/si_p8_1.jpg",
+    location: "NEXA Showroom Fleet Rollout",
+    description:
+      "Seamless full-body matte black automotive vinyl wrapping executed with zero paint damage and precision recessed detailing.",
+  },
+  {
+    id: "sapphire-kfc-turnkey-civil",
+    title: "SAPPHIRE FOODS (KFC) — TURNKEY CIVIL & INTERIOR",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "45–60 Days Complete Store Delivery · North Region",
+    image: "/projects/signage-india/si_p10_1.jpg",
+    location: "Sapphire Foods India Ltd. — North India",
+    description:
+      "End-to-end civil construction, counter fabrication, ceiling baffles, wall murals, and QSR dining interiors for KFC flagship outlets.",
+  },
+  {
+    id: "sapphire-kfc-qsr-exterior",
+    title: "SAPPHIRE FOODS (KFC) — QSR DRIVE-THRU BRANDING",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "48–50 Stores / Year Internal & External Branding",
+    image: "/projects/signage-india/si_p11_1.jpg",
+    location: "Sapphire Foods India Ltd. — North Region",
+    description:
+      "Illuminated channel-letter exterior facades, louver cladding, bilingual regional signage, and drive-thru lane portals.",
+  },
+  {
+    id: "sapphire-kfc-pole-pylons",
+    title: "SAPPHIRE FOODS (KFC) — HIGHWAY POLE PYLONS",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "18–20 High-Mast Illuminated Pylons / Year",
+    image: "/projects/signage-india/si_p13_1.jpg",
+    location: "Sapphire Foods India Ltd. — Highway Corridors",
+    description:
+      "Structural steel lattice & monopole KFC Drive-Thru highway pylons engineered for long-range expressway visibility.",
+  },
+  {
+    id: "sapphire-kfc-ss-dead-equipments",
+    title: "SAPPHIRE FOODS — SS DEAD EQUIPMENTS",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "28–30 Stores / Year Stainless Steel Kitchen Fabrication",
+    image: "/projects/signage-india/si_p14_1.jpg",
+    location: "In-House SS Fabrication — Noida Units I & II",
+    description:
+      "Heavy-duty 304-grade stainless steel exhaust hoods, commercial kitchen tables, triple-compartment sinks, and prep racks.",
+  },
+  {
+    id: "mb-chicken-drive-thru-signage",
+    title: "MB CHICKEN — QSR & DRIVE-THRU SIGNAGES",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Complete Exterior Facade & Menu Boards · 6 Stores",
+    image: "/projects/signage-india/si_p18_1.jpg",
+    location: "North India QSR Network",
+    description:
+      "Turnkey Drive-Thru height gantries, illuminated 3D channel letters, canopy fascia, and backlit outdoor menu boards.",
+  },
+  {
+    id: "burger-king-rba-drive-thru",
+    title: "BURGER KING (RBA) — DRIVE-THRU & BK CAFÉ",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "5–6 Flagship Stores / Year · Restaurant Brand Asia",
+    image: "/projects/signage-india/si_p20_1.jpg",
+    location: "Restaurant Brand Asia — North Region",
+    description:
+      "Complete internal & external QSR branding for Burger King and BK Café including Drive-Thru portals and illuminated architectural signage.",
+  },
+  {
+    id: "burger-king-digital-kiosks-interior",
+    title: "BURGER KING — ORDER KIOSKS & NEON INTERIORS",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Self-Order Kiosk Bays & Illuminated Interior Graphics",
+    image: "/projects/signage-india/si_p21_1.jpg",
+    location: "Restaurant Brand Asia — North Region",
+    description:
+      "Custom self-ordering digital kiosk surrounds, BK Café illuminated fascia, and 'Have It Your Way' / 'Home of the Whopper' interior wall signs.",
+  },
 ];
 
 const filterCategories: FilterType[] = [
