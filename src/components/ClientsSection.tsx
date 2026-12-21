@@ -226,22 +226,22 @@ export default function ClientsSection() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-3.5">
             {allClientLogos.map((brand) => (
               <div
                 key={brand.id}
-                className="group bg-white rounded-2xl border border-stone-200/90 p-4 flex flex-col items-center justify-center h-28 hover:border-[#F5B82E] hover:shadow-md transition-all duration-300"
+                className="group bg-white rounded-2xl border border-stone-200/90 p-3.5 flex flex-col items-center justify-center h-24 hover:border-[#F5B82E] hover:shadow-md transition-all duration-300"
               >
-                <div className="relative w-full h-14">
+                <div className="relative w-full h-11">
                   <Image
                     src={brand.src}
                     alt={brand.name}
                     fill
-                    sizes="(max-width: 640px) 45vw, 22vw"
+                    sizes="(max-width: 640px) 45vw, (max-width: 1024px) 22vw, 15vw"
                     className="object-contain p-1 transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
-                <span className="font-oswald text-[10px] uppercase tracking-wider text-gray-500 font-semibold mt-2 group-hover:text-[#121417] transition-colors">
+                <span className="font-oswald text-[10px] uppercase tracking-wider text-gray-500 font-semibold mt-1.5 group-hover:text-[#121417] transition-colors truncate max-w-full">
                   {brand.name}
                 </span>
               </div>

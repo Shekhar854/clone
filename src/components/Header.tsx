@@ -205,12 +205,12 @@ const repeatedAttachedLogos = [
 ];
 
 const Certifications = [
-  { code: "ISO 9001:2015", subtitle: "Quality Management" },
-  { code: "ISO 14001:2015", subtitle: "Environmental Care" },
-  { code: "ISO 45001:2018", subtitle: "Health & Safety" },
-  { code: "CE & UL Listed", subtitle: "LED & Electrical" },
-  { code: "IGBC Green", subtitle: "Eco Substrates" },
-  { code: "Excellence Award", subtitle: "45+ Yrs Leadership" },
+  { code: "UKAS 043-A", subtitle: "Quality Management" },
+  { code: "3M Authorised", subtitle: "Commercial Graphics" },
+  { code: "DAVP Empanelled", subtitle: "Govt. Visual Media" },
+  { code: "MCD Approved", subtitle: "Municipal Signage" },
+  { code: "ISO 9001:2015", subtitle: "Quality Systems" },
+  { code: "45+ Yrs Legacy", subtitle: "Industrial Excellence" },
 ];
 
 const groupCompanyStripLogos = [

@@ -34,6 +34,13 @@ export const clientSectors: ClientSector[] = [
         sector: "Public sector & power infrastructure",
         scope: "Utility safety signage, substation IDs & fleet branding",
       },
+      {
+        id: "bharat-petroleum",
+        name: "Bharat Petroleum",
+        src: "/clients/bharat-petroleum.jpg",
+        sector: "Public sector & power infrastructure",
+        scope: "Fuel station canopy fascias, totems & OOH signage",
+      },
     ],
   },
   {
@@ -74,16 +81,109 @@ export const clientSectors: ClientSector[] = [
   },
   {
     id: "automotive-mobility",
-    title: "Automotive & mobility",
+    title: "Automotive & aviation",
     description:
-      "Showroom pylons, dealership fascia standardization, service bay wayfinding, and commercial vehicle fleet graphics.",
+      "Showroom pylons, dealership fascia standardization, service bay wayfinding, and commercial vehicle & aviation graphics.",
     brands: [
       {
         id: "maruti-suzuki",
         name: "Maruti Suzuki",
         src: "/clients/maruti-suzuki.jpeg",
-        sector: "Automotive & mobility",
+        sector: "Automotive & aviation",
         scope: "Pan-India dealership signage, slat walls & showroom pylons",
+      },
+      {
+        id: "hero-honda",
+        name: "Hero Honda",
+        src: "/clients/hero-honda.jpg",
+        sector: "Automotive & aviation",
+        scope: "Showroom branding, FIH World Cup & ICC Cricket signage",
+      },
+      {
+        id: "virgin-atlantic",
+        name: "Virgin Atlantic",
+        src: "/clients/virgin-atlantic.png",
+        sector: "Automotive & aviation",
+        scope: "Aviation branding, airport lounges & high-impact OOH",
+      },
+    ],
+  },
+  {
+    id: "banking-finance",
+    title: "Banking, insurance & finance",
+    description:
+      "Illuminated branch fascias, ATM surrounds, corporate headquarters signage, and institutional BFSI rollouts.",
+    brands: [
+      {
+        id: "citi",
+        name: "Citibank",
+        src: "/clients/citi.jpg",
+        sector: "Banking, insurance & finance",
+        scope: "Corporate branch fascias & ATM surround signage",
+      },
+      {
+        id: "icici-bank",
+        name: "ICICI Bank",
+        src: "/clients/icici-bank.jpg",
+        sector: "Banking, insurance & finance",
+        scope: "Pan-India branch illumination & interior wayfinding",
+      },
+      {
+        id: "canara-bank",
+        name: "Canara Bank",
+        src: "/clients/canara-bank.jpg",
+        sector: "Banking, insurance & finance",
+        scope: "Bilingual branch signage & corporate identity boards",
+      },
+      {
+        id: "central-bank",
+        name: "Central Bank of India",
+        src: "/clients/central-bank.png",
+        sector: "Banking, insurance & finance",
+        scope: "National branch rollouts & institutional fascias",
+      },
+      {
+        id: "aviva",
+        name: "Aviva",
+        src: "/clients/aviva.jpg",
+        sector: "Banking, insurance & finance",
+        scope: "Corporate office branding & retail branch signage",
+      },
+    ],
+  },
+  {
+    id: "telecom-electronics-fmcg",
+    title: "Telecom, electronics & FMCG",
+    description:
+      "High-volume retail POS displays, showroom shop-in-shops, promotional events, and pan-India OOH brand rollouts.",
+    brands: [
+      {
+        id: "vodafone",
+        name: "Vodafone",
+        src: "/clients/vodafone.jpg",
+        sector: "Telecom, electronics & FMCG",
+        scope: "3M OOH campaigns, retail store rollouts & illuminated signage",
+      },
+      {
+        id: "samsung",
+        name: "Samsung",
+        src: "/clients/samsung.jpg",
+        sector: "Telecom, electronics & FMCG",
+        scope: "Consumer electronics retail displays & tournament branding",
+      },
+      {
+        id: "sony-ericsson",
+        name: "Sony Ericsson",
+        src: "/clients/sony-ericsson.jpg",
+        sector: "Telecom, electronics & FMCG",
+        scope: "Retail POS kiosks & shop-in-shop mobile displays",
+      },
+      {
+        id: "nestle",
+        name: "Nestlé India",
+        src: "/clients/nestle.jpg",
+        sector: "Telecom, electronics & FMCG",
+        scope: "Promotional events, Maggi Minithon & retail display branding",
       },
     ],
   },
