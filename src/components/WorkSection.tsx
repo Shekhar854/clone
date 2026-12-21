@@ -21,9 +21,21 @@ interface PortfolioItem {
   image: string;
   location: string;
   description: string;
+  featured?: boolean;
 }
 
 const portfolioItems: PortfolioItem[] = [
+  {
+    id: "f1-indian-gp-checkered-flag-highlight",
+    title: "FORMULA 1 INDIAN GRAND PRIX — START/FINISH",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Iconic Checkered Flag Stand & FIA Trackside Branding",
+    image: "/projects/hero-f1-checkered-flag.jpg",
+    location: "Buddh International Circuit, Greater Noida",
+    description:
+      "Signature motorsport trackside branding, FIA pit-wall signage, and start-finish marshal stand execution at the Formula 1 Indian Grand Prix.",
+    featured: true,
+  },
   {
     id: "arab-games-arena",
     title: "ARAB GAMES INDOOR ARENA",
@@ -650,15 +662,47 @@ export default function WorkSection() {
                 exit={{ scale: 0.92, opacity: 0 }}
                 transition={{ duration: 0.25 }}
                 onClick={() => setLightboxIndex(idx)}
-                className="relative group aspect-[4/3] rounded-2xl overflow-hidden bg-gray-100 cursor-pointer shadow-sm border border-gray-200/80"
+                className={`relative group rounded-2xl overflow-hidden bg-gray-100 cursor-pointer shadow-sm border ${
+                  item.featured
+                    ? "sm:col-span-2 lg:col-span-3 aspect-[16/9] md:aspect-[21/9] border-[#F5B82E]/70 shadow-lg"
+                    : "aspect-[4/3] border-gray-200/80"
+                }`}
               >
                 <Image
                   src={item.image}
                   alt={item.title}
                   fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  sizes={
+                    item.featured
+                      ? "100vw"
+                      : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  }
+                  className={`object-cover transition-transform duration-500 group-hover:scale-105 ${
+                    item.featured ? "object-[center_20%]" : ""
+                  }`}
                 />
+
+                {/* Featured Highlight Persistent Caption */}
+                {item.featured && (
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#121417]/90 via-[#121417]/25 to-transparent flex flex-col justify-between p-5 md:p-8 text-white group-hover:opacity-0 transition-opacity duration-300">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5B82E] text-black font-oswald text-[11px] uppercase font-bold tracking-widest shadow">
+                        ★ Featured Highlight · {item.category}
+                      </span>
+                      <div className="w-9 h-9 rounded-full bg-white/15 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white">
+                        <Search size={15} />
+                      </div>
+                    </div>
+                    <div className="max-w-2xl">
+                      <h4 className="font-oswald font-bold text-xl md:text-3xl uppercase tracking-wider text-[#F5B82E] leading-tight">
+                        {item.title}
+                      </h4>
+                      <p className="font-roboto text-xs md:text-sm text-gray-200 mt-1.5">
+                        {item.subtitle} · {item.location}
+                      </p>
+                    </div>
+                  </div>
+                )}
 
                 {/* Hover Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#121417]/95 via-[#121417]/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-between p-5 text-white">

@@ -21,6 +21,17 @@ interface HeroSlide {
 const heroSlides: HeroSlide[] = [
   {
     id: 1,
+    headlineLine1: "Formula 1 Indian GP",
+    headlineLine2: "Trackside & Pit Branding",
+    tagline:
+      "Iconic start-finish gantry, FIA trackside signage & championship branding at Buddh International Circuit.",
+    ctaText: "Explore Sports Branding",
+    ctaHref: "/what-we-do/sports-events-branding",
+    image: "/projects/hero-f1-checkered-flag.jpg",
+    showLogosIntoButton: true,
+  },
+  {
+    id: 2,
     headlineLine1: "Global Stadium &",
     headlineLine2: "Sports Branding",
     tagline:
@@ -31,7 +42,7 @@ const heroSlides: HeroSlide[] = [
     showLogosIntoButton: true,
   },
   {
-    id: 2,
+    id: 3,
     headlineLine1: "Sports Arena Look",
     headlineLine2: "& Event Branding",
     tagline:
@@ -42,7 +53,7 @@ const heroSlides: HeroSlide[] = [
     showLogosIntoButton: false,
   },
   {
-    id: 3,
+    id: 4,
     headlineLine1: "Traffic & Highway",
     headlineLine2: "Safety Signage",
     tagline:
@@ -53,7 +64,7 @@ const heroSlides: HeroSlide[] = [
     showLogosIntoButton: false,
   },
   {
-    id: 4,
+    id: 5,
     headlineLine1: "Architectural &",
     headlineLine2: "Wayfinding Systems",
     tagline:
@@ -64,7 +75,7 @@ const heroSlides: HeroSlide[] = [
     showLogosIntoButton: true,
   },
   {
-    id: 5,
+    id: 6,
     headlineLine1: "Inspiring Brand",
     headlineLine2: "Experiences",
     tagline:
