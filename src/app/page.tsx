@@ -7,7 +7,6 @@ const AboutSection = dynamic(() => import("@/components/AboutSection"));
 const QuoteBand = dynamic(() => import("@/components/QuoteBand"));
 const TeamSection = dynamic(() => import("@/components/TeamSection"));
 const AchievementsSection = dynamic(() => import("@/components/AchievementsSection"));
-const ServicesSection = dynamic(() => import("@/components/ServicesSection"));
 const WorkSection = dynamic(() => import("@/components/WorkSection"));
 const GetConnectedSection = dynamic(() => import("@/components/GetConnectedSection"));
 const ClientsSection = dynamic(() => import("@/components/ClientsSection"));
@@ -34,9 +33,6 @@ export default function Home() {
         </div>
         <div className="below-fold-section">
           <AchievementsSection />
-        </div>
-        <div className="below-fold-section">
-          <ServicesSection />
         </div>
         <div className="below-fold-section">
           <WorkSection />
