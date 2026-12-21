@@ -118,10 +118,13 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       "SignAge Group supplies world class Signage and Way Finding systems to various Corporate buildings, Shops, Hospitals, clinics, Airports, Railway / bus stations, Hotels, Universities, Colleges, Shopping malls, Parking lots, Industrial zones, and Recreational & sports zones.\n\nThe applications are enormous and we go hand in hand with Architects, Builders, Marketing, and Procurement departments to deliver projects of international calibre with our in-house designing and consultancy team. Whether illuminated or non-illuminated, high-level sky signs or subtle tactile room markers, every piece is manufactured to precision tolerance.",
     additionalText:
       "Our architectural systems encompass Totems, Pylons, LED Channel Letters, Façade Signs, Welcome Portals, Reception Desks, Projecting Signs, Wall-Mounted Identifiers, Suspended directional grids, 3D Product Replicas, Augmented Reality integrations, Camcarpets, and experiential brand installations.",
-    image:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    image: "/projects/DSCN0845.JPG",
     badge: "Flagship Division",
     galleryImages: [
+      {
+        url: "/projects/DSCN0845.JPG",
+        caption: "Multi-Lingual Interior Directional Totems at Stadium Concourses (Gate 4 & 5)",
+      },
       {
         url: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
         caption: "High-Rise Sky Signs & Corporate Building Identification",
@@ -133,10 +136,6 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       {
         url: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80",
         caption: "Corporate Reception Desks & 3D Backlit Letters",
-      },
-      {
-        url: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
-        caption: "Airport & Transit Directional Suspended Grids",
       },
     ],
     subcategories: [
@@ -233,25 +232,24 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       "SignAge Group offers a wide range of high-performance retro reflective signage and marking solutions for improved traffic management as well as enhanced motorist, pedestrian, and occupational safety.\n\nThis being one of the most critical portions of our work, we believe that our installation crews have the necessary equipment, specialized knowledge, and safety certifications to carry out every job in demanding environments. Whether it be a seemingly dangerous working height or a massive highway gantry installation, we plan in advance for powered access, mobile scaffolds, and specialized tower wagons.",
     additionalText:
       "Large or small, illuminated or retro-reflective, from full national highway re-brands to one-off emergency fascias, we measure, install, maintain, and de-install everything to the highest safety and regulatory standards. We are acutely aware that when installing signage on busy corridors, the biggest challenge is minimizing disruption to the day-to-day operations of traffic and businesses. With this in mind, we deploy out-of-hours shifts, traffic diversions, safety barriers, and strict OSHA-compliant rigging.",
-    image:
-      "https://images.unsplash.com/photo-1545459720-aac8509eb02c?auto=format&fit=crop&w=1200&q=80",
+    image: "/projects/IMG_20140528_145056.jpg",
     badge: "Certified Safety",
     galleryImages: [
       {
-        url: "https://images.unsplash.com/photo-1545459720-aac8509eb02c?auto=format&fit=crop&w=800&q=80",
-        caption: "Overhead Highway Gantries & Retro-Reflective Signage",
+        url: "/projects/IMG_20140528_145056.jpg",
+        caption: "Overhead Highway Gantry Directional Signage at Exit-3, Yamuna Expressway",
       },
       {
-        url: "https://images.unsplash.com/photo-1508873696983-2df5293cb32f?auto=format&fit=crop&w=800&q=80",
-        caption: "Expressway Cantilever Traffic Directional Markers",
+        url: "/projects/IMG_20140528_145032.jpg",
+        caption: "Multi-Lane Overhead Highway Gantry Structure over Yamuna Expressway",
       },
       {
-        url: "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=800&q=80",
-        caption: "Airport Runway Taxiway Guidance & High-Visibility Signs",
+        url: "/projects/100_3163.JPG",
+        caption: "Jewar Toll Plaza Branding & Jaypee Infratech Expressway Entry Signage",
       },
       {
-        url: "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80",
-        caption: "Industrial Plant Safety & OSHA Compliant Regulatory Boards",
+        url: "/projects/FOP-Mounting-Pics.JPG",
+        caption: "Heavy Structural Mounting of Highway Billboards & Gantry Frameworks",
       },
     ],
     subcategories: [
@@ -348,25 +346,24 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       "SignAge Group has been instrumental in dressing and delivering some of the biggest sporting and entertainment events in India—including the Commonwealth Games 2010, three consecutive seasons of the Formula 1 Indian Grand Prix, ICC Champions Trophy 2006, Avantha Masters Golf, and high-stakes cricket tournaments.\n\nWe offer an unmatched range of turnkey event branding products: External Wayfinding, Internal Venue Dressing, Flags & Hardware systems, In-Stadia Perimeter Boards, Grand Entrance Arches, Winner Podiums, Media Backdrops, LED VideoWalls, Giveaways, Goodie Bags, and Ceremonial Presentation Dummy Keys & Cheques.",
     additionalText:
       "Supported by our pan-India production facilities and rapid response installation crews, we can transform an empty multi-venue stadium into an internationally branded broadcast spectacle within 72 hours, adhering strictly to global broadcaster and governing body guidelines.",
-    image:
-      "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1200&q=80",
+    image: "/projects/DSCN0819.JPG",
     badge: "Official Tournament Partner",
     galleryImages: [
       {
-        url: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80",
-        caption: "Cricket Stadium Perimeter Dressing & Dugout Wraps",
+        url: "/projects/DSCN0819.JPG",
+        caption: "Arab Games Indoor Arena Panoramic Floor Branding & Venue Graphics",
       },
       {
-        url: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
-        caption: "XIX Commonwealth Games Multi-Venue Look & Feel",
+        url: "/projects/DSCN0826.JPG",
+        caption: "Full-Court Arena Perspective with Perimeter LED & Tier Banners",
       },
       {
-        url: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=800&q=80",
-        caption: "ICC Champions Trophy Media Center & Press Conference Backdrops",
+        url: "/projects/DSCN0839.JPG",
+        caption: "Broadcast Entrance & Venue Look-and-Feel Graphics at Arab Games",
       },
       {
-        url: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80",
-        caption: "Formula 1 Indian Grand Prix Paddock & Track Dressing",
+        url: "/projects/IMG_20131201_065452.jpg",
+        caption: "JK Tyre National Racing Championship Podium & Trackside Branding",
       },
     ],
     subcategories: [

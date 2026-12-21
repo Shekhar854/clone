@@ -21,38 +21,35 @@ interface HeroSlide {
 const heroSlides: HeroSlide[] = [
   {
     id: 1,
-    headlineLine1: "Redefining Large",
-    headlineLine2: "Format Printing",
+    headlineLine1: "Sports Arena Look",
+    headlineLine2: "& Event Branding",
     tagline:
-      "5-Meter Industrial UV & Fabric Printing Technology for Retail, Interiors, Sports & Events.",
-    ctaText: "Read More",
-    ctaHref: "/what-we-do/commercial-graphics-large-format",
-    image:
-      "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1800&q=80",
+      "Broad panoramic stadium dressing, floor branding, tier banners & broadcast graphics for international arenas.",
+    ctaText: "Explore Events",
+    ctaHref: "/what-we-do/sports-events-branding",
+    image: "/projects/DSCN0819.JPG",
     showLogosIntoButton: false,
   },
   {
     id: 2,
-    headlineLine1: "Transforming Mega",
-    headlineLine2: "Event Landmarks",
+    headlineLine1: "Traffic & Highway",
+    headlineLine2: "Safety Signage",
     tagline:
-      "End-to-End Stadium Branding & Architectural Look & Feel for International Tournaments.",
-    ctaText: "Read More",
-    ctaHref: "/what-we-do/sports-events-branding",
-    image:
-      "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1800&q=80",
+      "Engineering-grade overhead highway gantries & retro-reflective expressway directional systems.",
+    ctaText: "Explore Traffic Systems",
+    ctaHref: "/what-we-do/traffic-safety-sign-systems",
+    image: "/projects/IMG_20140528_145056.jpg",
     showLogosIntoButton: false,
   },
   {
     id: 3,
-    headlineLine1: "Inspiring Retail",
-    headlineLine2: "Experiences",
+    headlineLine1: "Architectural &",
+    headlineLine2: "Wayfinding Systems",
     tagline:
-      "Turnkey Visual Engagement Solutions for Flagship Stores, QSRs & Showrooms Across India.",
-    ctaText: "Go To Retail",
-    ctaHref: "/what-we-do/pop-displays-retail-buildouts",
-    image:
-      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1800&q=80",
+      "Multi-lingual interior directional totems, stadium concourse navigation & commercial wayfinding.",
+    ctaText: "Go To Wayfinding",
+    ctaHref: "/what-we-do/architectural-signs-wayfinding",
+    image: "/projects/DSCN0845.JPG",
     showLogosIntoButton: true,
   },
   {
@@ -60,11 +57,10 @@ const heroSlides: HeroSlide[] = [
     headlineLine1: "Inspiring Brand",
     headlineLine2: "Experiences",
     tagline:
-      "High-Impact Architectural Signage, Wayfinding & Public Art Across 28 Indian States.",
+      "Motorsport trackside branding, podium structures & turnkey visual communication across 28 Indian states.",
     ctaText: "Go To Sports & Events",
     ctaHref: "/what-we-do/sports-events-branding",
-    image:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80",
+    image: "/projects/IMG_20131201_065452.jpg",
     showLogosIntoButton: true,
   },
 ];

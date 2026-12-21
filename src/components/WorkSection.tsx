@@ -4,263 +4,248 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Image from "next/image";
 import SectionTitle from "./SectionTitle";
-import { Search, Plus, Play, ExternalLink, X } from "lucide-react";
+import { Search, ChevronLeft, ChevronRight, X, MapPin } from "lucide-react";
 
-type FilterType = "ALL" | "SLIDE UP" | "SEPERATE PAGE" | "LIGHT BOX" | "VIDEO";
+type FilterType =
+  | "ALL"
+  | "SPORTS ARENA & EVENTS"
+  | "ARCHITECTURAL & WAYFINDING"
+  | "TRAFFIC & HIGHWAY SIGNAGE";
 
 interface PortfolioItem {
   id: string;
   title: string;
-  category: "SLIDE UP" | "SEPERATE PAGE" | "LIGHT BOX" | "VIDEO";
+  category: Exclude<FilterType, "ALL">;
   subtitle: string;
   image: string;
-  description?: string;
-  client?: string;
-  year?: string;
-  videoUrl?: string;
+  location: string;
+  description: string;
 }
 
 const portfolioItems: PortfolioItem[] = [
   {
-    id: "1",
-    title: "IPL TWENTY20 STADIUM BRANDING",
-    category: "SLIDE UP",
-    subtitle: "Venue Look & Feel, Player Dugouts, Perimeter Boards",
-    image:
-      "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80",
+    id: "arab-games-arena",
+    title: "ARAB GAMES INDOOR ARENA",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Broad Panoramic Floor Branding & Venue Graphics",
+    image: "/projects/DSCN0819.JPG",
+    location: "International Multi-Sport Arena",
     description:
-      "Complete venue decoration and event look & feel for IPL Twenty20. Included tier decoration, player dugouts, stump wraps, tri-vision branding, and 4's & 6's cheer sticks.",
-    client: "BCCI / IPL Committee",
-    year: "Sports Event",
+      "Complete indoor arena look & feel including court perimeter wraps, overhead tier branding, and broadcast-ready venue graphics.",
   },
   {
-    id: "2",
-    title: "DELHI 2010 COMMONWEALTH GAMES",
-    category: "LIGHT BOX",
-    subtitle: "XIX Commonwealth Games Event Signage",
-    image:
-      "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
-  },
-  {
-    id: "3",
-    title: "ICC CHAMPIONS TROPHY BRANDING",
-    category: "VIDEO",
-    subtitle: "International Cricket Tournament Look & Feel",
-    image:
-      "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=800&q=80",
-    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1",
-  },
-  {
-    id: "4",
-    title: "VODAFONE & PETROLEUM OOH",
-    category: "SEPERATE PAGE",
-    subtitle: "High Impact Static & Dynamic Outdoor Media",
-    image:
-      "https://images.unsplash.com/photo-1542744094-3a317272018a?auto=format&fit=crop&w=800&q=80",
-  },
-  {
-    id: "5",
-    title: "MARUTI SUZUKI SHOWROOM RETAIL",
-    category: "SLIDE UP",
-    subtitle: "Pan-India Retail POS & Slat Walls",
-    image:
-      "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80",
+    id: "arab-games-court",
+    title: "FULL-COURT ARENA PERIMETER LED",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Perimeter Boards & Tier Banner Dressing",
+    image: "/projects/DSCN0826.JPG",
+    location: "Arab Games Indoor Stadium",
     description:
-      "Turnkey showroom concept and retail POS installation across institutional & commercial sites. Custom M.S./S.S. slotted channels, false ceilings, and illuminated signage.",
-    client: "Maruti Suzuki India",
-    year: "Retail & POS",
+      "Full-court broadcast perspective showcasing synchronized perimeter signage, tier banners, and spectator zone dressing.",
   },
   {
-    id: "6",
-    title: "SPECIAL OLYMPICS VENUE SIGNAGE",
-    category: "LIGHT BOX",
-    subtitle: "Wayfinding & Institutional Venue Branding",
-    image:
-      "https://images.unsplash.com/photo-1517649763962-0c623266010b?auto=format&fit=crop&w=800&q=80",
+    id: "arab-games-entrance",
+    title: "BROADCAST ENTRANCE & VENUE LOOK",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Ceremonial Portals & Event Graphics",
+    image: "/projects/DSCN0839.JPG",
+    location: "Arab Games Main Concourse",
+    description:
+      "High-visibility broadcast entrance graphics and modular structural framing engineered for rapid multi-venue deployment.",
+  },
+  {
+    id: "tata-prima-t1",
+    title: "TATA PRIMA T1 TRUCK RACING",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Motorsport Trackside & Pit Lane Branding",
+    image: "/projects/BL11_TATA_1837362f.jpg",
+    location: "Buddh International Circuit",
+    description:
+      "Dynamic high-energy motorsport trackside signage, bridge banners, and championship paddock branding.",
+  },
+  {
+    id: "jk-tyre-racing",
+    title: "JK TYRE NATIONAL RACING",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Victory Podium & Trackside Branding",
+    image: "/projects/IMG_20131201_065452.jpg",
+    location: "National Motorsport Circuit",
+    description:
+      "Precision-fabricated victory podium backdrop, sponsor branding boards, and pit-lane visual systems.",
+  },
+  {
+    id: "concourse-totems",
+    title: "MULTI-LINGUAL STADIUM TOTEMS",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Interior Concourse Directional Totems (Gate 4 & 5)",
+    image: "/projects/DSCN0845.JPG",
+    location: "Stadium Concourse Plaza",
+    description:
+      "Clean multi-lingual architectural directional totems ('You are the Star', Gate 4 & 5) engineered for high-volume pedestrian flow.",
+  },
+  {
+    id: "yamuna-exit-3",
+    title: "YAMUNA EXPRESSWAY EXIT-3 GANTRY",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Overhead Highway Directional Gantry (Bulandshahr / Jewar)",
+    image: "/projects/IMG_20140528_145056.jpg",
+    location: "Yamuna Expressway",
+    description:
+      "Engineering-grade retro-reflective overhead highway gantry directional signage fabricated to IRC & MoRTH standards.",
+  },
+  {
+    id: "yamuna-multi-lane",
+    title: "MULTI-LANE EXPRESSWAY GANTRY",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Full-Span Structural Highway Gantry",
+    image: "/projects/IMG_20140528_145032.jpg",
+    location: "Yamuna Expressway Corridor",
+    description:
+      "Heavy structural steel gantry spanning multi-lane expressway carriageways with microprismatic reflective sheeting.",
+  },
+  {
+    id: "yamuna-distance-board",
+    title: "DISTANCE & EXIT GANTRY BOARD",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Highway Public Facility Exit Guide Sign",
+    image: "/projects/IMG_20140528_145018.jpg",
+    location: "Yamuna Expressway",
+    description:
+      "High-contrast nighttime legibility distance and exit notification gantry boards installed across active highway lanes.",
+  },
+  {
+    id: "jewar-toll-plaza",
+    title: "JEWAR TOLL PLAZA BRANDING",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Jaypee Infratech Expressway Entry Signage",
+    image: "/projects/100_3163.JPG",
+    location: "Jewar Toll Plaza",
+    description:
+      "Turnkey toll plaza canopy branding, lane indicator signs, and expressway entry fascia structures.",
+  },
+  {
+    id: "fop-structural-mounting",
+    title: "HIGHWAY BILLBOARD MOUNTING",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Heavy Structural Mounting & Crane Rigging",
+    image: "/projects/FOP-Mounting-Pics.JPG",
+    location: "National Highway Network",
+    description:
+      "Daylight structural erection and certified crane rigging for large-scale highway billboards and overhead gantry frameworks.",
   },
 ];
 
 const filterCategories: FilterType[] = [
   "ALL",
-  "SLIDE UP",
-  "SEPERATE PAGE",
-  "LIGHT BOX",
-  "VIDEO",
+  "SPORTS ARENA & EVENTS",
+  "ARCHITECTURAL & WAYFINDING",
+  "TRAFFIC & HIGHWAY SIGNAGE",
 ];
 
 export default function WorkSection() {
   const [activeFilter, setActiveFilter] = useState<FilterType>("ALL");
-  const [activeSlideUpItem, setActiveSlideUpItem] = useState<PortfolioItem | null>(null);
-  const [lightboxImage, setLightboxImage] = useState<string | null>(null);
-  const [videoModalUrl, setVideoModalUrl] = useState<string | null>(null);
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   const filteredItems = portfolioItems.filter(
     (item) => activeFilter === "ALL" || item.category === activeFilter
   );
 
-  const handleItemClick = (item: PortfolioItem) => {
-    if (item.category === "SLIDE UP") {
-      setActiveSlideUpItem(activeSlideUpItem?.id === item.id ? null : item);
-    } else if (item.category === "LIGHT BOX") {
-      setLightboxImage(item.image);
-    } else if (item.category === "VIDEO") {
-      setVideoModalUrl(item.videoUrl || "https://www.youtube.com/embed/dQw4w9WgXcQ");
-    } else if (item.category === "SEPERATE PAGE") {
-      window.open("http://www.signagegroup.com", "_blank");
-    }
+  const activeLightboxItem =
+    lightboxIndex !== null ? filteredItems[lightboxIndex] || null : null;
+
+  const handlePrevLightbox = () => {
+    if (lightboxIndex === null) return;
+    setLightboxIndex(
+      (lightboxIndex - 1 + filteredItems.length) % filteredItems.length
+    );
+  };
+
+  const handleNextLightbox = () => {
+    if (lightboxIndex === null) return;
+    setLightboxIndex((lightboxIndex + 1) % filteredItems.length);
   };
 
   return (
     <section id="section-work" className="py-28 bg-white text-[#121417]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
-          title="OUR FEATURED PROJECTS"
+          title="OUR PROJECT GALLERY"
           theme="light"
           subtitleReact={
             <span>
-              Explore selected event signages, stadium brandings, and retail installations executed by <strong className="font-semibold text-black">The Signage Group</strong>.
+              Explore real stadium arenas, motorsport circuits, concourse wayfinding, and expressway gantries executed by{" "}
+              <strong className="font-semibold text-black">The Signage Group</strong>.
             </span>
           }
         />
 
         {/* Filter Navigation Bar */}
-        <div className="flex flex-wrap justify-center items-center gap-2 md:gap-6 mb-12 font-oswald text-xs md:text-sm tracking-wider uppercase font-semibold">
+        <div className="flex flex-wrap justify-center items-center gap-2 md:gap-5 mb-12 font-oswald text-xs md:text-sm tracking-wider uppercase font-semibold">
           {filterCategories.map((cat) => {
             const isActive = activeFilter === cat;
             return (
               <button
                 key={cat}
+                type="button"
                 onClick={() => {
                   setActiveFilter(cat);
-                  setActiveSlideUpItem(null);
+                  setLightboxIndex(null);
                 }}
-                className={`relative px-3 py-1.5 transition-colors duration-200 ${
-                  isActive ? "text-[#F5B82E]" : "text-gray-600 hover:text-black"
+                className={`relative px-3.5 py-2 rounded-full transition-colors duration-200 cursor-pointer ${
+                  isActive
+                    ? "bg-[#121417] text-[#F5B82E]"
+                    : "bg-gray-100 text-gray-600 hover:bg-gray-200 hover:text-black"
                 }`}
               >
                 {cat}
-                {isActive && (
-                  <motion.div
-                    layoutId="activeFilterIndicator"
-                    className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#F5B82E]"
-                  />
-                )}
               </button>
             );
           })}
         </div>
 
-        {/* Inline Slide Up Detail Panel */}
-        <AnimatePresence>
-          {activeSlideUpItem && (
-            <motion.div
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: "auto", opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.4, ease: "easeInOut" }}
-              className="overflow-hidden mb-12 bg-[#121417] text-white p-6 sm:p-10 rounded-none shadow-xl border-l-4 border-[#F5B82E]"
-            >
-              <div className="flex justify-between items-start mb-6">
-                <div>
-                  <span className="font-oswald text-xs tracking-widest text-[#F5B82E] uppercase">
-                    FEATURED CASE STUDY
-                  </span>
-                  <h3 className="font-oswald font-bold text-2xl md:text-3xl uppercase tracking-wide mt-1">
-                    {activeSlideUpItem.title}
-                  </h3>
-                </div>
-                <button
-                  onClick={() => setActiveSlideUpItem(null)}
-                  className="p-2 text-gray-400 hover:text-[#F5B82E] transition-colors"
-                >
-                  <X size={24} />
-                </button>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="relative h-64 md:h-80 w-full">
-                  <Image
-                    src={activeSlideUpItem.image}
-                    alt={activeSlideUpItem.title}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div className="flex flex-col justify-between space-y-4 font-roboto">
-                  <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                    {activeSlideUpItem.description}
-                  </p>
-                  <div className="grid grid-cols-2 gap-4 border-t border-white/10 pt-4 text-xs">
-                    <div>
-                      <span className="text-gray-400 block uppercase font-oswald">CLIENT</span>
-                      <span className="text-white font-medium">{activeSlideUpItem.client || "Signage Group Partner"}</span>
-                    </div>
-                    <div>
-                      <span className="text-gray-400 block uppercase font-oswald">SCOPE</span>
-                      <span className="text-white font-medium">{activeSlideUpItem.year || "Turnkey Solution"}</span>
-                    </div>
-                  </div>
-                  <div>
-                    <button
-                      onClick={() => setActiveSlideUpItem(null)}
-                      className="inline-block px-6 py-2.5 bg-[#F5B82E] text-black font-oswald text-xs uppercase font-bold tracking-wider hover:bg-white transition-colors"
-                    >
-                      CLOSE DETAILS
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
-
-        {/* Portfolio Grid */}
-        <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Portfolio Gallery Grid */}
+        <motion.div
+          layout
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
           <AnimatePresence mode="popLayout">
-            {filteredItems.map((item) => (
+            {filteredItems.map((item, idx) => (
               <motion.div
                 key={item.id}
                 layout
-                initial={{ scale: 0.8, opacity: 0 }}
+                initial={{ scale: 0.92, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
-                exit={{ scale: 0.8, opacity: 0 }}
-                transition={{ duration: 0.35 }}
-                onClick={() => handleItemClick(item)}
-                className="relative group aspect-[4/3] overflow-hidden bg-gray-100 cursor-pointer"
+                exit={{ scale: 0.92, opacity: 0 }}
+                transition={{ duration: 0.25 }}
+                onClick={() => setLightboxIndex(idx)}
+                className="relative group aspect-[4/3] rounded-2xl overflow-hidden bg-gray-100 cursor-pointer shadow-sm border border-gray-200/80"
               >
-                {/* Image */}
                 <Image
                   src={item.image}
                   alt={item.title}
                   fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
 
                 {/* Hover Overlay */}
-                <div className="absolute inset-0 bg-[#121417]/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-between p-6 text-white">
-                  <div className="text-right">
-                    <span className="inline-block px-2.5 py-1 bg-[#F5B82E] text-black font-oswald text-[10px] uppercase font-bold tracking-widest">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#121417]/95 via-[#121417]/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-between p-5 text-white">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="inline-block px-2.5 py-1 rounded-full bg-[#F5B82E] text-black font-oswald text-[10px] uppercase font-bold tracking-widest">
                       {item.category}
                     </span>
+                    <div className="w-8 h-8 rounded-full bg-white/15 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white">
+                      <Search size={14} />
+                    </div>
                   </div>
 
                   <div>
-                    <h4 className="font-oswald font-bold text-xl uppercase tracking-wider mb-1 text-[#F5B82E]">
+                    <h4 className="font-oswald font-bold text-lg uppercase tracking-wider text-[#F5B82E] leading-tight">
                       {item.title}
                     </h4>
-                    <p className="font-roboto text-xs text-gray-300">
+                    <p className="font-roboto text-xs text-gray-200 mt-1 line-clamp-2">
                       {item.subtitle}
                     </p>
-                  </div>
-
-                  {/* Icon Action Badge */}
-                  <div className="flex items-center space-x-2">
-                    <div className="w-9 h-9 rounded-full border border-white/30 flex items-center justify-center text-white group-hover:border-[#F5B82E] group-hover:text-[#F5B82E] transition-colors">
-                      {item.category === "SLIDE UP" && <Plus size={18} />}
-                      {item.category === "LIGHT BOX" && <Search size={18} />}
-                      {item.category === "VIDEO" && <Play size={18} />}
-                      {item.category === "SEPERATE PAGE" && <ExternalLink size={18} />}
-                    </div>
                   </div>
                 </div>
               </motion.div>
@@ -269,69 +254,86 @@ export default function WorkSection() {
         </motion.div>
       </div>
 
-      {/* Lightbox Modal */}
+      {/* Full-Screen Lightbox Modal with Descriptive Caption & Prev/Next */}
       <AnimatePresence>
-        {lightboxImage && (
+        {activeLightboxItem && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4"
-            onClick={() => setLightboxImage(null)}
+            className="fixed inset-0 z-50 bg-black/92 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
+            onClick={() => setLightboxIndex(null)}
           >
             <motion.div
-              initial={{ scale: 0.9 }}
+              initial={{ scale: 0.94 }}
               animate={{ scale: 1 }}
-              exit={{ scale: 0.9 }}
-              className="relative max-w-4xl max-h-[90vh] w-full h-full flex items-center justify-center"
+              exit={{ scale: 0.94 }}
+              className="relative max-w-5xl w-full bg-[#16191F] rounded-2xl border border-white/15 overflow-hidden shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             >
-              <Image
-                src={lightboxImage}
-                alt="Lightbox View"
-                fill
-                className="object-contain"
-              />
+              {/* Close Button */}
               <button
-                onClick={() => setLightboxImage(null)}
-                className="absolute top-4 right-4 p-2 bg-black/50 text-white rounded-full hover:text-[#F5B82E]"
+                type="button"
+                onClick={() => setLightboxIndex(null)}
+                aria-label="Close lightbox"
+                className="absolute top-3 right-3 z-20 p-2 bg-black/60 hover:bg-[#F5B82E] text-white hover:text-black rounded-full transition-colors cursor-pointer"
               >
-                <X size={28} />
+                <X size={22} />
               </button>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
 
-      {/* Video Modal */}
-      <AnimatePresence>
-        {videoModalUrl && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4"
-            onClick={() => setVideoModalUrl(null)}
-          >
-            <motion.div
-              initial={{ scale: 0.9 }}
-              animate={{ scale: 1 }}
-              exit={{ scale: 0.9 }}
-              className="relative max-w-3xl w-full aspect-video bg-black"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <iframe
-                src={videoModalUrl}
-                className="w-full h-full"
-                allow="autoplay; encrypted-media"
-                allowFullScreen
-              />
-              <button
-                onClick={() => setVideoModalUrl(null)}
-                className="absolute -top-10 right-0 text-white hover:text-[#F5B82E]"
-              >
-                <X size={28} />
-              </button>
+              {/* Image Viewport */}
+              <div className="relative w-full h-[55vh] sm:h-[65vh] bg-black">
+                <Image
+                  src={activeLightboxItem.image}
+                  alt={activeLightboxItem.title}
+                  fill
+                  sizes="90vw"
+                  className="object-contain"
+                />
+
+                {/* Prev / Next Arrows */}
+                <button
+                  type="button"
+                  onClick={handlePrevLightbox}
+                  aria-label="Previous project photo"
+                  className="absolute left-3 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-black/60 hover:bg-[#F5B82E] text-white hover:text-black border border-white/20 transition-colors cursor-pointer"
+                >
+                  <ChevronLeft size={20} />
+                </button>
+                <button
+                  type="button"
+                  onClick={handleNextLightbox}
+                  aria-label="Next project photo"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-black/60 hover:bg-[#F5B82E] text-white hover:text-black border border-white/20 transition-colors cursor-pointer"
+                >
+                  <ChevronRight size={20} />
+                </button>
+              </div>
+
+              {/* Descriptive Caption Footer */}
+              <div className="p-5 sm:p-6 border-t border-white/10 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <div className="flex flex-wrap items-center gap-2 mb-1.5">
+                    <span className="px-2.5 py-0.5 rounded-full bg-[#F5B82E] text-black font-oswald text-[10px] uppercase font-bold tracking-widest">
+                      {activeLightboxItem.category}
+                    </span>
+                    <span className="inline-flex items-center gap-1 text-xs font-roboto text-gray-400">
+                      <MapPin size={12} className="text-[#F5B82E]" />
+                      {activeLightboxItem.location}
+                    </span>
+                  </div>
+                  <h3 className="font-oswald text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">
+                    {activeLightboxItem.title}
+                  </h3>
+                  <p className="font-roboto text-xs sm:text-sm text-gray-300 mt-1">
+                    {activeLightboxItem.description}
+                  </p>
+                </div>
+
+                <div className="font-oswald text-xs text-gray-400 uppercase tracking-widest flex-shrink-0">
+                  {(lightboxIndex ?? 0) + 1} / {filteredItems.length}
+                </div>
+              </div>
             </motion.div>
           </motion.div>
         )}
