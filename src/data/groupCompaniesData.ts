@@ -54,8 +54,7 @@ export const groupCompanies: GroupCompany[] = [
     logo: "/logos/signage-group-yellow-cropped.png",
     color: "#F5B82E",
     accentBg: "from-[#F5B82E]/20 to-[#F5B82E]/5",
-    heroImage:
-      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/projects/signage-india/si_p11_1.jpg",
     summary:
       "The flagship engineering and fabrication powerhouse of The Signage Group. Specializing in massive architectural sky signs, highway cantilevers, international sporting stadium overlays, and BIM-integrated wayfinding across India.",
     overview:
@@ -111,21 +110,21 @@ export const groupCompanies: GroupCompany[] = [
         client: "CWG Organising Committee",
         location: "12 Stadium Venues, New Delhi",
         highlight: "Turnkey delivery of 14,000+ venue signs, entrance arches & media tribunes with zero delays.",
-        image: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/showcase-batch/sports-1.jpg",
       },
       {
         title: "Buddh International F1 Circuit Signage",
         client: "Formula 1 Grand Prix India",
         location: "Greater Noida, UP",
         highlight: "High-speed FIA trackside retroreflective markers, paddock club wayfinding & pit-lane pylons.",
-        image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/showcase-batch/BIC_PADDOCK_MGS.jpg",
       },
       {
         title: "Pan-India Banking Network Rebrand",
         client: "State Bank & Private Banking Consortium",
         location: "1,200 Branches Nationwide",
         highlight: "Delivered 1,200 illuminated facade fascias across 22 states in a synchronized 90-day rollout.",
-        image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p13_1.jpg",
       },
     ],
     leadership: {
@@ -146,8 +145,7 @@ export const groupCompanies: GroupCompany[] = [
     logo: "/logos/promocare.png",
     color: "#2563EB",
     accentBg: "from-[#2563EB]/20 to-[#10B981]/10",
-    heroImage:
-      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/projects/signage-india/si_p8_1.jpg",
     summary:
       "The dedicated asset maintenance, illumination health, and nationwide emergency restoration division. Guaranteeing 99.4% visual uptime for critical corporate facades, retail chains, and highway pylons across 28 states.",
     overview:
@@ -203,21 +201,21 @@ export const groupCompanies: GroupCompany[] = [
         client: "Maruti Suzuki India Ltd.",
         location: "450+ Dealerships Across 14 States",
         highlight: "Maintained 99.7% illumination uptime and semi-annual structural audits across all northern dealerships.",
-        image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p8_1.jpg",
       },
       {
         title: "Cyclone Biparjoy Coastal Signage Restoration",
         client: "Petroleum & Telecom Infrastructure Consortium",
         location: "Gujarat & Western Coastal Highway Belt",
         highlight: "Mobilized 6 rapid-response teams within 24 hours to reinforce and restore 120+ damaged highway pylons.",
-        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/cwg-bus-wrap.jpg",
       },
       {
         title: "National Airport Wayfinding Maintenance",
         client: "AAI & Private International Airport Consortium",
         location: "Delhi, Mumbai & Hyderabad Terminals",
         highlight: "Continuous preventative care and night-shift driver replacements for over 3,000 indoor & airfield signs.",
-        image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/glimpse/glimpse_p6_2.jpg",
       },
     ],
     leadership: {
@@ -239,8 +237,7 @@ export const groupCompanies: GroupCompany[] = [
     isSvg: true,
     color: "#FF5722",
     accentBg: "from-[#FF5722]/20 to-[#F5B82E]/10",
-    heroImage:
-      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/projects/signage-india/si_p4_1.jpg",
     summary:
       "The dedicated commercial joinery, store fixture manufacturing, and retail rollout arm. Creating high-impact shop-in-shops, luxury boutique interiors, POS gondolas, and modular retail displays nationwide.",
     overview:
@@ -296,21 +293,21 @@ export const groupCompanies: GroupCompany[] = [
         client: "Samsung India Electronics",
         location: "180 Flagship Stores Across Metros",
         highlight: "Fabricated high-gloss acrylic demonstration tables, device display pods, and illuminated brand backdrops.",
-        image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p5_1.jpg",
       },
       {
         title: "Nestlé KitKat & Maggi Modern Trade POP Rollout",
         client: "Nestlé India Ltd.",
         location: "5,000 Supermarkets & Hypermarkets",
         highlight: "Designed, batch-manufactured and dispatched 5,000 heavy-duty corrugated and metal floor displays in 45 days.",
-        image: "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p20_1.jpg",
       },
       {
         title: "Titan Eyeplus Boutique Store Rollouts",
         client: "Titan Company Ltd.",
         location: "95 Outlets Across North & West India",
         highlight: "Engineered ultra-clear optical display cabinetry with specialized anti-reflective glass and micro-LED lighting.",
-        image: "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p10_1.jpg",
       },
     ],
     leadership: {
@@ -332,8 +329,7 @@ export const groupCompanies: GroupCompany[] = [
     isSvg: true,
     color: "#0066FF",
     accentBg: "from-[#00D2FF]/20 to-[#0066FF]/10",
-    heroImage:
-      "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/projects/showcase-batch/IMG_6818.JPG",
     summary:
       "The high-tech electronics, IoT sensor, and dynamic LED engineering division. Revolutionizing signs with smart ambient dimming, solar-hybrid energy storage, remote thermal health diagnostics, and transparent LED video mesh.",
     overview:
@@ -389,21 +385,21 @@ export const groupCompanies: GroupCompany[] = [
         client: "DLF CyberCity Developers",
         location: "Gurugram Commercial Belt",
         highlight: "Deployed 24 solar-hybrid pylons with dynamic LED occupancy status and automated ambient dusk dimming.",
-        image: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p21_1.jpg",
       },
       {
         title: "Major Metro Terminal Transparent LED Curtain",
         client: "Delhi Metro Rail Corporation",
         location: "Major Transit Interchange",
         highlight: "Installed a 120 sq.m curved transparent LED mesh facade with 72% see-through clarity for passenger transit info.",
-        image: "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p21_2.jpg",
       },
       {
         title: "Bank HQ Zero-Carbon Illuminated Skyline Sign",
         client: "Leading National Private Bank",
         location: "BKC Financial District, Mumbai",
         highlight: "Engineered ultra-efficient low-voltage sky sign consuming only 1.2 kW, powered by rooftop solar tie-in.",
-        image: "https://images.unsplash.com/photo-1477959858617-67f30bc75b82?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p18_2.jpg",
       },
     ],
     leadership: {
@@ -425,8 +421,7 @@ export const groupCompanies: GroupCompany[] = [
     isSvg: true,
     color: "#D4AF37",
     accentBg: "from-[#D4AF37]/20 to-[#8C6D23]/10",
-    heroImage:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/projects/glimpse/glimpse_p7_3.jpg",
     summary:
       "The specialized architectural envelope, solid metal cladding, and perforated facade division. Transforming mundane commercial structures into iconic sculptural landmarks with advanced rainscreen systems and acoustic envelopes.",
     overview:
@@ -482,21 +477,21 @@ export const groupCompanies: GroupCompany[] = [
         client: "Luxury 5-Star Hotel Group",
         location: "IGI Airport Aerocity, New Delhi",
         highlight: "Engineered 45,000 sq.ft of champagne-gold anodized solid aluminum rainscreen cladding with seamless signage integration.",
-        image: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/gallery-batch/DSCN0833.JPG",
       },
       {
         title: "IT SEZ Monumental Perforated Entry Portal",
         client: "Embassy TechVillage",
         location: "Bengaluru Tech Corridor",
         highlight: "Fabricated a 28-meter high geometric perforated copper-composite entrance archway with interior LED illumination.",
-        image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p6_2.jpg",
       },
       {
         title: "Metro Interchange Exterior Envelope",
         client: "Urban Rapid Transit Authority",
         location: "Kolkata East-West Metro",
         highlight: "Supplied Class-A2 fire-resistant exterior cladding panels for 4 elevated station concourse envelopes.",
-        image: "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p11_2.jpg",
       },
     ],
     leadership: {
@@ -518,8 +513,7 @@ export const groupCompanies: GroupCompany[] = [
     isSvg: true,
     color: "#EAB308",
     accentBg: "from-[#EAB308]/20 to-[#374151]/10",
-    heroImage:
-      "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/projects/signage-india/si_p14_1.jpg",
     summary:
       "The advanced industrial robotics, 6-axis robotic welding, automated channel letter bending, and 12kW fiber laser center. The technological backbone delivering 0.05mm fabrication tolerances for the entire group.",
     overview:
@@ -575,21 +569,21 @@ export const groupCompanies: GroupCompany[] = [
         client: "National High Speed Rail Corporation",
         location: "Mumbai - Ahmedabad Corridor",
         highlight: "Robotic welding of 80 heavy structural overhead sign gantries certified to withstand severe seismic and wind loads.",
-        image: "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p14_1.jpg",
       },
       {
         title: "Hypermarket Chain 10,000-Letter Automated Run",
         client: "National Hypermarket Chain",
         location: "Pan-India Retail Outlets",
         highlight: "Produced 10,000 rimless liquid-acrylic channel letters within 21 days utilizing unmanned night runs.",
-        image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p14_3.jpg",
       },
       {
         title: "International Airport Monumental Brass Emblems",
         client: "Bengaluru International Airport",
         location: "Terminal 2 Luxury Lounges",
         highlight: "Precision fiber-laser cutting of 6mm mirror-polished architectural brass emblems with 0.05mm tolerances.",
-        image: "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=800&q=80",
+        image: "/projects/signage-india/si_p15_1.jpg",
       },
     ],
     leadership: {
