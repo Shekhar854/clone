@@ -88,13 +88,13 @@ export default function ContactSection() {
         className="absolute inset-0 z-0 h-[125%] -top-[12%]"
       >
         <Image
-          src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=80"
-          alt="Signage Group Contact Background"
+          src="/projects/showcase-batch/BIC_PADDOCK_MGS.jpg"
+          alt="Signage Group Buddh International Circuit Grandstand & Paddock Execution"
           fill
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-black/85" />
+        <div className="absolute inset-0 bg-black/78" />
       </motion.div>
 
       {/* Main Content */}
