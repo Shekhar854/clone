@@ -138,6 +138,49 @@ export default function ClientsPageContent() {
         </div>
       </section>
 
+      {/* Marquee Sports & Event Credentials from Company Profile */}
+      <section className="py-14 bg-white border-t border-stone-200/80">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-wrap items-baseline justify-between gap-2 pb-3 mb-6 border-b border-stone-200">
+            <div>
+              <h2 className="font-oswald text-lg sm:text-xl font-bold text-[#121417] tracking-wide">
+                Mega-Events &amp; Tournament Credentials
+              </h2>
+              <p className="font-roboto text-xs text-gray-500 mt-0.5">
+                Official venue look &amp; feel, perimeter branding, and 3M preferred media execution across international &amp; national championships
+              </p>
+            </div>
+            <span className="font-oswald text-[11px] uppercase tracking-widest text-gray-500 font-bold">
+              12+ TOURNAMENTS
+            </span>
+          </div>
+
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              "Delhi 2010 XIX Commonwealth Games",
+              "Hero Honda FIH Hockey World Cup",
+              "IPL Twenty20 & RCB Stadium Branding",
+              "ICC Champions Trophy India",
+              "Airtel Champions League T20",
+              "Chennai Open Tennis Championships",
+              "Avantha Masters Golf",
+              "Johnnie Walker Classic Golf",
+              "8th Maruti Suzuki Raid De Himalaya",
+              "Kick-Off Goa (Airtel / IMG)",
+              "Special Olympics",
+              "Maggi Minithon (Nestlé India)",
+            ].map((event) => (
+              <span
+                key={event}
+                className="px-4 py-2 rounded-full bg-[#FAF8F3] border border-stone-200 font-oswald text-xs uppercase tracking-wider font-semibold text-[#121417] hover:border-[#F5B82E] hover:bg-[#F5B82E]/15 transition-colors"
+              >
+                {event}
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Bottom CTA Band */}
       <section className="py-16 bg-gradient-to-r from-[#F5B82E] via-[#F3B01E] to-[#E5A413] text-black text-center">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
