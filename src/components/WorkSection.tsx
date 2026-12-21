@@ -22,6 +22,7 @@ interface PortfolioItem {
   location: string;
   description: string;
   featured?: boolean;
+  objectPosition?: string;
 }
 
 const portfolioItems: PortfolioItem[] = [
@@ -686,6 +687,137 @@ const portfolioItems: PortfolioItem[] = [
     description:
       "Portable steel-base teardrop feather flag banner engineered for outdoor brand activations and stadium fan zones.",
   },
+  {
+    id: "bic-paddock-grandstand-panorama",
+    title: "BUDDH INTERNATIONAL CIRCUIT — PADDOCK & STAND",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Panoramic Grandstand Roof & Paddock Tower Branding",
+    image: "/projects/showcase-batch/BIC_PADDOCK_MGS.jpg",
+    location: "Greater Noida, Uttar Pradesh",
+    description:
+      "Full architectural branding of the iconic wave-roof grandstand and multi-storey Formula 1 race control & paddock tower.",
+  },
+  {
+    id: "qatar-exxonmobil-tennis-mural",
+    title: "QATAR EXXONMOBIL OPEN — STADIUM MURAL",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Super-Wide Outdoor Tennis Venue Graphic Wall",
+    image: "/projects/showcase-batch/IMG_1811.JPG",
+    location: "Khalifa International Tennis Complex, Doha",
+    description:
+      "High-resolution panoramic athlete mural and tournament entrance fascia engineered for UV weather resistance.",
+  },
+  {
+    id: "adidas-goalkeeper-bridge-arch",
+    title: "ADIDAS — OVERSIZED GOALKEEPER BRIDGE ARCH",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Monumental Structural Highway Overpass Installation",
+    image: "/projects/showcase-batch/soccer-bridge.jpg",
+    location: "International Football Activation",
+    description:
+      "Custom-engineered monumental steel truss & large-format vinyl bridge arch spanning an active multi-lane expressway.",
+  },
+  {
+    id: "cwg-dhyan-chand-pylon",
+    title: "CWG 2010 — MAJOR DHYAN CHAND STADIUM PYLON",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Custom Stainless Steel & Acrylic Venue Monolith",
+    image: "/projects/showcase-batch/sports-1.jpg",
+    location: "Major Dhyan Chand National Stadium, New Delhi",
+    description:
+      "Signature brushed stainless-steel architectural wayfinding monolith with bilingual athlete & official directional panels.",
+    objectPosition: "object-top",
+  },
+  {
+    id: "cwg-stadium-boulevard-totems",
+    title: "CWG 2010 — STADIUM BOULEVARD WAYFINDING",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Parking, VIP & Accreditation Directional Monolith",
+    image: "/projects/showcase-batch/sports-2.jpg",
+    location: "New Delhi Games Precinct",
+    description:
+      "Coordinated external stadium boulevard wayfinding totems guiding VVIP, family, and media traffic flows.",
+  },
+  {
+    id: "nissan-spg-dealership-fascia",
+    title: "NISSAN SPG — AUTOMOTIVE DEALERSHIP FASCIA",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "3D Channel Letters, ACP Cladding & Entry Portal",
+    image: "/projects/showcase-batch/DSC00035.JPG",
+    location: "Automotive Retail Network",
+    description:
+      "Turnkey automotive dealership exterior branding featuring dimensional Nissan emblem, ACP facade, and launch arch.",
+  },
+  {
+    id: "yamuna-expressway-toll-fascia",
+    title: "YAMUNA EXPRESSWAY — GOLDEN MILES FASCIA",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Toll Administration Building Illuminated Fascia",
+    image: "/projects/showcase-batch/100_3099.JPG",
+    location: "Yamuna Expressway (165 Km Corridor)",
+    description:
+      "Large-format illuminated architectural fascia for Jaypee Infratech along the 165-km access-controlled expressway.",
+  },
+  {
+    id: "yamuna-expressway-go-slow-sign",
+    title: "YAMUNA EXPRESSWAY — REGULATORY DIVERSION SIGN",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "IRC-Compliant High-Intensity Retro-Reflective Sign",
+    image: "/projects/showcase-batch/100_3108.JPG",
+    location: "Yamuna Expressway Corridor",
+    description:
+      "IRC-compliant structural steel pole-mounted 'Go Slow — Diversion 2 km Ahead' safety sign with Type IV/XI sheeting.",
+  },
+  {
+    id: "highway-masala-diamond-sign",
+    title: "HIGHWAY MASALA — EXPRESSWAY WAYSIDE SIGN",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Custom Cut-Out Diamond Pylon along Expressway",
+    image: "/projects/showcase-batch/20140530_152936.JPG",
+    location: "Expressway Wayside Amenity",
+    description:
+      "Custom-fabricated diamond wayside sign with 3D dimensional lettering installed beside expressway crash barriers.",
+  },
+  {
+    id: "signage-group-b6-expo-booth",
+    title: "SIGNAGE GROUP — B6 TRADE EXPO PAVILION",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Turnkey Exhibition Stall, Inflatables & Feather Flags",
+    image: "/projects/showcase-batch/20150726_154021.JPG",
+    location: "National Brand & Retail Expo",
+    description:
+      "High-traffic exhibition booth showcasing illuminated signage, pneumatic columns, Lexus/EA displays, and feather flags.",
+  },
+  {
+    id: "signage-group-process-pavilion",
+    title: "SIGNAGE GROUP — 4-STAGE EXECUTION PAVILION",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Interactive Brand Wall & Modular Demo Counters",
+    image: "/projects/showcase-batch/IMG-20160804-WA0020.jpg",
+    location: "Corporate Signage & Retail Summit",
+    description:
+      "Modular exhibition pavilion highlighting Signage Group's Define/Design, Translate/Estimate, Prototype/Produce, and Install/Monitor workflow.",
+  },
+  {
+    id: "signage-group-vr-kiosk-showcase",
+    title: "SIGNAGE GROUP — INTERACTIVE VR & KIOSK LAB",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Digital Experience Kiosks & 3D Prototyping Display",
+    image: "/projects/showcase-batch/IMG_6818.JPG",
+    location: "Interactive Technologies Showcase",
+    description:
+      "Custom digital experience kiosk featuring VR headsets, interactive projection demos, and backlit 3D graphic panels.",
+  },
+  {
+    id: "monster-lays-branded-lounge-pop",
+    title: "MONSTER ENERGY & LAY'S — BRANDED POP LOUNGE",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Custom Branded Seating, Ottomans & Retail POP",
+    image: "/projects/showcase-batch/IMG_6821.JPG",
+    location: "Retail & Interactive Experience Zone",
+    description:
+      "Custom-upholstered branded lounge chairs, cylindrical ottomans, and interactive media display walls for FMCG & beverage brands.",
+  },
 ];
 
 const filterCategories: FilterType[] = [
@@ -788,7 +920,9 @@ export default function WorkSection() {
                       : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   }
                   className={`object-cover transition-transform duration-500 group-hover:scale-105 ${
-                    item.featured ? "object-[center_20%]" : ""
+                    item.featured
+                      ? "object-[center_20%]"
+                      : item.objectPosition || ""
                   }`}
                 />
 

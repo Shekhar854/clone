@@ -38,20 +38,20 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     badge: "Consultancy & Design",
     galleryImages: [
       {
-        url: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80",
-        caption: "Architectural Signage Blueprinting & 3D Prototyping",
+        url: "/projects/gallery-batch/highway-masala-design-2.jpg",
+        caption: "CAD Engineering, Foundation Detailing & 12m Pylon Blueprinting",
       },
       {
-        url: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
-        caption: "CAD/BIM Engineering & Structural Stress Analysis",
+        url: "/projects/showcase-batch/IMG-20160804-WA0020.jpg",
+        caption: "4-Stage Execution Showcase — Define, Translate, Prototype & Install",
       },
       {
-        url: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
-        caption: "Corporate Headquarters Wayfinding Strategy",
+        url: "/projects/showcase-batch/IMG_6818.JPG",
+        caption: "Interactive VR Prototyping & Digital Concept Mockups",
       },
       {
-        url: "https://images.unsplash.com/photo-1542744094-3a317272018a?auto=format&fit=crop&w=800&q=80",
-        caption: "Multi-Location National Feasibility Audits",
+        url: "/projects/showcase-batch/20150726_154021.JPG",
+        caption: "Pan-India Rollout Strategy & Turnkey Exhibition Consultancy",
       },
     ],
     subcategories: [
@@ -130,12 +130,12 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
         caption: "Multi-Lingual Interior Directional Totems at Stadium Concourses (Gate 4 & 5)",
       },
       {
-        url: "https://images.unsplash.com/photo-1541888946425-d0fbb186156f?auto=format&fit=crop&w=800&q=80",
-        caption: "Precision Stainless Steel Totem Pylons",
+        url: "/projects/showcase-batch/sports-2.jpg",
+        caption: "Delhi 2010 CWG Major Dhyan Chand Stadium Boulevard Wayfinding Totem",
       },
       {
-        url: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80",
-        caption: "Corporate Reception Desks & 3D Backlit Letters",
+        url: "/projects/showcase-batch/DSC00035.JPG",
+        caption: "Nissan SPG Automotive Dealership Architectural Fascia & Entry Portal",
       },
     ],
     subcategories: [
@@ -240,16 +240,16 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
         caption: "Overhead Highway Gantry Directional Signage at Exit-3, Yamuna Expressway",
       },
       {
-        url: "/projects/IMG_20140528_145032.jpg",
-        caption: "Multi-Lane Overhead Highway Gantry Structure over Yamuna Expressway",
+        url: "/projects/showcase-batch/100_3108.JPG",
+        caption: "Retro-Reflective Regulatory Diversion Signage — Yamuna Expressway",
       },
       {
-        url: "/projects/100_3163.JPG",
-        caption: "Jewar Toll Plaza Branding & Jaypee Infratech Expressway Entry Signage",
+        url: "/projects/showcase-batch/100_3099.JPG",
+        caption: "Yamuna Expressway Toll Plaza Building Fascia — Jaypee Infratech",
       },
       {
-        url: "/projects/FOP-Mounting-Pics.JPG",
-        caption: "Heavy Structural Mounting of Highway Billboards & Gantry Frameworks",
+        url: "/projects/showcase-batch/20140530_152936.JPG",
+        caption: "Highway Masala Diamond Expressway Wayfinding Marker",
       },
     ],
     subcategories: [
@@ -350,20 +350,20 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     badge: "Official Tournament Partner",
     galleryImages: [
       {
-        url: "/projects/DSCN0819.JPG",
-        caption: "Arab Games Indoor Arena Panoramic Floor Branding & Venue Graphics",
+        url: "/projects/showcase-batch/BIC_PADDOCK_MGS.jpg",
+        caption: "Buddh International Circuit — Main Grandstand & Paddock Tower Branding",
+      },
+      {
+        url: "/projects/showcase-batch/IMG_1811.JPG",
+        caption: "Qatar ExxonMobil Open — Panoramic Stadium Perimeter Mural",
       },
       {
         url: "/projects/Sports_Hockey_WC.jpg",
         caption: "FIH Hockey World Cup Illuminated Scoreboards & Tier Advertising",
       },
       {
-        url: "/projects/SDC11952.JPG",
-        caption: "Delhi 2010 Commonwealth Games / FIH World Cup Full Pitch Perimeter Boards",
-      },
-      {
-        url: "/projects/IMG_20131201_065452.jpg",
-        caption: "JK Tyre National Racing Championship Podium & Trackside Branding",
+        url: "/projects/showcase-batch/soccer-bridge.jpg",
+        caption: "Oversized 3D Football Goalkeeper Highway Bridge Arch Installation",
       },
     ],
     subcategories: [
@@ -465,20 +465,20 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     badge: "Retail Manufacturing",
     galleryImages: [
       {
-        url: "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
-        caption: "Custom POP Merchandising Displays & Modular End-Caps",
+        url: "/projects/showcase-batch/IMG_6821.JPG",
+        caption: "Monster Energy & Lay's Custom Branded Lounge Seating & POP Displays",
       },
       {
-        url: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80",
-        caption: "Turnkey Retail Store Build Out & Fixture Fabrication",
+        url: "/projects/showcase-batch/IMG_6818.JPG",
+        caption: "Interactive Digital VR Experience Kiosk & Modular Exhibition Counter",
       },
       {
-        url: "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80",
-        caption: "Architectural Woodworking, Cabinetry & Freestanding Shelving",
+        url: "/projects/showcase-batch/20150726_154021.JPG",
+        caption: "Turnkey Trade Expo Pavilion with Branded Inflatables & Feather Flags",
       },
       {
-        url: "https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d?auto=format&fit=crop&w=800&q=80",
-        caption: "Hospitality Counters, Food Bars & Commercial Cash Wraps",
+        url: "/projects/gallery-batch/IMG-20160807-WA0028.jpg",
+        caption: "Modular Retail Display Towers & Backlit Brand Fascia Systems",
       },
     ],
     subcategories: [
@@ -580,20 +580,20 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
     badge: "Super-Wide Digital Tech",
     galleryImages: [
       {
-        url: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-        caption: "Super-Wide 5-Meter Industrial UV Roll-to-Roll Printing",
+        url: "/projects/showcase-batch/IMG_1811.JPG",
+        caption: "Super-Wide Stadium Perimeter Graphic Mural — Qatar ExxonMobil Open",
       },
       {
-        url: "https://images.unsplash.com/photo-1542744094-3a317272018a?auto=format&fit=crop&w=800&q=80",
-        caption: "Mega Building Façade Wraps & Outdoor Billboards",
+        url: "/projects/showcase-batch/soccer-bridge.jpg",
+        caption: "Mega Structural Highway Bridge Graphic Cutout Installation",
       },
       {
-        url: "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80",
-        caption: "Retail Storefront Window Graphics & One-Way Vision Films",
+        url: "/projects/gallery-batch/DSCN0833.JPG",
+        caption: "Full-Height Architectural Glass Facade Wrap — Arab Games Doha",
       },
       {
-        url: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
-        caption: "Seamless Silicone Edge Graphic (SEG) Fabric Lightboxes",
+        url: "/projects/glimpse/glimpse_p1_2.jpg",
+        caption: "High-Elevation Grandstand Facade Checkered Graphic Installation",
       },
     ],
     subcategories: [
