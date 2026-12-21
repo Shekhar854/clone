@@ -7,6 +7,7 @@ import Image from "next/image";
 import dynamic from "next/dynamic";
 import SignageGroupLogo from "./SignageGroupLogo";
 import { whatWeDoCategories } from "@/data/whatWeDoData";
+import { allClientLogos } from "@/data/clientsData";
 
 const ExecutionLoopShowcase = dynamic(
   () => import("@/components/ExecutionLoopShowcase"),
@@ -191,25 +192,16 @@ const dropdownCategories: DropdownCategory[] = [
 ];
 
 const directNavLinks = [
-  { name: "Client", href: "/#section-clients" },
+  { name: "Client", href: "/clients" },
   { name: "Contact Us", href: "/#contact-section" },
 ];
 
-const attachedGroupLogos = [
-  { name: "Orbital", src: "/logos/orbital.png", width: 140, height: 32 },
-  { name: "Splash", src: "/logos/splash.png", width: 115, height: 36 },
-  { name: "Novaink", src: "/logos/novaink.png", width: 145, height: 36 },
-  { name: "PromoCare", src: "/logos/promocare.png", width: 140, height: 32 },
-];
-
-// Repeat 6 times (total 24 items) for a continuous, seamless infinite loop
+// Repeat 4 times for a continuous, seamless infinite loop
 const repeatedAttachedLogos = [
-  ...attachedGroupLogos,
-  ...attachedGroupLogos,
-  ...attachedGroupLogos,
-  ...attachedGroupLogos,
-  ...attachedGroupLogos,
-  ...attachedGroupLogos,
+  ...allClientLogos,
+  ...allClientLogos,
+  ...allClientLogos,
+  ...allClientLogos,
 ];
 
 const Certifications = [
@@ -912,9 +904,9 @@ export default function Header() {
                             <Image
                               src={logo.src}
                               alt={logo.name}
-                              width={logo.width}
-                              height={logo.height}
-                              className="h-6 sm:h-7 w-auto object-contain filter grayscale contrast-125 opacity-60 group-hover/item:grayscale-0 group-hover/item:opacity-100 group-hover/item:contrast-100 transition-all duration-300 drop-shadow-sm"
+                              width={120}
+                              height={36}
+                              className="h-6 sm:h-7 w-auto object-contain filter grayscale contrast-125 opacity-65 group-hover/item:grayscale-0 group-hover/item:opacity-100 group-hover/item:contrast-100 transition-all duration-300 drop-shadow-sm"
                             />
                           </div>
                           <span className="absolute -top-7 opacity-0 pointer-events-none group-hover/item:opacity-100 transition-all duration-200 text-[10px] font-oswald uppercase tracking-wider text-black bg-white px-2 py-0.5 rounded shadow-md border border-gray-100 whitespace-nowrap z-20">

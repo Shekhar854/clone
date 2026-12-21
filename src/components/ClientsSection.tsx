@@ -3,8 +3,10 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Image from "next/image";
+import Link from "next/link";
 import SectionTitle from "./SectionTitle";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
+import { allClientLogos } from "@/data/clientsData";
 
 const testimonials = [
   {
@@ -45,23 +47,12 @@ const testimonials = [
   },
 ];
 
-const marqueeLogos = [
-  { name: "Orbital", src: "/logos/orbital.png", width: 140, height: 32 },
-  { name: "Splash", src: "/logos/splash.png", width: 115, height: 36 },
-  { name: "Novaink", src: "/logos/novaink.png", width: 145, height: 36 },
-  { name: "PromoCare", src: "/logos/promocare.png", width: 140, height: 32 },
-  { name: "Start Retail", src: "/logos/start-retail.svg", width: 140, height: 36 },
-  { name: "Shock Innovation", src: "/logos/shock-innovation.svg", width: 150, height: 36 },
-  { name: "Asilo", src: "/logos/asilo.svg", width: 120, height: 36 },
-  { name: "Robotics", src: "/logos/robotics.svg", width: 135, height: 36 },
-];
-
 // Repeat 4 times (even number) for a seamless translateX(-50%) infinite loop
 const repeatedMarqueeLogos = [
-  ...marqueeLogos,
-  ...marqueeLogos,
-  ...marqueeLogos,
-  ...marqueeLogos,
+  ...allClientLogos,
+  ...allClientLogos,
+  ...allClientLogos,
+  ...allClientLogos,
 ];
 
 export default function ClientsSection() {
@@ -176,13 +167,13 @@ export default function ClientsSection() {
           </div>
         </div>
 
-        {/* Infinite Continuous Logo Loop (Replaces Black Strip) */}
+        {/* Infinite Continuous Client Logo Loop */}
         <div className="mt-16 bg-white rounded-2xl border border-gray-200/80 shadow-xs py-7 px-4 sm:px-8 overflow-hidden group">
           <div className="flex items-center justify-between mb-5 pb-3 border-b border-gray-100">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#F5B82E] animate-pulse" />
               <span className="font-oswald text-xs uppercase tracking-widest text-[#121417] font-bold">
-                Group &amp; Clients
+                Trusted Client Network
               </span>
             </div>
             <span className="text-[11px] font-roboto text-gray-400 hidden sm:inline">
@@ -198,19 +189,63 @@ export default function ClientsSection() {
             <div className="animate-header-marquee flex items-center">
               {repeatedMarqueeLogos.map((logo, idx) => (
                 <div
-                  key={`${logo.name}-${idx}`}
+                  key={`${logo.id}-${idx}`}
                   className="flex-shrink-0 px-7 sm:px-10 flex items-center justify-center"
                 >
                   <Image
                     src={logo.src}
                     alt={logo.name}
-                    width={logo.width}
-                    height={logo.height}
-                    className="h-7 sm:h-8 w-auto object-contain grayscale contrast-125 opacity-60 hover:grayscale-0 hover:opacity-100 hover:contrast-100 transition-all duration-300"
+                    width={130}
+                    height={40}
+                    className="h-8 sm:h-9 w-auto object-contain grayscale contrast-125 opacity-65 hover:grayscale-0 hover:opacity-100 hover:contrast-100 transition-all duration-300"
                   />
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+
+        {/* Dedicated All Client Logos Box on Home Page */}
+        <div className="mt-8 bg-[#FAF8F3] rounded-3xl border border-stone-200/90 p-6 sm:p-8 shadow-xs">
+          <div className="flex flex-wrap items-center justify-between gap-3 pb-4 mb-6 border-b border-stone-200">
+            <div>
+              <span className="font-oswald text-[11px] uppercase tracking-widest text-[#D99A16] font-bold block">
+                Our Valued Partners
+              </span>
+              <h3 className="font-oswald text-xl sm:text-2xl uppercase font-bold text-[#121417] tracking-wide">
+                Flagship Brands We Serve Across India
+              </h3>
+            </div>
+
+            <Link
+              href="/clients"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#121417] text-white hover:bg-[#F5B82E] hover:text-black font-oswald text-xs uppercase tracking-wider font-bold transition-all duration-300 shadow-sm"
+            >
+              <span>View All Clients by Sector</span>
+              <ArrowRight size={13} />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            {allClientLogos.map((brand) => (
+              <div
+                key={brand.id}
+                className="group bg-white rounded-2xl border border-stone-200/90 p-4 flex flex-col items-center justify-center h-28 hover:border-[#F5B82E] hover:shadow-md transition-all duration-300"
+              >
+                <div className="relative w-full h-14">
+                  <Image
+                    src={brand.src}
+                    alt={brand.name}
+                    fill
+                    sizes="(max-width: 640px) 45vw, 22vw"
+                    className="object-contain p-1 transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+                <span className="font-oswald text-[10px] uppercase tracking-wider text-gray-500 font-semibold mt-2 group-hover:text-[#121417] transition-colors">
+                  {brand.name}
+                </span>
+              </div>
+            ))}
           </div>
         </div>
       </div>
