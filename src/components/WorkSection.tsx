@@ -576,6 +576,116 @@ const portfolioItems: PortfolioItem[] = [
     description:
       "Large-scale school ground perimeter dressing, stage banners, and high-energy marathon start-finish branding.",
   },
+  {
+    id: "arab-games-doha-vip-facade",
+    title: "ARAB GAMES DOHA 2011 — VIP ENTRANCE",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Bilingual Architectural Glass Facade Wrap",
+    image: "/projects/gallery-batch/DSCN0833.JPG",
+    location: "Doha, Qatar",
+    description:
+      "Full-height bilingual VIP entrance facade wrap featuring custom die-cut sport pictograms and ceremonial entrance dressing.",
+  },
+  {
+    id: "fih-world-cup-hero-honda-board",
+    title: "HERO HONDA FIH WORLD CUP DELHI 2010",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Freestanding Pitchside Sponsor Board",
+    image: "/projects/gallery-batch/SDC11362.JPG",
+    location: "Major Dhyan Chand National Stadium, New Delhi",
+    description:
+      "Heavy-duty weighted freestanding pitchside perimeter board engineered for Hero Honda FIH Hockey World Cup Delhi 2010.",
+  },
+  {
+    id: "fih-hockey-broadcast-perimeter",
+    title: "FIH HOCKEY — BROADCAST PERIMETER BOARDS",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Sign-Age India & Official Sponsor Pitch Wrap",
+    image: "/projects/gallery-batch/DSCN0269.JPG",
+    location: "National Stadium, New Delhi",
+    description:
+      "Continuous camera-facing pitchside perimeter branding featuring Hero Honda, SAIL, Le Meridien, and Sign-Age India Pvt. Ltd.",
+  },
+  {
+    id: "signage-group-hockey-action",
+    title: "HOCKEY WORLD CUP — LIVE ARENA ACTION",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Sports Authority of India & Perimeter Signage",
+    image: "/projects/gallery-batch/Signage-Group-Hockey-Event.jpg",
+    location: "New Delhi",
+    description:
+      "Field-level broadcast perimeter signage and spectator gallery graphics executed for international hockey competition.",
+  },
+  {
+    id: "highway-masala-12m-pylon-cad",
+    title: "HIGHWAY MASALA — 12M ILLUMINATED PYLON",
+    category: "TRAFFIC & HIGHWAY SIGNAGE",
+    subtitle: "Structural Pole, RCC Foundation & 3D LED Letters",
+    image: "/projects/gallery-batch/highway-masala-design-2.jpg",
+    location: "Allahabad Vikas Pradhikaran",
+    description:
+      "Turnkey engineering drawing and fabrication of 12-meter structural steel highway pylon with reverse-illuminated 3D aluminium letters.",
+  },
+  {
+    id: "fedex-aviation-ground-fleet",
+    title: "FEDEX EXPRESS — AVIATION & GROUND FLEET",
+    category: "VEHICLE & TRANSIT FLEET",
+    subtitle: "Aircraft & Multi-Vehicle Commercial Fleet Livery",
+    image: "/projects/gallery-batch/fleet.jpg",
+    location: "Pan-India Logistics & Cargo Hubs",
+    description:
+      "Standardized high-durability commercial fleet graphics across Express, Freight, Ground, and Custom Critical transport units.",
+  },
+  {
+    id: "rca-curved-team-dugout",
+    title: "RAJASTHAN CRICKET ASSOCIATION — DUGOUT",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Custom Curved Steel & Acrylic Player Shelter",
+    image: "/projects/gallery-batch/DSC00323.JPG",
+    location: "Jaipur, Rajasthan",
+    description:
+      "Custom-engineered curved team dugout with branded side panels, ergonomic bucket seating, and overhead sponsor fascia.",
+  },
+  {
+    id: "signage-group-expo-pavilion",
+    title: "SIGNAGE GROUP — INTERACTIVE EXPO PAVILION",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Modular Exhibition Stall & Digital Display",
+    image: "/projects/gallery-batch/IMG-20160807-WA0028.jpg",
+    location: "National Trade Exhibition",
+    description:
+      "Turnkey exhibition pavilion featuring backlit fascia signage, product display towers, and interactive technology demo counters.",
+  },
+  {
+    id: "lions-football-feather-flag",
+    title: "LIONS FOOTBALL — FEATHER FLAG & A-FRAME",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Portable Sideline Teardrop Flag & Pop-Up Banner",
+    image: "/projects/gallery-batch/feather-flag-1.jpg",
+    location: "Football Matchday Sideline",
+    description:
+      "Wind-resistant dye-sublimated feather flag and horizontal pop-up A-frame sideline banner for field-side sports branding.",
+  },
+  {
+    id: "football-supporter-crowd-flags",
+    title: "STADIUM SUPPORTER FLAGS & CROWD BANNER",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Large-Format Fan Stand Banners & Match Flags",
+    image: "/projects/gallery-batch/football-supporter-flag.jpg",
+    location: "International Football Stadium",
+    description:
+      "High-impact oversized stadium terrace supporter banners and waving matchday flags engineered for television broadcasts.",
+  },
+  {
+    id: "vodafone-teardrop-feather-flag",
+    title: "VODAFONE — TEARDROP FEATHER STAND",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Weighted Base Outdoor Event Feather Flag",
+    image: "/projects/gallery-batch/IMG-20170217-WA0050.jpg",
+    location: "Retail & Outdoor Sports Activations",
+    description:
+      "Portable steel-base teardrop feather flag banner engineered for outdoor brand activations and stadium fan zones.",
+  },
 ];
 
 const filterCategories: FilterType[] = [
