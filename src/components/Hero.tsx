@@ -46,10 +46,10 @@ const heroSlides: HeroSlide[] = [
     headlineLine1: "Architectural &",
     headlineLine2: "Wayfinding Systems",
     tagline:
-      "Multi-lingual interior directional totems, stadium concourse navigation & commercial wayfinding.",
+      "High-spec outdoor architectural wayfinding totem structures at Buddh International Circuit (F1 Track) & stadiums.",
     ctaText: "Go To Wayfinding",
     ctaHref: "/what-we-do/architectural-signs-wayfinding",
-    image: "/projects/DSCN0845.JPG",
+    image: "/projects/IMG-20111103-00076.jpg",
     showLogosIntoButton: true,
   },
   {
@@ -57,10 +57,10 @@ const heroSlides: HeroSlide[] = [
     headlineLine1: "Inspiring Brand",
     headlineLine2: "Experiences",
     tagline:
-      "Motorsport trackside branding, podium structures & turnkey visual communication across 28 Indian states.",
+      "FIH Hockey World Cup, Commonwealth Games & motorsport trackside branding across 28 Indian states.",
     ctaText: "Go To Sports & Events",
     ctaHref: "/what-we-do/sports-events-branding",
-    image: "/projects/IMG_20131201_065452.jpg",
+    image: "/projects/Sports_Hockey_WC.jpg",
     showLogosIntoButton: true,
   },
 ];

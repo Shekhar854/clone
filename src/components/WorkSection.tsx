@@ -74,6 +74,46 @@ const portfolioItems: PortfolioItem[] = [
       "Precision-fabricated victory podium backdrop, sponsor branding boards, and pit-lane visual systems.",
   },
   {
+    id: "fih-hockey-wc",
+    title: "FIH HOCKEY WORLD CUP",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Illuminated Scoreboards & Tier Advertising",
+    image: "/projects/Sports_Hockey_WC.jpg",
+    location: "Major Dhyan Chand National Stadium",
+    description:
+      "High-stadium lighting execution featuring illuminated scoreboards and tier advertising for SAIL, Hero Honda, and ABN AMRO.",
+  },
+  {
+    id: "cwg-2010-pitch",
+    title: "DELHI 2010 COMMONWEALTH GAMES",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Full Pitch View & Field-of-Play Perimeter Boards",
+    image: "/projects/SDC11952.JPG",
+    location: "New Delhi",
+    description:
+      "Full pitch view from Delhi 2010 Commonwealth Games / FIH World Cup highlighting field-of-play perimeter boards.",
+  },
+  {
+    id: "nba-basketball-school",
+    title: "NBA BASKETBALL SCHOOL INDIA",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Branded Court & Event Backdrop",
+    image: "/projects/NBA-Basketball-IOT-School.jpg",
+    location: "India On Track Sports Complex",
+    description:
+      "Grassroots & school sports program branding for NBA Basketball School India On Track with custom court & backdrop graphics.",
+  },
+  {
+    id: "f1-wayfinding-totems",
+    title: "BUDDH INTERNATIONAL CIRCUIT TOTEMS",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "High-Spec Outdoor Architectural Wayfinding Totems",
+    image: "/projects/IMG-20111103-00076.jpg",
+    location: "Formula 1 Indian GP Track",
+    description:
+      "Premium outdoor architectural wayfinding totem structures installed at Buddh International Circuit for the Formula 1 Indian Grand Prix.",
+  },
+  {
     id: "concourse-totems",
     title: "MULTI-LINGUAL STADIUM TOTEMS",
     category: "ARCHITECTURAL & WAYFINDING",

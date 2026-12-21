@@ -118,16 +118,16 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       "SignAge Group supplies world class Signage and Way Finding systems to various Corporate buildings, Shops, Hospitals, clinics, Airports, Railway / bus stations, Hotels, Universities, Colleges, Shopping malls, Parking lots, Industrial zones, and Recreational & sports zones.\n\nThe applications are enormous and we go hand in hand with Architects, Builders, Marketing, and Procurement departments to deliver projects of international calibre with our in-house designing and consultancy team. Whether illuminated or non-illuminated, high-level sky signs or subtle tactile room markers, every piece is manufactured to precision tolerance.",
     additionalText:
       "Our architectural systems encompass Totems, Pylons, LED Channel Letters, Façade Signs, Welcome Portals, Reception Desks, Projecting Signs, Wall-Mounted Identifiers, Suspended directional grids, 3D Product Replicas, Augmented Reality integrations, Camcarpets, and experiential brand installations.",
-    image: "/projects/DSCN0845.JPG",
+    image: "/projects/IMG-20111103-00076.jpg",
     badge: "Flagship Division",
     galleryImages: [
       {
-        url: "/projects/DSCN0845.JPG",
-        caption: "Multi-Lingual Interior Directional Totems at Stadium Concourses (Gate 4 & 5)",
+        url: "/projects/IMG-20111103-00076.jpg",
+        caption: "Outdoor Architectural Wayfinding Totem Structures at Buddh International Circuit (F1 Track)",
       },
       {
-        url: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
-        caption: "High-Rise Sky Signs & Corporate Building Identification",
+        url: "/projects/DSCN0845.JPG",
+        caption: "Multi-Lingual Interior Directional Totems at Stadium Concourses (Gate 4 & 5)",
       },
       {
         url: "https://images.unsplash.com/photo-1541888946425-d0fbb186156f?auto=format&fit=crop&w=800&q=80",
@@ -354,12 +354,12 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
         caption: "Arab Games Indoor Arena Panoramic Floor Branding & Venue Graphics",
       },
       {
-        url: "/projects/DSCN0826.JPG",
-        caption: "Full-Court Arena Perspective with Perimeter LED & Tier Banners",
+        url: "/projects/Sports_Hockey_WC.jpg",
+        caption: "FIH Hockey World Cup Illuminated Scoreboards & Tier Advertising",
       },
       {
-        url: "/projects/DSCN0839.JPG",
-        caption: "Broadcast Entrance & Venue Look-and-Feel Graphics at Arab Games",
+        url: "/projects/SDC11952.JPG",
+        caption: "Delhi 2010 Commonwealth Games / FIH World Cup Full Pitch Perimeter Boards",
       },
       {
         url: "/projects/IMG_20131201_065452.jpg",
