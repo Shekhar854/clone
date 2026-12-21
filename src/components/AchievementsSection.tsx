@@ -100,12 +100,13 @@ export default function AchievementsSection() {
         className="absolute inset-0 z-0 h-[125%] -top-[12%]"
       >
         <Image
-          src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=2000&q=80"
-          alt="Signage Group Achievements Parallax"
+          src="/projects/DSCN0819.JPG"
+          alt="Signage Group International Arena Achievements"
           fill
-          className="object-cover object-center"
+          sizes="100vw"
+          className="object-cover object-center grayscale-[30%] contrast-110"
         />
-        <div className="absolute inset-0 bg-black/80" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#121417]/85 via-[#121417]/78 to-[#121417]/88" />
       </motion.div>
 
       {/* Main Content */}

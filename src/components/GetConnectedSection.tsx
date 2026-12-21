@@ -87,12 +87,13 @@ export default function GetConnectedSection() {
         className="absolute inset-0 z-0 h-[125%] -top-[12%]"
       >
         <Image
-          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=2000&q=80"
-          alt="Get Connected Parallax Background"
+          src="/projects/showcase-batch/IMG_6818.JPG"
+          alt="Signage Group Interactive Exhibition Showcase"
           fill
-          className="object-cover object-center"
+          sizes="100vw"
+          className="object-cover object-center grayscale-[40%] contrast-110"
         />
-        <div className="absolute inset-0 bg-black/85" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#121417]/88 via-[#121417]/82 to-[#121417]/90" />
       </motion.div>
 
       {/* Main Content */}

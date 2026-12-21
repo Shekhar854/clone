@@ -33,12 +33,13 @@ export default function QuoteBand() {
         className="absolute inset-0 z-0 h-[130%] -top-[15%]"
       >
         <Image
-          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=2000&q=80"
-          alt="Signage Group Parallax Background"
+          src="/projects/glimpse/glimpse_p1_2.jpg"
+          alt="Signage Group Grandstand Facade Engineering"
           fill
-          className="object-cover object-center"
+          sizes="100vw"
+          className="object-cover object-center grayscale-[35%] contrast-110"
         />
-        <div className="absolute inset-0 bg-black/75" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#121417]/82 via-[#121417]/75 to-[#121417]/85" />
       </motion.div>
 
       {/* Quote Content */}
