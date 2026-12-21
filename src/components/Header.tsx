@@ -40,6 +40,7 @@ interface DropdownCategory {
     title: string;
     subtitle: string;
     image: string;
+    flashImages?: string[];
     badge: string;
     link: string;
   };
@@ -64,8 +65,11 @@ const dropdownCategories: DropdownCategory[] = [
     featured: {
       title: "About Signage Group",
       subtitle: "Pioneering visual communication & large-format manufacturing Since 1981",
-      image:
-        "https://images.unsplash.com/photo-1773525912476-213bff96b8a4?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      image: "/logos/sg-flash-white.jpg",
+      flashImages: [
+        "/logos/sg-flash-white.jpg",
+        "/logos/sg-flash-yellow.jpg",
+      ],
       badge: "Since 1981",
       link: "/about",
     },
@@ -230,8 +234,16 @@ export default function Header() {
   );
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
+  const [flashIndex, setFlashIndex] = useState(0);
 
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setFlashIndex((prev) => (prev === 0 ? 1 : 0));
+    }, 1800);
+    return () => clearInterval(interval);
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -679,20 +691,75 @@ export default function Header() {
                         }
                         className="relative w-64 xl:w-72 h-[380px] rounded-2xl overflow-hidden group cursor-pointer flex-shrink-0 shadow-md bg-gray-900 block"
                       >
-                        <Image
-                          src={activeCategory.featured.image}
-                          alt={activeCategory.featured.title}
-                          fill
-                          sizes="(max-width: 1280px) 256px, 288px"
-                          className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
-                        />
+                        {activeCategory.featured.flashImages ? (
+                          <div className="absolute inset-0">
+                            {activeCategory.featured.flashImages.map(
+                              (imgSrc, idx) => {
+                                const isActive =
+                                  flashIndex %
+                                    activeCategory.featured.flashImages!
+                                      .length ===
+                                  idx;
+                                return (
+                                  <motion.div
+                                    key={imgSrc}
+                                    initial={false}
+                                    animate={{
+                                      opacity: isActive ? 1 : 0,
+                                      scale: isActive ? 1.02 : 0.98,
+                                    }}
+                                    transition={{
+                                      duration: 0.75,
+                                      ease: "easeInOut",
+                                    }}
+                                    className={`absolute inset-0 flex items-center justify-center ${
+                                      idx === 0
+                                        ? "bg-white"
+                                        : "bg-[#FDB913]"
+                                    }`}
+                                  >
+                                    <div className="relative w-full h-56 -mt-8 transition-transform duration-700 ease-out group-hover:scale-108">
+                                      <Image
+                                        src={imgSrc}
+                                        alt={activeCategory.featured.title}
+                                        fill
+                                        sizes="(max-width: 1280px) 256px, 288px"
+                                        className="object-contain p-3"
+                                      />
+                                    </div>
+                                  </motion.div>
+                                );
+                              }
+                            )}
+                          </div>
+                        ) : (
+                          <Image
+                            src={activeCategory.featured.image}
+                            alt={activeCategory.featured.title}
+                            fill
+                            sizes="(max-width: 1280px) 256px, 288px"
+                            className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+                          />
+                        )}
 
                         {/* Gradient Overlay */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/10" />
+                        <div
+                          className={`absolute inset-0 ${
+                            activeCategory.featured.flashImages
+                              ? "bg-gradient-to-t from-black/95 via-black/30 to-transparent"
+                              : "bg-gradient-to-t from-black/90 via-black/35 to-black/10"
+                          }`}
+                        />
 
                         {/* Top Badge */}
                         <div className="absolute top-4 left-4">
-                          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-oswald uppercase tracking-widest text-white border border-white/25">
+                          <span
+                            className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full backdrop-blur-md text-[10px] font-oswald uppercase tracking-widest text-white border ${
+                              activeCategory.featured.flashImages
+                                ? "bg-black/75 border-black/20"
+                                : "bg-white/20 border-white/25"
+                            }`}
+                          >
                             <Sparkles size={11} className="text-[#F5B82E]" />
                             {activeCategory.featured.badge}
                           </span>
