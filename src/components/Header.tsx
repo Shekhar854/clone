@@ -101,8 +101,7 @@ const dropdownCategories: DropdownCategory[] = [
     featured: {
       title: "Turnkey Brand Solutions",
       subtitle: "Full-spectrum design, fabrication & execution across India",
-      image:
-        "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80",
+      image: "/projects/signage-india/si_p11_1.jpg",
       badge: "What We Do",
       link: "/what-we-do",
     },
@@ -126,8 +125,7 @@ const dropdownCategories: DropdownCategory[] = [
     featured: {
       title: "Our 3-Stage Process",
       subtitle: "Define, Translate, and Install with zero margin for error",
-      image:
-        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
+      image: "/projects/glimpse/glimpse_p1_2.jpg",
       badge: "Execution Model",
       link: "/#section-services",
     },
@@ -165,8 +163,7 @@ const dropdownCategories: DropdownCategory[] = [
     featured: {
       title: "The Signage Ecosystem",
       subtitle: "6 specialized operating units delivering end-to-end turnkey synergy",
-      image:
-        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      image: "/projects/signage-india/si_p4_1.jpg",
       badge: "6 Operating Units",
       link: "/group-companies",
     },

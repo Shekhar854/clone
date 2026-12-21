@@ -30,42 +30,42 @@ export const stageImages: Record<
   { src: string; badge: string; caption: string }
 > = {
   1: {
-    src: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80",
+    src: "/projects/gallery-batch/highway-masala-design-2.jpg",
     badge: "01 • Discovery & Audit",
     caption: "On-site architectural surveys, measurements & brand feasibility audits",
   },
   2: {
-    src: "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80",
+    src: "/projects/showcase-batch/IMG-20160804-WA0020.jpg",
     badge: "02 • Concept & 3D Renders",
     caption: "Wayfinding masterplans, CAD blueprints & nighttime lux renders",
   },
   3: {
-    src: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+    src: "/projects/signage-india/si_p13_1.jpg",
     badge: "03 • Structural Translation",
-    caption: "Metal gauge engineering, wind-load stress & thermal specs",
+    caption: "Metal gauge engineering, pole pylon foundations & wind-load stress specs",
   },
   4: {
-    src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+    src: "/projects/signage-india/si_p4_1.jpg",
     badge: "04 • BOQ & Costing",
-    caption: "Transparent itemized BOQ costing & substrate value engineering",
+    caption: "Transparent itemized BOQ costing for Pan-India showroom & QSR rollouts",
   },
   5: {
-    src: "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80",
+    src: "/projects/signage-india/si_p14_1.jpg",
     badge: "05 • 1:1 Scale Mockups",
-    caption: "Physical prototypes, Pantone calibration & photometric lux trials",
+    caption: "In-house SS fabrication, furniture prototyping & photometric lux trials",
   },
   6: {
-    src: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+    src: "/projects/signage-india/si_p8_1.jpg",
     badge: "06 • Factory Production",
-    caption: "5m UV printing, CNC routing & precision metal fabrication",
+    caption: "5m UV printing, CNC routing & automotive full-body vinyl wrapping",
   },
   7: {
-    src: "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=800&q=80",
+    src: "/projects/glimpse/glimpse_p1_2.jpg",
     badge: "07 • Rigging & Install",
     caption: "Certified nationwide high-altitude rigging & civil anchorage",
   },
   8: {
-    src: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+    src: "/projects/signage-india/si_p11_2.jpg",
     badge: "08 • Maintain & Monitor",
     caption: "24/7 illumination audits, preventative care & asset warranty",
   },
