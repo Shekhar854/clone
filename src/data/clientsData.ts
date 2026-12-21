@@ -102,6 +102,77 @@ export const clientSectors: ClientSector[] = [
       },
     ],
   },
+  {
+    id: "sports-mega-events",
+    title: "Sports & mega-events",
+    description:
+      "Official tournament look & feel, stadium perimeter boards, broadcast portals, and event branding across international championships.",
+    brands: [
+      {
+        id: "cwg-2010",
+        name: "Delhi 2010 CWG",
+        src: "/clients/cwg-2010.jpg",
+        sector: "Sports & mega-events",
+        scope: "XIX Commonwealth Games multi-venue look & feel",
+      },
+      {
+        id: "hero-honda-fih",
+        name: "FIH Hockey World Cup",
+        src: "/clients/hero-honda-fih.jpg",
+        sector: "Sports & mega-events",
+        scope: "Hero Honda FIH World Cup stadium & perimeter branding",
+      },
+      {
+        id: "airtel-clt20",
+        name: "Champions League T20",
+        src: "/clients/airtel-clt20.jpg",
+        sector: "Sports & mega-events",
+        scope: "Airtel Champions League T20 venue branding",
+      },
+      {
+        id: "indianoil-cup",
+        name: "IndianOil Cup",
+        src: "/clients/indianoil-cup.jpg",
+        sector: "Sports & mega-events",
+        scope: "International cricket tournament signage",
+      },
+      {
+        id: "avantha-masters",
+        name: "Avantha Masters",
+        src: "/clients/avantha-masters.jpg",
+        sector: "Sports & mega-events",
+        scope: "European & Asian Tour golf tournament branding",
+      },
+      {
+        id: "johnnie-walker-classic",
+        name: "Johnnie Walker Classic",
+        src: "/clients/johnnie-walker-classic.jpg",
+        sector: "Sports & mega-events",
+        scope: "Championship golf course leaderboards & tee branding",
+      },
+      {
+        id: "kick-off-goa",
+        name: "Kick-Off Goa",
+        src: "/clients/kick-off-goa.jpg",
+        sector: "Sports & mega-events",
+        scope: "Airtel & IMG football showcase venue dressing",
+      },
+      {
+        id: "special-olympics",
+        name: "Special Olympics",
+        src: "/clients/special-olympics.jpg",
+        sector: "Sports & mega-events",
+        scope: "Institutional sporting event signage & wayfinding",
+      },
+      {
+        id: "himalayan-challenge",
+        name: "Himalayan Challenge",
+        src: "/clients/himalayan-challenge.jpg",
+        sector: "Sports & mega-events",
+        scope: "Mountain Dew adventure motorsport branding",
+      },
+    ],
+  },
 ];
 
 export const allClientLogos: ClientBrand[] = clientSectors.flatMap(

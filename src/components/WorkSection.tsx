@@ -10,7 +10,8 @@ type FilterType =
   | "ALL"
   | "SPORTS ARENA & EVENTS"
   | "ARCHITECTURAL & WAYFINDING"
-  | "TRAFFIC & HIGHWAY SIGNAGE";
+  | "TRAFFIC & HIGHWAY SIGNAGE"
+  | "VEHICLE & TRANSIT FLEET";
 
 interface PortfolioItem {
   id: string;
@@ -173,6 +174,136 @@ const portfolioItems: PortfolioItem[] = [
     description:
       "Daylight structural erection and certified crane rigging for large-scale highway billboards and overhead gantry frameworks.",
   },
+  {
+    id: "ipl-rcb-stadium",
+    title: "IPL RCB STADIUM BRANDING",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Full-Tier Stadium Canopy & Perimeter Dressing",
+    image: "/projects/ipl-rcb-stadium.jpg",
+    location: "M. Chinnaswamy Stadium, Bengaluru",
+    description:
+      "Massive Royal Challengers Bangalore canopy banners, upper & lower tier wraps, and IPL perimeter signage.",
+  },
+  {
+    id: "ipl-cricket-match",
+    title: "IPL TWENTY20 CRICKET VENUE",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Stumps, Tri-Vision Boards, Dugouts & Cheer Sticks",
+    image: "/projects/ipl-cricket-stadium.jpg",
+    location: "IPL Host Stadiums Across India",
+    description:
+      "Complete cricket tournament branding including stump wraps, signature bats, tri-vision boards, player dugouts, and perimeter signage.",
+  },
+  {
+    id: "hockey-wc-portal",
+    title: "HOCKEY WORLD CUP WELCOME PORTAL",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Hero Honda FIH World Cup Entry Arch & Branding",
+    image: "/projects/hockey-wc-portal.jpg",
+    location: "Major Dhyan Chand National Stadium",
+    description:
+      "Custom entrance welcome portal and security corridor branding for the Hero Honda FIH Hockey World Cup.",
+  },
+  {
+    id: "hockey-wc-pitch",
+    title: "HOCKEY WORLD CUP PITCH PERIMETER",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Broadcast Camera Platform & Sponsor Perimeter Boards",
+    image: "/projects/hockey-wc-pitch.jpg",
+    location: "Major Dhyan Chand National Stadium",
+    description:
+      "Field-of-play perimeter sponsor boards for SAIL, Hero Honda, and Sign-Age India Pvt. Ltd. at the Hockey World Cup.",
+  },
+  {
+    id: "golf-johnnie-walker",
+    title: "JOHNNIE WALKER CLASSIC GOLF",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Tee Box Backdrops & Course Branding",
+    image: "/projects/golf-johnnie-walker.jpg",
+    location: "DLF Golf & Country Club",
+    description:
+      "Premium tee-box branding, Rolex clock surrounds, and championship course signage for Johnnie Walker Classic.",
+  },
+  {
+    id: "golf-johnnie-walker-leaderboard",
+    title: "JOHNNIE WALKER LEADERBOARD",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Custom Fabricated Tournament Scoreboard",
+    image: "/projects/golf-johnnie-walker-leaderboard.jpg",
+    location: "Championship Golf Course",
+    description:
+      "Large-format outdoor structural leaderboard engineered for live scoring and broadcast visibility.",
+  },
+  {
+    id: "bilt-golf-skins",
+    title: "BILT SKINS GOLF TOURNAMENT",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Course Perimeter Boards & Hospitality Signage",
+    image: "/projects/bilt-golf-skins.jpg",
+    location: "Golf Course Greens",
+    description:
+      "Clean weather-resistant course perimeter signage, sponsor boards, and hospitality zone umbrellas.",
+  },
+  {
+    id: "bilt-golf-ball",
+    title: "BILT GIANT 3D GOLF SCULPTURE",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "3D Fiberglass Brand Installation",
+    image: "/projects/bilt-golf-ball.jpg",
+    location: "Bilt Golf Championship",
+    description:
+      "Custom 3D oversized branded golf ball installation serving as an iconic photo point and sponsor landmark.",
+  },
+  {
+    id: "kick-off-goa-backdrop",
+    title: "KICK-OFF GOA MEDIA BACKDROP",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Airtel, IMG & Manchester United Soccer Schools",
+    image: "/projects/kick-off-goa-backdrop.jpg",
+    location: "Goa Football Stadium",
+    description:
+      "Press conference step-and-repeat wall, player cutouts, and stadium perimeter branding for Kick-Off Goa.",
+  },
+  {
+    id: "maggi-minithon-arch",
+    title: "MAGGI MINITHON FINISH ARCH",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Inflatable Finish Line Arch & Event Branding",
+    image: "/projects/maggi-minithon-arch.jpg",
+    location: "Pan-India School Marathon",
+    description:
+      "Turnkey marathon start/finish inflatable arches, stage backdrops, and promotional event signage for Nestlé India.",
+  },
+  {
+    id: "cwg-airport-green-channel",
+    title: "CWG 2010 AIRPORT GREEN CHANNEL",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Custom Terminal Directional & Floor Graphics",
+    image: "/projects/cwg-airport-green-channel.jpg",
+    location: "Indira Gandhi International Airport, New Delhi",
+    description:
+      "Illuminated terminal overhead signage and anti-skid floor mascot graphics welcoming CWG 2010 athletes and delegates.",
+  },
+  {
+    id: "cwg-nizamuddin-station",
+    title: "CWG 2010 NIZAMUDDIN STATION",
+    category: "ARCHITECTURAL & WAYFINDING",
+    subtitle: "Transit Concourse Wall Murals & Facade Dressing",
+    image: "/projects/cwg-nizamuddin-station.jpg",
+    location: "Hazrat Nizamuddin Railway Station, New Delhi",
+    description:
+      "Large-scale architectural wall murals and transit concourse branding for Delhi 2010 Commonwealth Games.",
+  },
+  {
+    id: "cwg-bus-wrap",
+    title: "CWG 2010 DELHI TOURISM BUS WRAP",
+    category: "VEHICLE & TRANSIT FLEET",
+    subtitle: "Full-Body Cast Vinyl Transit Fleet Livery",
+    image: "/projects/cwg-bus-wrap.jpg",
+    location: "Delhi NCR Transit Network",
+    description:
+      "Vibrant full-body transit bus wrap featuring Delhi Tourism & CWG 2010 'Come Out and Play' mascot graphics.",
+  },
 ];
 
 const filterCategories: FilterType[] = [
@@ -180,6 +311,7 @@ const filterCategories: FilterType[] = [
   "SPORTS ARENA & EVENTS",
   "ARCHITECTURAL & WAYFINDING",
   "TRAFFIC & HIGHWAY SIGNAGE",
+  "VEHICLE & TRANSIT FLEET",
 ];
 
 export default function WorkSection() {
