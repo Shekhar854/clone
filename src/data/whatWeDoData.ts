@@ -690,13 +690,12 @@ export const whatWeDoCategories: WhatWeDoCategory[] = [
       "Transform your corporate and transport fleet into dynamic high-visibility brand ambassadors that generate millions of impressions daily. SignAge Group engineers premium vehicle wrap graphics, commercial transit livery, and precision vinyl graphics for corporate car fleets, inter-city bus fleets, logistics trucks, aircraft, helicopters, bikes, and scooters.\n\nUtilizing premium cast automotive wrapping films, optically clear over-laminates, and precision digital contour cutting, our graphics withstand intense weather, high-speed wind shearing, regular commercial pressure washing, and heavy UV exposure without peeling, bubbling, or fading.",
     additionalText:
       "Our nationwide certified installation teams can brand single executive vehicles or mobilize across regional logistics depots to wrap thousands of commercial trucks on-site. Every installation includes surface decontamination, heat post-heating of recesses, and full manufacturer warranty coverage.",
-    image:
-      "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&q=80",
+    image: "/projects/cwg-bus-wrap.jpg",
     badge: "Fleet & Transit",
     galleryImages: [
       {
-        url: "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80",
-        caption: "Corporate Executive Car Fleet Full Body Cast Wraps",
+        url: "/projects/cwg-bus-wrap.jpg",
+        caption: "Delhi 2010 Commonwealth Games Full-Body Transit Bus Livery",
       },
       {
         url: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80",
