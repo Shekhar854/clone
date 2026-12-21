@@ -1122,9 +1122,9 @@ export default function Header() {
                         <Image
                           src={logo.src}
                           alt={logo.name}
-                          width={logo.width}
-                          height={logo.height}
-                          className="h-5 w-auto object-contain filter grayscale contrast-125 opacity-75 brightness-200"
+                          width={110}
+                          height={32}
+                          className="h-6 w-auto object-contain rounded bg-white/95 px-1.5 py-0.5"
                         />
                       </div>
                     ))}
