@@ -424,6 +424,146 @@ const portfolioItems: PortfolioItem[] = [
     description:
       "Custom CNC-cut architectural silhouette wall with warm LED halo backlighting and dimensional geometric mosaic cladding.",
   },
+  {
+    id: "johnnie-walker-golf-tee-rolex",
+    title: "JOHNNIE WALKER CLASSIC GOLF",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Tee-Box Branding & Official Rolex Timepiece",
+    image: "/projects/events/event_p2_1.jpg",
+    location: "IMG International Golf Tournament",
+    description:
+      "Complete tee-box perimeter branding, custom sponsor backdrops, and integrated Rolex official tournament clock housing.",
+  },
+  {
+    id: "johnnie-walker-hole-10-markers",
+    title: "JOHNNIE WALKER HOLE 10 SIGNAGE",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Yardage & Par-4 Course Backdrops",
+    image: "/projects/events/event_p3_2.jpg",
+    location: "IMG Golf Championship Course",
+    description:
+      "High-contrast course yardage walls and hole marker graphics engineered for broadcast camera visibility.",
+  },
+  {
+    id: "johnnie-walker-leaderboard",
+    title: "JOHNNIE WALKER TOURNAMENT LEADERBOARD",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Structural Leaderboard & Registration Pavilion",
+    image: "/projects/events/event_p4_1.jpg",
+    location: "IMG Championship Golf Club",
+    description:
+      "Large-format tournament scoring leaderboard structure, fairway perimeter boards, and branded hospitality registration desk.",
+  },
+  {
+    id: "kick-off-goa-stadium-cutouts",
+    title: "KICK OFF GOA — STADIUM & CUTOUTS",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Manchester United Soccer Schools Pitch Branding",
+    image: "/projects/events/event_p5_2.jpg",
+    location: "Fatorda Stadium, Goa (IMG / Airtel / AIFF)",
+    description:
+      "Life-size player training cutouts, Airtel perimeter pitch banners, and full-stadium football clinic dressing for IMG.",
+  },
+  {
+    id: "kick-off-goa-training-pitch",
+    title: "KICK OFF GOA — ON-FIELD COLLATERALS",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Branded Training Equipment & Dugout Banners",
+    image: "/projects/events/event_p6_2.jpg",
+    location: "Goa Football Stadium",
+    description:
+      "Custom die-cut player training walls, Nike & Airtel pitchside branding, and coaching zone signage.",
+  },
+  {
+    id: "kick-off-goa-press-backdrop",
+    title: "KICK OFF GOA — PRESS WALL & PYLONS",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Media Step-and-Repeat & Entrance Totems",
+    image: "/projects/events/event_p7_1.jpg",
+    location: "Goa Stadium Concourse",
+    description:
+      "High-impact step-and-repeat media backdrop, roll-up standees, and 3D entrance pylon totems for IMG, Airtel & AIFF.",
+  },
+  {
+    id: "kick-off-goa-entrance-totems",
+    title: "KICK OFF GOA — 3D ENTRANCE TOTEMS",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Freestanding Directional Event Pylons",
+    image: "/projects/events/event_p7_2.jpg",
+    location: "Goa Stadium Approach Road",
+    description:
+      "Weather-resistant freestanding red aluminum composite entrance totems welcoming players and spectators.",
+  },
+  {
+    id: "bilt-skins-golf-stage",
+    title: "BILT SKINS GOLF WITH VIJAY SINGH",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Championship Presentation Stage & Backdrops",
+    image: "/projects/events/event_p10_1.jpg",
+    location: "DLF Golf & Country Club, Gurgaon (IMG)",
+    description:
+      "Multi-panel press & prize presentation backdrops and stage graphics for the BILT Skins Golf tournament.",
+  },
+  {
+    id: "bilt-golf-dlf-tee-branding",
+    title: "BILT GOLF — DLF COURSE BRANDING",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Hole-1 Perimeter Boards & Hospitality Tents",
+    image: "/projects/events/event_p11_2.jpg",
+    location: "DLF Golf & Country Club, Gurgaon",
+    description:
+      "Turnkey golf course signage including DLF & BILT perimeter boards, directional totems, and branded hospitality umbrellas.",
+  },
+  {
+    id: "bilt-golf-giant-installation",
+    title: "BILT GOLF — 3D GIANT GOLF BALL",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Custom 3D Branded Photo-Op Sculpture",
+    image: "/projects/events/event_p12_2.jpg",
+    location: "DLF Golf & Country Club",
+    description:
+      "Oversized custom-fabricated 3D golf ball sculpture with BILT branding and course-wide directional signage.",
+  },
+  {
+    id: "bilt-golf-cart-fleet-wayfinding",
+    title: "BILT GOLF — CART FLEET & WAYFINDING",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "VIP Golf Cart Numbering & Course Totems",
+    image: "/projects/events/event_p13_1.jpg",
+    location: "DLF Golf & Country Club",
+    description:
+      "Numbered VIP golf cart fleet decals, marshal bibs, and freestanding directional course totems.",
+  },
+  {
+    id: "maggi-minithon-stadium-booths",
+    title: "NESTLÉ MAGGI MINITHON STADIUM",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Athletic Stadium Tiers & Activation Canopies",
+    image: "/projects/events/event_p15_1.jpg",
+    location: "Nestlé India Ltd. — National School Series",
+    description:
+      "Full athletic stadium tier banners for Milo & Maggi along with branded activation canopies and crowd barriers.",
+  },
+  {
+    id: "maggi-minithon-finish-arch",
+    title: "MAGGI MINITHON — INFLATABLE FINISH ARCH",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "Road Race Finish Gantry & Route Banners",
+    image: "/projects/events/event_p16_2.jpg",
+    location: "Nestlé India Ltd. — Multi-City Road Race",
+    description:
+      "Custom pneumatic finish-line arch, route directional banners, and stage presentation backdrops for Maggi Minithon.",
+  },
+  {
+    id: "maggi-minithon-aerial-venue",
+    title: "MAGGI MINITHON — PANORAMIC VENUE LOOK",
+    category: "SPORTS ARENA & EVENTS",
+    subtitle: "School Ground & Marathon Start-Line Dressing",
+    image: "/projects/events/event_p17_1.jpg",
+    location: "Ryan International & National Venues",
+    description:
+      "Large-scale school ground perimeter dressing, stage banners, and high-energy marathon start-finish branding.",
+  },
 ];
 
 const filterCategories: FilterType[] = [
