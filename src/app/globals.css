@@ -129,3 +129,20 @@ html, body {
   contain-intrinsic-size: 1px 650px;
 }
 
+/* Hero logos gliding smoothly into CTA button */
+@keyframes hero-logos-flow {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-hero-logos-flow {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: hero-logos-flow 14s linear infinite;
+}
+
